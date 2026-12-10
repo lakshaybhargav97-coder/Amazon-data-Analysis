@@ -1,0 +1,47 @@
+ship_state,revenue,orders,units_sold
+Maharashtra,11877753.0,17076,18350
+Karnataka,9374544.0,13367,14382
+Telangana,6058291.0,8447,9237
+Uttar Pradesh,5908426.0,7924,8435
+Tamil Nadu,5759509.0,8604,9442
+Delhi,3872302.0,5332,5702
+Kerala,3254996.0,4757,5153
+West Bengal,3058868.0,4491,4759
+Andhra Pradesh,2764233.0,3933,4311
+Haryana,2560679.0,3395,3631
+Gujarat,2412098.0,3326,3610
+Rajasthan,1554929.0,2013,2193
+Madhya Pradesh,1410822.0,1906,2042
+Bihar,1199380.0,1542,1627
+Odisha,1161623.0,1561,1658
+Punjab,1074938.0,1483,1588
+Assam,845895.0,1216,1272
+Uttarakhand,842893.0,1162,1224
+Jharkhand,781686.0,1061,1126
+Goa,577657.0,905,960
+Chhattisgarh,495123.0,704,734
+Himachal Pradesh,425555.0,553,589
+Jammu & Kashmir,385250.0,507,537
+Chandigarh,188310.0,256,272
+Manipur,187902.0,238,260
+Puducherry,168396.0,247,279
+Andaman & Nicobar,119839.0,169,183
+Nagaland,118642.0,134,154
+Sikkim,118110.0,152,160
+Meghalaya,96624.0,150,162
+Tripura,78387.0,113,120
+Arunachal Pradesh,78258.0,101,111
+New Delhi,43619.0,60,64
+Dadra And Nagar,36762.0,48,55
+Ladakh,29787.0,31,32
+Mizoram,26467.0,44,47
+Orissa,1737.0,3,3
+Lakshadweep,1616.0,2,2
+Rj,1040.0,2,2
+Rajsthan,964.0,2,2
+Nl,961.0,2,2
+Punjab/Mohali/Zirakpur,568.0,1,1
+Rajshthan,563.0,1,1
+Pondicherry,529.0,1,1
+Ar,493.0,1,1
+Pb,399.0,1,1

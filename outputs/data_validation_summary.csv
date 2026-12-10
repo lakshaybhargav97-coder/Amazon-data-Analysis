@@ -1,0 +1,10 @@
+,Count
+Rows after duplicate removal,128969
+Invalid / missing dates,0
+Negative quantities,0
+Zero-quantity rows,12804
+Negative amounts,0
+Zero-amount rows,2343
+Missing amounts,7792
+Missing city or state,33
+Missing courier status,6872

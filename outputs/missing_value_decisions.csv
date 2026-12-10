@@ -1,0 +1,7 @@
+column,decision
+amount,Keep missing; exclude from revenue calculations because revenue cannot be inferred.
+ship_city / ship_state,Keep missing; exclude from location-based summaries.
+courier_status,Keep missing in the cleaned file; label as 'Not recorded' only for a chart.
+promotion_ids,Keep missing; no promotion is inferred.
+fulfilled_by,Keep missing; likely not applicable to all fulfilment types.
+currency,Keep missing; do not fill based on assumptions.

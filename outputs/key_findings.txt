@@ -1,0 +1,18 @@
+AMAZON SALES ANALYSIS — KEY FINDINGS
+=============================================
+
+1. The core sales dataset contains 97,043 unique orders and 104,500 units sold.
+2. Recorded revenue for the selected shipment statuses is ₹68,972,435.00, with an average order value of ₹710.74.
+3. Set is the highest revenue-generating category, contributing ₹34,372,873.00 (49.84% of core sales revenue).
+4. JNE3797 is the highest revenue-generating product style in the selected sales records.
+5. Apr 2022 is the peak month by recorded revenue (₹25,664,935.00); March and June are partial months in this dataset.
+6. Bengaluru has the highest number of unique orders among cities with available shipping-city data.
+7. Maharashtra is the highest revenue-generating state among records with available shipping-state data.
+8. B2B records account for 0.79% of core sales revenue.
+
+DATA AND METHOD NOTES
+- Six duplicate rows were removed after excluding source index/export artefact fields.
+- Missing financial values were not imputed.
+- Core sales KPIs include only positive quantity and amount rows with status 'Shipped' or 'Shipped - Delivered to Buyer'.
+- The file contains no Customer ID or payment-mode field; repeat-customer and payment-mode analysis are unavailable.
+- March 2022 and June 2022 are partial months in the supplied date range.

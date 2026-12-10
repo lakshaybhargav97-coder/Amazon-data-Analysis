@@ -1,0 +1,6658 @@
+ship_city,revenue,orders,units_sold
+Bengaluru,6547462.0,9298,10011
+Hyderabad,4896596.0,6806,7438
+Mumbai,3863971.0,5508,5975
+New Delhi,3509119.0,4831,5162
+Chennai,3197341.0,4753,5212
+Pune,2503881.0,3563,3827
+Kolkata,1481291.0,2184,2322
+Gurugram,1152787.0,1543,1633
+Thane,988489.0,1437,1531
+Noida,923536.0,1259,1329
+Lucknow,913426.0,1228,1286
+Ghaziabad,808379.0,1116,1186
+Navi Mumbai,762629.0,1106,1185
+Bangalore,766701.0,1086,1177
+Ahmedabad,792296.0,1085,1191
+Jaipur,608087.0,799,873
+Coimbatore,441575.0,655,731
+Visakhapatnam,453589.0,635,703
+Faridabad,469219.0,620,674
+Patna,464509.0,609,640
+Pimpri Chinchwad,390818.0,594,622
+Bhubaneswar,427277.0,565,603
+Nagpur,396915.0,553,595
+Guwahati,378388.0,547,576
+Vadodara,403373.0,545,593
+Thiruvananthapuram,349964.0,530,572
+Dehradun,347181.0,472,507
+Secunderabad,325140.0,461,510
+Greater Noida,347336.0,445,474
+Indore,314083.0,437,468
+Kalyan,292903.0,434,460
+Kanpur,310180.0,396,449
+Bhopal,283704.0,381,409
+Ernakulam,255836.0,378,412
+Ranchi,263778.0,358,382
+Vijayawada,249153.0,347,394
+Surat,243540.0,337,367
+Mysuru,222572.0,313,332
+Nashik,213205.0,292,314
+Delhi,198930.0,285,306
+Varanasi,211562.0,281,304
+Mangaluru,200422.0,276,304
+Guntur,204459.0,272,310
+Gurgaon,199269.0,264,284
+Chandigarh,183595.0,251,266
+Allahabad,178013.0,237,250
+Mohali,174167.0,233,245
+Vasai Virar,155545.0,233,252
+Jamshedpur,160061.0,223,238
+Madurai,136255.0,217,232
+Jammu,145612.0,211,218
+Thrissur,144598.0,206,224
+New Town,141588.0,202,211
+Nellore,137338.0,190,215
+Agra,142103.0,186,198
+Gorakhpur,140053.0,185,197
+Meerut,142066.0,183,200
+Puducherry,120991.0,177,198
+Raipur,125490.0,174,184
+Rajkot,120706.0,172,186
+Imphal,130428.0,171,184
+Jalandhar,131727.0,170,187
+Ludhiana,120050.0,169,182
+Palakkad,114554.0,167,182
+Kozhikode,113018.0,165,179
+Tirupati,115113.0,164,186
+Howrah,107014.0,157,169
+Warangal,112738.0,153,176
+Udaipur,119523.0,151,172
+Cuttack,110085.0,151,157
+Kochi,113370.0,149,167
+Siliguri,104879.0,148,158
+Tiruchirappalli,95573.0,146,162
+Jabalpur,111045.0,145,159
+Vellore,97798.0,143,159
+Kottayam,94839.0,143,150
+Aurangabad,84356.0,134,136
+Srinagar,103897.0,132,138
+Udupi,94193.0,132,142
+Salem,83419.0,129,134
+Jodhpur,98281.0,127,137
+Kollam,78116.0,125,129
+Amritsar,87261.0,122,133
+Bareilly,98530.0,122,141
+Gwalior,87107.0,120,129
+Shimla,98317.0,117,124
+Zirakpur,82837.0,117,122
+Port Blair,82700.0,116,130
+Haldwani,83193.0,111,114
+Kolhapur,75566.0,111,117
+Belagavi,77662.0,111,116
+Anantapur,79098.0,110,118
+Hubballi,75336.0,107,120
+Dimapur,98107.0,106,126
+Panchkula,82664.0,101,112
+Pathanamthitta,66586.0,100,106
+Kakinada,74808.0,100,113
+Gandhinagar,70055.0,100,106
+Shillong,61151.0,100,104
+Durgapur,67321.0,99,103
+Kota,74042.0,98,107
+Rajahmundry,62924.0,97,106
+Bilaspur,68842.0,97,100
+Bhilai,61214.0,96,98
+Kannur,64677.0,96,103
+Karimnagar,69543.0,92,101
+Bidhan Nagar,59516.0,91,93
+Patiala,60039.0,89,94
+Agartala,61619.0,89,93
+Sonipat,63901.0,88,95
+Margao,50213.0,86,91
+Chittoor,55379.0,84,87
+Panaji,49113.0,82,83
+Aligarh,63093.0,81,93
+Ambarnath,54005.0,79,82
+Jhansi,63312.0,79,83
+Berhampur,58941.0,78,90
+Kurnool,56747.0,78,84
+Rourkela,59415.0,77,82
+Vizianagaram,51626.0,76,82
+Dhanbad,54163.0,74,76
+Muzaffarpur,56401.0,74,79
+Tumakuru,51718.0,74,84
+Bokaro Steel City,59830.0,72,80
+Dombivli,47466.0,71,76
+Vasco Da Gama,48884.0,71,81
+Hosur,42753.0,70,71
+Solapur,67310.0,69,95
+Ajmer,49063.0,67,69
+Kalaburgi,47148.0,67,73
+Asansol,45478.0,67,71
+Mathura,44370.0,66,69
+Panipat,40792.0,66,68
+Tirunelveli,42486.0,65,71
+Kanchipuram,46778.0,65,77
+Nizamabad,42996.0,64,69
+Tiruppur,45021.0,63,71
+Davanagere,42628.0,62,64
+Kadapa,38304.0,62,64
+Dharwad,43836.0,62,73
+Ongole,43584.0,62,70
+Barasat,44426.0,62,67
+Alwar,47288.0,62,68
+Burdwan,42260.0,61,64
+Thane West,41240.0,61,63
+Badlapur,42087.0,60,66
+Kalamassery,38370.0,60,61
+Nagercoil,37050.0,58,65
+Rohtak,43743.0,58,63
+Amravati,42790.0,58,64
+Bhiwandi,42753.0,58,63
+Shivamogga,36415.0,57,59
+Khammam,36540.0,56,59
+Thanjavur,40791.0,55,63
+Bharuch,37697.0,53,57
+Mapusa,30585.0,53,54
+Moradabad,38691.0,53,57
+Roorkee,38202.0,52,55
+Bhagalpur,39251.0,52,53
+Madhurawada,32395.0,52,54
+Silchar,31405.0,51,53
+Jamnagar,35205.0,51,56
+Gaya,40166.0,51,54
+Dibrugarh,32304.0,51,55
+Haridwar,35567.0,51,56
+Bikaner,40101.0,51,57
+Alappuzha,34453.0,50,53
+Porvorim,33917.0,50,51
+Anand,35337.0,50,54
+Erode,35272.0,49,54
+Ujjain,34238.0,49,51
+Satara,34784.0,49,61
+Mysore,33855.0,49,55
+Raigarh,30907.0,49,51
+Eluru,33787.0,49,53
+Karnal,39758.0,49,53
+Jorhat,34175.0,49,50
+Ambala,36014.0,49,52
+Vapi,35615.0,48,53
+Saharanpur,33135.0,48,48
+Ahmadnagar,34672.0,48,49
+Jalgaon,35471.0,48,52
+Bathinda,32454.0,47,50
+Malappuram,33300.0,47,49
+Kharagpur,31002.0,47,51
+Trivandrum,36300.0,47,56
+Bidar,32115.0,46,47
+Chandrapur,31378.0,46,46
+Greater Noida West,28502.0,45,46
+Itanagar,33179.0,45,47
+Faizabad,34154.0,45,49
+Rewa,31047.0,44,44
+Rewari,35731.0,44,46
+Leh,41492.0,44,46
+Kakkanad,34800.0,44,48
+Gangtok,36350.0,44,48
+Sangli Miraj Kupwad,32486.0,43,49
+Hisar,35609.0,43,49
+Srikakulam,26279.0,43,44
+East Delhi,32645.0,43,45
+Ulhasnagar,24516.0,42,43
+Aluva,27201.0,42,46
+Kancheepuram,22502.0,41,43
+Sagar,26771.0,41,42
+Akola,28246.0,41,44
+Navsari,24138.0,41,42
+Shahjahanpur,31428.0,41,46
+Bhimavaram,28841.0,40,44
+Mandi,35409.0,40,45
+Muzaffarnagar,30177.0,40,43
+Nagaon,24103.0,40,42
+Kangra,31651.0,40,42
+Hoskote,24298.0,39,43
+Bally,24943.0,39,43
+Azamgarh,27455.0,39,41
+Rishikesh,27183.0,39,39
+Aizawl,23233.0,39,42
+Barrackpore,28307.0,39,45
+Hazaribagh,27587.0,38,39
+Dombivli East,22334.0,38,38
+Bhavnagar,25882.0,38,39
+Proddatur,32283.0,38,44
+Ponda,23132.0,38,39
+Malda,24733.0,38,38
+Mandya,24853.0,38,38
+Durg,26162.0,37,39
+Karur,20805.0,37,42
+Nandivaram Guduvancheri,25810.0,37,40
+Nanded Waghala,26389.0,37,39
+Darbhanga,29662.0,36,37
+Karwar,23390.0,36,36
+Thiruvalla,28055.0,36,46
+Kalyan West,24435.0,36,36
+Hassan,27790.0,36,43
+Latur,24131.0,36,38
+Bhilwara,26446.0,35,36
+Pudupakkam,26324.0,35,38
+Bhiwadi,27412.0,35,38
+Chengalpattu,17425.0,35,36
+Thrippunithura,28665.0,35,38
+Perumbavoor,20326.0,35,36
+Ottappalam,22701.0,34,36
+Raxaul Bazar,38528.0,34,47
+Yavatmal,25264.0,34,35
+Prayagraj,25517.0,34,35
+Solan,26054.0,34,34
+Bahadurgarh,24724.0,34,34
+South Goa,20350.0,33,37
+Raichur,22719.0,33,33
+Rudrapur,21827.0,33,34
+Kurukshetra,22168.0,33,34
+Kothamangalam,20675.0,33,37
+Tezpur,23241.0,33,33
+Korba,23713.0,32,34
+Sambalpur,24921.0,32,34
+Sangareddy,22314.0,32,32
+Gautam Buddha Nagar,29428.0,32,50
+Chikkamagaluru,25414.0,32,37
+Satna,24517.0,32,33
+Sibsagar,22828.0,32,33
+Pithoragarh,24588.0,32,33
+Morbi,22304.0,32,34
+Rajpur Sonarpur,20718.0,32,36
+Ratnagiri,19235.0,31,33
+Almora,20481.0,31,32
+Thodupuzha,21184.0,31,31
+Katihar,21927.0,30,31
+Puttur,20507.0,30,33
+Rampur,23489.0,30,34
+Barabanki,21833.0,30,32
+Thalassery,19444.0,30,31
+Hamirpur,24653.0,30,32
+Loni,20892.0,30,33
+Unnao,20101.0,30,30
+Bettiah,24233.0,30,32
+Lakhimpur,19329.0,29,30
+Kaladhungi,21885.0,29,30
+Mangalagiri,16022.0,29,31
+Purnia,21193.0,29,29
+Kasaragod,20328.0,29,32
+Adalaj,21145.0,29,30
+Changanacherry,22114.0,29,34
+Madanapalle,17558.0,29,32
+Jalpaiguri,18860.0,29,34
+Panihati,19241.0,28,30
+Yamunanagar,29224.0,28,37
+Rae Bareli,23425.0,28,32
+Muvattupuzha,19171.0,28,28
+Ballari,16407.0,28,29
+Sitapur,21284.0,28,28
+Vijapura,21821.0,28,28
+Dharmapuri,18293.0,28,28
+Thoothukkudi,15506.0,27,28
+Nalgonda,20095.0,27,31
+Valsad,23236.0,27,29
+Motihari,22311.0,27,27
+Villupuram,22587.0,27,35
+Tura,20872.0,27,29
+Sultanpur,22235.0,27,28
+Karkal,16722.0,27,28
+Tinsukia,17832.0,27,29
+Pathankot,20673.0,26,30
+Karaikal,16999.0,26,32
+Gondiya,19934.0,26,28
+Sikar,18698.0,26,28
+Mangalore,18150.0,26,28
+Wardha,17732.0,26,29
+Ullal,15647.0,26,27
+Kamareddy,20782.0,26,30
+Darjeeling,20450.0,26,26
+Anakapalle,18592.0,26,29
+Chalakudy,20124.0,26,29
+Chhindwara,16955.0,25,26
+Ambikapur,19362.0,25,27
+Ballia,19964.0,25,27
+Kendujhar,18086.0,25,25
+Orai,21878.0,25,25
+Tiruvannamalai,16639.0,25,30
+Virar West,17941.0,25,30
+Jagdalpur,16066.0,25,25
+Gonda,17961.0,25,25
+Chitradurga,18952.0,25,32
+Chamba,16555.0,24,31
+Bijnor,16803.0,24,25
+Panvel,15810.0,24,26
+Bulandshahr,17220.0,24,24
+Basti,16483.0,24,24
+Gurdaspur,15503.0,24,24
+Tumkur,17178.0,24,24
+Bhandara,16058.0,24,26
+Upper Tadong,17997.0,24,25
+Dindigul,17510.0,24,28
+Murwara Katni,16421.0,24,29
+South West Delhi,21397.0,24,28
+Baleshwar,16398.0,24,25
+Jalna,16712.0,24,24
+Dohad,15536.0,24,24
+Samastipur,20026.0,24,28
+Kolar,12166.0,24,24
+Chengannur,12247.0,23,23
+Serampore,15227.0,23,24
+Varkala,16239.0,23,23
+Kumbakonam,13831.0,23,25
+Kalimpong,17547.0,23,23
+Jaunpur,12436.0,23,23
+Berhampore,17588.0,23,25
+Golaghat,14236.0,22,22
+Mahesana,15785.0,22,24
+Madhubani,21483.0,22,22
+Deoria,15460.0,22,23
+Bagalkot,13573.0,22,24
+Giridih,15772.0,22,22
+Dombivli West,14931.0,22,23
+Curchorem,14998.0,22,23
+Sirsi,15970.0,22,23
+Thiruvallur,13507.0,22,22
+Palghar,13397.0,22,23
+Boisar,15248.0,22,24
+Palampur,14156.0,22,22
+North Goa,16842.0,22,24
+Narasaraopet,17230.0,22,27
+Dombivali,18131.0,22,26
+Tenkasi,18727.0,22,33
+Deoghar,13886.0,21,22
+Machilipatnam,15614.0,21,24
+Nandyal,14785.0,21,22
+Duliajan,15291.0,21,23
+Ramagundam,14446.0,21,21
+Etawah,13452.0,21,23
+Ankleshwar,16849.0,21,22
+Tiruvallur,13561.0,21,22
+Bhuj,18528.0,21,23
+Kalyani,13528.0,21,21
+Ghazipur,17223.0,21,23
+Vaishali,15969.0,21,23
+Cuddalore,13398.0,21,24
+Kunnathunad,17766.0,21,22
+Dhule,13669.0,21,22
+Virudhunagar,13369.0,20,23
+Arakonam,21638.0,20,34
+Begusarai,13621.0,20,20
+Kotdwara,17692.0,20,21
+Chidambaram,12372.0,20,21
+Bargarh,20789.0,20,26
+Nanded,12450.0,20,20
+Nadiad,15936.0,20,26
+Tenali,12459.0,20,20
+Talegaon Dabhade,19139.0,20,23
+Siwan,12624.0,20,20
+Medinipur,17764.0,20,23
+Dharmsala,12775.0,20,20
+Mancherial,13855.0,20,20
+Uttarpara Kotrung,17233.0,20,23
+Gandhidham,13874.0,20,23
+Hardoi,13348.0,20,20
+Vrindavan,10258.0,19,19
+Haldia,10580.0,19,19
+Puri,12240.0,19,19
+Mahbubnagar,13424.0,19,19
+Budaun,12772.0,19,20
+Gudur,14152.0,19,22
+Bolpur,16589.0,19,24
+Hoshiarpur,12195.0,19,19
+Pondicherry,13843.0,19,22
+Siddipet,13912.0,19,19
+Medak,12803.0,19,19
+Bharatpur,16039.0,19,20
+Kohima,13830.0,19,19
+Thoubal,17978.0,19,20
+Kendrapara,11204.0,19,19
+Rangpo,13229.0,19,19
+Chirala,15719.0,19,24
+Sohna,14257.0,19,19
+Bankura,13770.0,19,20
+Namakkal,12874.0,19,23
+Banswara,14316.0,19,19
+Jharsuguda,10057.0,18,18
+Ettumanoor,12344.0,18,19
+Dewas,10224.0,18,19
+Banda,13502.0,18,19
+Nuzvid,12248.0,18,18
+Vazhakkala,11700.0,18,18
+Aroor,11188.0,18,21
+Koraput,12824.0,18,19
+Shahdol,13459.0,18,18
+Cherthala,13465.0,18,20
+Cheranallur,14101.0,18,20
+Sundargarh,15055.0,18,21
+Beawar,14170.0,18,18
+Junagadh,13541.0,18,19
+Chapra,11831.0,18,18
+Paravur,12569.0,18,22
+Surendranagar,13771.0,18,23
+Quepem,12958.0,18,20
+Madhyamgram,11121.0,18,20
+Pirangut,11783.0,18,18
+Krishnagiri,11313.0,18,19
+Sehore,12178.0,18,19
+Colvale,13685.0,18,18
+Kokrajhar,13629.0,18,19
+Madikeri,10914.0,17,19
+Gudivada Krishna District,10395.0,17,17
+Devanahalli,11709.0,17,19
+Karad,11485.0,17,17
+Tonk,15859.0,17,19
+Pudukkottai,9365.0,17,17
+Guna,14245.0,17,18
+Srikalahasti,13431.0,17,20
+Jind,13113.0,17,17
+Ichalkaranji,11082.0,17,19
+Kanhangad,11529.0,17,19
+Uttarkashi,13168.0,17,17
+Vadakara,13233.0,17,17
+Neyveli,10746.0,17,17
+Irinjalakuda,12097.0,17,19
+Calangute,12738.0,17,18
+North West Delhi,10956.0,17,17
+North Guwahati,11482.0,17,18
+Navelim,10034.0,17,18
+Vasai,11705.0,17,18
+Vasai West,13322.0,17,19
+Kharar,12318.0,17,18
+Nainital,14923.0,17,18
+Namchi,13337.0,17,17
+Dhenkanal,13423.0,17,17
+Pilibhit,12749.0,17,17
+Bicholim,9816.0,17,19
+Sriperumbudur,10521.0,16,16
+Payyanur,14703.0,16,17
+Pauri,10506.0,16,17
+Virajpete,10138.0,16,16
+Contai,10905.0,16,16
+Munger,10705.0,16,17
+Tanuku,10085.0,16,18
+Dharmavaram,10095.0,16,16
+Naharlagun,15148.0,16,19
+Ramanathapuram,10169.0,16,18
+Palwal,10502.0,16,16
+Sitamarhi,11009.0,16,16
+Bahraich,8984.0,16,16
+South Delhi,10958.0,16,17
+Sri Ganganagar,12485.0,16,17
+Mainpuri,13131.0,16,17
+Udhampur,12109.0,16,18
+Thiruvarur,8772.0,16,17
+Osmanabad,12098.0,16,16
+Pali,11164.0,16,16
+Buxar,14014.0,16,16
+Arrah,12821.0,16,17
+Baripada,12971.0,16,18
+Manjeri,13230.0,16,20
+Uttar Bagdogra,12035.0,16,16
+Perinthalmanna,11314.0,16,17
+Kalpetta,10943.0,16,16
+Tadpatri,15557.0,16,20
+Prothrapur,9393.0,16,16
+Robertsonpet,9119.0,16,16
+Kayamkulam,9419.0,15,16
+Amalapuram,9448.0,15,17
+Nagapattinam,11277.0,15,17
+Mirzapur Cum Vindhyachal,9408.0,15,15
+Shimoga,11160.0,15,15
+Kullu,9855.0,15,15
+Kumarapalayam,9185.0,15,20
+Calicut,9748.0,15,16
+Palai,10345.0,15,16
+Baruipur,8825.0,15,15
+Bhadrak,12404.0,15,17
+Singtam,11630.0,15,15
+Singrauli,11015.0,15,17
+Maunath Bhanjan,13521.0,15,16
+Ratlam,11038.0,15,16
+Gopalganj,7971.0,15,15
+Farrukhabad,11753.0,15,17
+Lonavala,8658.0,15,15
+Kanniyakumari,8701.0,15,15
+Kashipur,10247.0,15,17
+Sirsa,9922.0,15,15
+North 24 Parganas,10861.0,15,17
+Nahan,13721.0,15,17
+Hosapete,10232.0,15,16
+Phagwara,14760.0,15,20
+Kumta,10543.0,15,15
+Miryalaguda,9357.0,15,15
+Mavelikkara,11141.0,15,18
+Himmatnagar,10412.0,14,14
+Silvassa,11367.0,14,15
+Adilabad,8801.0,14,16
+Karaikkudi,9746.0,14,16
+Talegaon Midc,9872.0,14,15
+Mudbidri,8197.0,14,14
+Bhusawal,8798.0,14,15
+Kadungalloor,8679.0,14,14
+Kavali,8159.0,14,15
+Anaparthy,10685.0,14,16
+Neyyattinkara,7490.0,14,15
+Porbandar,10090.0,14,15
+Chaibasa,10781.0,14,17
+Khargone,11198.0,14,15
+Chandannagar,7459.0,14,14
+Rayagada Rayagada District,11314.0,14,14
+Dwarka,9803.0,14,14
+Khandwa,10581.0,14,14
+Balaghat,13659.0,14,16
+Cuncolim,7062.0,14,15
+Modinagar,8976.0,14,14
+Pilani Town,10828.0,14,14
+Chhatarpur,9927.0,14,14
+Gadag Betigeri,11335.0,14,17
+Damoh,13192.0,14,17
+Angamaly,10039.0,14,14
+Jagtial,13020.0,14,16
+Khopoli,8339.0,14,14
+Palamaner,8920.0,14,14
+Rushikonda Apiic,9457.0,14,15
+Baramati,9430.0,14,15
+Mahindra World City,8947.0,14,14
+Suryapet,9720.0,14,15
+Ibrahimpatnam,11157.0,14,14
+Bhiwani,11149.0,13,15
+Palanpur,9854.0,13,14
+Bellary,7332.0,13,15
+North Delhi,10338.0,13,13
+Roha Ashtami,5466.0,13,13
+Ahmednagar,8914.0,13,13
+Imphal East,10748.0,13,14
+Kaithal,10119.0,13,15
+Gudiyatham,7954.0,13,13
+Narasimhanaickenpalayam,6271.0,13,13
+Dumka,8566.0,13,13
+Koch Bihar,8063.0,13,13
+Dhamtari,9948.0,13,13
+Fatehpur Fatehpur District,9587.0,13,14
+Tirur,10940.0,13,13
+Kathua,11689.0,13,13
+Ambur,8892.0,13,13
+Bardoli,6465.0,13,13
+Ramgarh Cantonment Civil Township,9757.0,13,13
+Bantval,9814.0,13,13
+Firozpur,8798.0,13,13
+Moga,8916.0,13,14
+Peddapalle,8249.0,13,14
+Jatani,9313.0,13,13
+Seoni,10527.0,13,14
+Rajnandgaon,10842.0,13,13
+Parbhani,9921.0,13,14
+Kundapura,9244.0,13,13
+Mhow,8598.0,13,13
+Kapurthala,10086.0,13,15
+Paonta Sahib,9529.0,13,15
+Guntakal,9243.0,12,15
+Kunnamkulam,8910.0,12,13
+Pandharpur,9199.0,12,12
+Pilkhuwa,8305.0,12,13
+Bhadravati,6390.0,12,13
+Bhawanipatna,7834.0,12,12
+Manesar,9174.0,12,12
+Dandeli,7749.0,12,13
+Saharsa,9345.0,12,13
+Churu,8049.0,12,12
+Maraimalainagar,7467.0,12,13
+Balangir,6107.0,12,12
+Taliparamba,7932.0,12,12
+Pileru,8706.0,12,12
+Digboi,8944.0,12,12
+Shamli,9570.0,12,12
+Bongaigaon,7084.0,12,12
+Betul,9275.0,12,12
+Mussoorie,6766.0,12,12
+Tadepalligudem,8873.0,12,12
+Dombivali East,8509.0,12,12
+Kothagudem,7907.0,12,13
+Pollachi,6230.0,12,12
+Hojai,12422.0,12,15
+Anugul,9821.0,12,12
+Chamarajanagar,8440.0,12,14
+Palacole,7812.0,12,13
+Adoni,9680.0,12,13
+Puruliya,8426.0,12,12
+Imphal West,8485.0,12,12
+Dungarpur,9912.0,12,13
+Ranipettai,7411.0,12,13
+Nabadwip,7110.0,12,13
+Palani,9383.0,12,14
+Nakodar,8916.0,12,13
+Mannargudi,7283.0,12,12
+Koppal,8044.0,12,12
+Bardez,8272.0,12,12
+Vikasnagar,8644.0,12,12
+Kalyan East,7646.0,12,14
+Banglore,9085.0,12,12
+Hubli,8425.0,12,13
+Hanamkonda,6873.0,11,11
+Visnagar,12452.0,11,15
+Bhadrachalam,6665.0,11,11
+Mavoor,8240.0,11,11
+Sidcul Haridwar,5902.0,11,13
+Auraiya,6836.0,11,11
+Mattannur,7086.0,11,11
+Dharmadom,6635.0,11,11
+Jashpurnagar,8213.0,11,12
+"Avinashi, Tirupur",8736.0,11,11
+Bambolim,7801.0,11,14
+Mayiladuthurai,7846.0,11,13
+Morena,11094.0,11,14
+Shahapur Thane District,6320.0,11,12
+Diu,7811.0,11,16
+Teh. Phagwara Distt. Kapurthala,8383.0,11,11
+Karoran,7606.0,11,12
+Mira Road,6792.0,11,11
+Siolim,5473.0,11,11
+Narasapur,8101.0,11,12
+Amroha,7752.0,11,12
+Una,7809.0,11,12
+Canacona,7218.0,11,11
+Sangli,9570.0,11,14
+Sawai Madhopur,7048.0,11,12
+Tirupathi,9127.0,11,12
+Tirupur,8784.0,11,12
+Nagaur,8802.0,11,12
+Daltonganj,6784.0,11,12
+Edappally,6494.0,11,11
+Theni Allinagaram,8792.0,11,11
+Belgaum,6719.0,11,11
+Oragadam Industrial Area,8272.0,11,12
+Bela Pratapgarh,8296.0,11,12
+Old Goa,6350.0,11,11
+Jorethang,8853.0,11,11
+Ropar,6269.0,11,11
+Bilimora,7736.0,11,11
+Araria,11051.0,11,12
+Biharsharif,8345.0,11,11
+Kanjirappally,8035.0,11,11
+Sulluru,5927.0,11,11
+Tuni,6735.0,11,12
+Hooghly,6465.0,11,12
+Adoor,8126.0,10,11
+Fatehabad,9675.0,10,13
+Srivilliputhur,6883.0,10,10
+Trichy,9250.0,10,13
+Nilambur,9196.0,10,12
+Mahabubabad,8189.0,10,11
+Puranattukara,5921.0,10,10
+Pernem,6192.0,10,11
+Kadur,5570.0,10,11
+Iroopara,5851.0,10,10
+Robertsganj,9162.0,10,10
+Verna,6048.0,10,10
+Rishra,8154.0,10,12
+Nipani,5457.0,10,11
+Pallichal,7340.0,10,10
+Nalbari,6882.0,10,10
+Balrampur,6552.0,10,10
+Kovalam,6030.0,10,13
+Karjat Raigarh District,8739.0,10,13
+"Karukachal, Kottayam",6899.0,10,11
+Ambala Cantt,6749.0,10,10
+Ganjam,8564.0,10,10
+Tindivanam,7078.0,10,12
+Nedumangad,6091.0,10,11
+Gokak,4903.0,10,10
+Ayyampettai Thanjavur District,5044.0,10,10
+Batala,6295.0,10,10
+Jagatsinghapur,8058.0,10,11
+North Lakhimpur,7104.0,10,10
+Khanna,6317.0,10,10
+Thottada,6546.0,10,13
+Ooty,8407.0,10,10
+Paluvai,4991.0,10,11
+Hsiidc Sohna,7436.0,10,12
+Mandsaur,7163.0,10,11
+Suri,5355.0,10,10
+Dhaliyur,7383.0,10,11
+Daman,7139.0,10,11
+Kovilpatti,4883.0,10,10
+Supaul,7986.0,10,10
+Cheruthazham,6239.0,10,11
+Sangamner,7509.0,10,10
+Theni,7543.0,10,14
+Konnagar,7290.0,10,12
+Ozar,6698.0,10,10
+Ranikhet,6624.0,10,11
+Patan,7567.0,10,11
+Cochin,6616.0,10,11
+Buchireddipalem,5403.0,10,12
+Dera Bassi Industrial Area,5923.0,10,10
+Jangareddigudem,6152.0,10,10
+Unchahar,7765.0,10,12
+Kushinagar,7944.0,10,10
+Shrirampur,6887.0,10,11
+Abu Road,7030.0,10,10
+Wanaparthy,6296.0,10,11
+Virar,5859.0,10,10
+Hathras,6174.0,10,10
+Corbett,7346.0,10,10
+Bhatkal,6478.0,10,10
+Kushalanagara,5660.0,10,10
+Jhajjar,7809.0,10,10
+Chittur Thathamangalam,7291.0,10,11
+Chintamani,5703.0,10,11
+Amethi,6584.0,10,10
+Krishnanagar,6352.0,10,10
+Rajapalayam Virudhunagar District,6099.0,10,10
+Kamrup,4948.0,10,10
+Ponnani,5764.0,9,9
+Pottore,6776.0,9,9
+Punnapara,5963.0,9,12
+Mahabubnagar,4638.0,9,9
+Mahendragarh,7089.0,9,10
+Kalliasseri,5176.0,9,9
+Gobichettipalayam,5721.0,9,10
+Edappal,4320.0,9,9
+Lalitpur,8848.0,9,12
+Lalganj,6774.0,9,9
+Madhepura,7628.0,9,10
+Vikarabad,8069.0,9,16
+Sirohi,7937.0,9,11
+Dapoli,4763.0,9,9
+Sanquelim,6501.0,9,10
+Rajsamand,10130.0,9,9
+Pakaur,6783.0,9,11
+Rawatbhata,7300.0,9,10
+Arsikere,7174.0,9,11
+Chennai 600028,9431.0,9,10
+Manipal,8580.0,9,12
+Nandurbar,6049.0,9,9
+Mannarkad,4832.0,9,10
+Naihati,6255.0,9,10
+Najibabad,7825.0,9,9
+Sangrur,7766.0,9,12
+Alathur,6783.0,9,11
+Chandi Mandir,7302.0,9,9
+Nawada,8857.0,9,9
+Idukki,6122.0,9,9
+Nirmal,5460.0,9,9
+Khurja,5940.0,9,9
+Noida Extension,6568.0,9,9
+Chandausi,8022.0,9,11
+Khardaha,5879.0,9,9
+Godhra,6900.0,9,10
+Udma,6079.0,9,10
+Akbarpur,8914.0,9,9
+Butibori,5013.0,9,9
+Jammikunta,6596.0,9,9
+Bangarapet,5407.0,9,9
+Sathupally,7401.0,9,9
+Raia,4552.0,9,9
+Tiswadi,5481.0,9,9
+Shevgaon,6762.0,9,9
+Panjim,5118.0,9,9
+Attingal,6500.0,9,11
+Budge Budge,7110.0,9,9
+Chilakaluripet,5380.0,9,9
+Tarikere,6031.0,9,9
+Chiplun,6386.0,9,9
+Doiwala,5730.0,9,9
+Sawantwadi,6480.0,9,10
+Jogabani,7408.0,9,9
+Firozabad,7389.0,9,9
+Along,5834.0,9,9
+Beypore,5626.0,9,9
+Balurghat,6605.0,9,9
+Dahanu,5517.0,9,9
+Dharuhera,7108.0,9,9
+Kudal,5147.0,9,9
+Dhemaji,7580.0,9,10
+Shivpuri,5538.0,9,9
+Perambalur,4219.0,9,9
+Vinukonda,5509.0,9,9
+Coonoor,6500.0,9,9
+Hajipur,8593.0,9,9
+Madukkarai,6556.0,9,11
+Farooqnagar,7585.0,9,10
+Haveri,5526.0,9,9
+Hapur,8855.0,9,10
+Vyara,8074.0,9,9
+Zahirabad,3888.0,9,9
+Addanki,5801.0,9,10
+Achampet,7469.0,8,9
+Sathyamangalam,5994.0,8,9
+Hailakandi,5155.0,8,8
+Habra,4857.0,8,8
+Nallasopara West,4158.0,8,8
+Nallur Kanniyakumari District,5497.0,8,8
+Gangawati,5558.0,8,8
+Jhalawar,5563.0,8,8
+Garhmukteshwar,7859.0,8,9
+Bid,4520.0,8,8
+Pillaiarkuppam,4592.0,8,8
+Hodal,5137.0,8,8
+Kodad,5900.0,8,9
+Virudhachalam,3465.0,8,8
+Bhatpara,5243.0,8,8
+Tanakpur,5453.0,8,8
+Vindhya Nagar Ntpc Township,5870.0,8,8
+Avanigadda,6567.0,8,9
+Narnaul,8562.0,8,9
+Munnar,4699.0,8,9
+Nawanshahr,4950.0,8,8
+Khorda,5982.0,8,8
+Khordha,6359.0,8,9
+Diamond Harbour,5044.0,8,8
+Hoshangabad,6733.0,8,8
+Kuppam,4644.0,8,9
+Sivakasi,4001.0,8,9
+Alibag,4227.0,8,8
+Aldona,5164.0,8,9
+Mandvi Kachchh District,5793.0,8,8
+Mandla,8103.0,8,10
+Tirwaganj,6389.0,8,8
+Maralia,5747.0,8,8
+Kanigiri,5132.0,8,8
+Kanakapura,3966.0,8,8
+Kanchrapara,5580.0,8,9
+Chittaurgarh,5706.0,8,8
+Jangaon,4467.0,8,8
+Mudigere,5673.0,8,8
+Katra,6491.0,8,12
+Chirawa,7135.0,8,9
+Venkatagiri,8036.0,8,9
+Velur,4888.0,8,9
+Tirupathur Vellore District,8100.0,8,12
+Choutuppal,5043.0,8,8
+Metapally,5435.0,8,9
+Shirur,4958.0,8,8
+Nuvem,4940.0,8,8
+Nurpur,6061.0,8,8
+Sulya,6154.0,8,8
+Chinchani,4702.0,8,9
+Industrial Park Naidupet,6334.0,8,8
+Baddi,5240.0,8,8
+Mahad,6522.0,8,9
+Bodinayakanur,4330.0,8,8
+Ntpc Kaniha Township,7098.0,8,8
+"Vikas Puri, F Block",3957.0,8,8
+Edapally,6390.0,8,9
+Edathala,9453.0,8,15
+Perumbaikad,4580.0,8,8
+Dhampur,5750.0,8,8
+Rohini,6135.0,8,8
+Nayagarh,5885.0,8,8
+Valpoi,5257.0,8,9
+Kalol Gandhinagar District,4706.0,8,9
+Manali,6891.0,8,8
+Mananthavady,5830.0,8,8
+Mandapeta,5666.0,8,9
+Gondal,5997.0,8,8
+Chakdaha,5689.0,8,9
+Baloda Bazar,5348.0,8,8
+Jajpur,6161.0,8,10
+Jagraon,3371.0,8,8
+Jaisalmer,6220.0,8,9
+Bardhaman,5579.0,8,8
+Bapatla,5901.0,8,8
+Bhavani,5053.0,8,8
+Pothreddipalle,6283.0,8,8
+Byasanagar,4466.0,8,8
+Kanke,8609.0,8,9
+Alanthurai,9985.0,8,10
+Burhanpur,8664.0,8,14
+Bungal,7887.0,8,8
+Faridpur Bareilly District,7084.0,8,8
+Goa Velha,5799.0,8,8
+Nasik,4125.0,7,8
+Secundrabad,6572.0,7,9
+Bangaon,5165.0,7,8
+Nabagram Colony,4600.0,7,7
+Gudalur The Nilgiris District,9299.0,7,11
+Dhaulpur,4951.0,7,8
+Hugli Chinsurah,3754.0,7,7
+Punalur,4267.0,7,7
+Guruvayur,6208.0,7,9
+Gunupur,3910.0,7,7
+Vuyyuru,3806.0,7,7
+Bihta Patna District,5313.0,7,7
+Jhumri Tilaiya,4910.0,7,7
+Gurzala,5480.0,7,7
+Nagari,3028.0,7,7
+Jugauli,5667.0,7,11
+Kadodara,5131.0,7,7
+Sakoli,5253.0,7,7
+Adampur,7424.0,7,9
+Bhuntar,5470.0,7,7
+Gummidipoondi,3831.0,7,7
+Kumarapuram,6188.0,7,10
+Bhupalpalle,4252.0,7,7
+Dinanagar,5740.0,7,8
+Puthencruz,3877.0,7,8
+Kishanganj,5212.0,7,7
+Usilampatti,5229.0,7,7
+Kalka,4874.0,7,7
+Phulabani,4719.0,7,7
+Sahibganj,5664.0,7,7
+Sadasivpet,4633.0,7,8
+Sarcarsamakulam,4674.0,7,7
+Kottarakkara,3331.0,7,7
+Atmakur Sri Potti Sriramulu,4359.0,7,7
+Attayampatti,3697.0,7,8
+Attur,5283.0,7,7
+Pinarayi,5453.0,7,7
+Kozhenchery,4538.0,7,7
+Kottuvally,4814.0,7,7
+Badlapur East,5343.0,7,8
+Bhadohi,5027.0,7,7
+Parvathipuram,5048.0,7,7
+Deoband,10156.0,7,11
+Maddur,4883.0,7,7
+Angul,5616.0,7,9
+Paramakudi,4413.0,7,8
+Rajpura,5304.0,7,7
+Rajampet,3930.0,7,8
+Bageshwar,4830.0,7,9
+Baghpat,5344.0,7,7
+Sonapur,4640.0,7,7
+Miraj,4395.0,7,7
+Bermo,5174.0,7,7
+Mira Road East,4382.0,7,7
+Sedam,6259.0,7,8
+Sunabeda,5430.0,7,7
+Tirurangadi,6781.0,7,7
+Nowgong,5923.0,7,7
+Vidisha,4463.0,7,7
+Rai Industrial Area,5311.0,7,8
+Ichapur,3907.0,7,7
+Lunawada,3752.0,7,7
+Keshorai Patan District Bundi,3107.0,7,8
+Kelambakkam,3537.0,7,7
+Vaniyamkulam Ii,4631.0,7,7
+Gajraula,4631.0,7,7
+Chandauli,4790.0,7,7
+Mumbai 400102,7648.0,7,10
+Jehanabad,6242.0,7,8
+Rayadurg,6866.0,7,8
+Rayachoti,4907.0,7,7
+Kamptee,4519.0,7,7
+Gorantla,5364.0,7,8
+Kathgodam,5506.0,7,8
+Tundla Kham,3635.0,7,7
+Tumakuru. Phone Number 9686000855,4338.0,7,7
+Sipcot Thoothukudi,3535.0,7,7
+Karamadai,4421.0,7,7
+Chakradharpur,3883.0,7,7
+Chakan,3963.0,7,7
+Jamuhan,7758.0,7,8
+Kanjikode Industrial Area,3870.0,7,7
+Godda,5728.0,7,7
+Jammalamadugu,3278.0,7,7
+Burla,5204.0,7,7
+Davangere,7066.0,7,9
+Fatehgarh,6504.0,7,7
+Raniganj,5625.0,7,7
+Mirik,6485.0,7,7
+Rampachodavaram,3396.0,7,8
+Mathigiri,5227.0,7,7
+Sivaganga,3855.0,7,9
+Padappai,3855.0,7,8
+Medchal,5881.0,7,7
+Bambooflat,5832.0,7,7
+Siruguppa,5239.0,7,10
+Karimganj,4825.0,7,8
+Palia Kalan,5064.0,7,8
+Kapadvanj,4933.0,7,7
+Padrauna,4904.0,7,7
+Kolazhy,5034.0,7,7
+Barbil,3595.0,7,8
+Koratty,4102.0,7,7
+Ponnur,4191.0,7,7
+Bhimtaal,5248.0,7,7
+Bhowali,5014.0,7,7
+Thane (W),5045.0,7,7
+Thane East,3753.0,7,8
+Thazhuthala,4068.0,6,6
+Atchutapuram Apsez,2483.0,6,6
+Portblair,4068.0,6,6
+Pratapgarh,4072.0,6,6
+Kosamba,4576.0,6,6
+Armur,4654.0,6,6
+Thoothukudi,4821.0,6,6
+Chengamanad,4393.0,6,6
+Chendamangalam,4034.0,6,6
+Baran,4416.0,6,8
+Sambhal,5678.0,6,6
+Samba,3865.0,6,6
+Saligao,3882.0,6,7
+Sanguem,3329.0,6,6
+Sanand,3812.0,6,6
+Kadiri,3807.0,6,6
+Vadanappally,4019.0,6,7
+Ambejogai,6144.0,6,9
+Hanuman Junction,4475.0,6,6
+Aruppukkottai,4007.0,6,7
+Etah,5190.0,6,6
+Kannamangalam Alappuzha District,3851.0,6,6
+Pallikkunnu,4551.0,6,6
+Vellakoil,3103.0,6,6
+Sidhi,5031.0,6,6
+Benaulim,2616.0,6,6
+Belur,4341.0,6,7
+Budgam,4009.0,6,6
+Karivellur,3055.0,6,6
+Markapur,5190.0,6,8
+Mehmedabad,3302.0,6,6
+Jamalpur,3872.0,6,6
+Jajapur,4712.0,6,6
+Calapor,4887.0,6,10
+Shoranur,4192.0,6,7
+Kankavli,4084.0,6,6
+Golabandha,5553.0,6,6
+Gopeshwar,5038.0,6,6
+Dasuya,3523.0,6,6
+Karwi,6655.0,6,8
+Anantnag,4867.0,6,6
+Anandpur Sahib,5971.0,6,6
+Tumsar,4264.0,6,7
+Tripunithura,4295.0,6,6
+Faridkot,4664.0,6,6
+Rasipuram,2705.0,6,6
+Champawat,4712.0,6,6
+Rangareddy,3547.0,6,6
+Rajarhat,4068.0,6,7
+Parlakhemundi,3866.0,6,6
+Pardi,4486.0,6,6
+Parchur,3182.0,6,6
+Raiganj,5086.0,6,6
+Sonbhadra,5805.0,6,7
+Sonapur Gaon,4446.0,6,6
+Bail Hongal,4456.0,6,7
+Chumukedima,4291.0,6,6
+Chowwara,3609.0,6,6
+Mettur,4375.0,6,7
+Shirdi,4732.0,6,6
+Oddanchatram,4238.0,6,6
+Reis Magos,3672.0,6,6
+Choondal,3912.0,6,10
+Udaipurudipur,4183.0,6,6
+Ferrargunj,4194.0,6,6
+Antah,10552.0,6,12
+Malegaon,3795.0,6,7
+Veraval,3195.0,6,6
+Vengurla,4410.0,6,6
+Vengola,3251.0,6,6
+Mahuva,4211.0,6,6
+Kattanam,3813.0,6,6
+Katol,4883.0,6,6
+Anjar,3246.0,6,6
+North Barrackpur,3160.0,6,6
+Basirhat,3848.0,6,6
+"Vasai,Palghar",3513.0,6,6
+Varca,3660.0,6,6
+Moonniyur,3973.0,6,6
+Mulki,4362.0,6,6
+Shahdara,7824.0,6,11
+Selaqui,3547.0,6,6
+Sundarnagar,5931.0,6,6
+Pathanapuram,5081.0,6,6
+Pataudi,4652.0,6,6
+Pavaratty,3188.0,6,7
+Mahoba,4379.0,6,6
+Badvel,6068.0,6,8
+Dera Bassi,3932.0,6,7
+Umbergaon,3106.0,6,6
+Uluberia,3914.0,6,6
+Ulliyeri,3950.0,6,6
+Kamand,3505.0,6,6
+Chinchinim,3461.0,6,6
+Nimbahera,4925.0,6,6
+Neemuch,4432.0,6,6
+Gadarwara,3712.0,6,6
+Quilandy,3978.0,6,6
+Indipur,6560.0,6,10
+East Godavari,4564.0,6,6
+Khanapur,4611.0,6,6
+Lakhisarai,4962.0,6,6
+Gajwel,3564.0,6,6
+Jhabua,3670.0,6,7
+Jeypur,3071.0,6,6
+Varam,3781.0,6,6
+Vaikom,3403.0,6,6
+Kallakurichi,2688.0,6,6
+Chikhli,4347.0,6,7
+Musiri,4249.0,6,7
+Murud,3946.0,6,6
+Talikkulam,3982.0,6,6
+Digras,6516.0,6,7
+Khunti,6261.0,6,7
+Khed,3782.0,6,7
+Payyannur,2933.0,6,6
+Hosdurga,4320.0,6,6
+Dhone,3510.0,6,6
+Dumraon,5640.0,6,7
+Muradnagar,6250.0,6,7
+Nattakam,4454.0,6,6
+Narsampet,3812.0,6,6
+Banka,4987.0,6,7
+Kalameshwar,3331.0,6,7
+Uttar Latabari,4410.0,6,6
+Bantwal,5524.0,6,8
+Kishangarh,5205.0,6,7
+Dowleswaram,3936.0,6,6
+Petlad,2691.0,6,6
+Virar (W),2572.0,6,7
+Virajpet,3568.0,6,6
+Gundlupet,3938.0,6,6
+Gumla,3427.0,6,6
+Tandur,4568.0,6,6
+Kundli Industrial Area,3627.0,6,6
+Kulathummal,3379.0,6,6
+Bijapur,3386.0,6,6
+Honavar,3468.0,6,6
+Kodaikanal,4531.0,6,6
+Thiruvalam,4135.0,6,6
+Bhatapara,4405.0,6,6
+Pulivendula,5377.0,6,6
+Pudupattinam,3630.0,6,6
+Kolachal,3369.0,6,7
+Tehri,3583.0,6,6
+Sao Jose De Areal,2832.0,6,6
+Jowai,4259.0,6,8
+Cheruthuruthi,3280.0,6,6
+Harihar,3759.0,6,6
+Yelamanchili,3785.0,6,6
+Hiriyur,3659.0,6,6
+Hirekerur,2596.0,6,6
+Washim,4238.0,6,7
+Waluj Midc,5610.0,6,8
+Aamby Valley,2544.0,6,6
+Yadgir,3496.0,6,6
+West Delhi,3825.0,5,5
+Warangal Urban,4504.0,5,6
+Adichanalloor,4301.0,5,6
+Kondotty,2831.0,5,5
+Prathipadu,4144.0,5,5
+Thaikattussery,4485.0,5,6
+Tezu,4841.0,5,6
+Dombivili,2355.0,5,5
+Kompally,4236.0,5,5
+Pulgaon,5585.0,5,7
+Podalakur,2736.0,5,5
+Namsai,3928.0,5,7
+Narayanpet,3282.0,5,5
+Salbani,2318.0,5,7
+Nallasopara,3142.0,5,5
+Sanaswadi,3266.0,5,5
+Kadirur,3423.0,5,5
+Vadakkuvalliyur,3933.0,5,5
+Vada,3842.0,5,5
+Gauribidanur,4425.0,5,5
+Yeleswaram,3076.0,5,5
+Haora,3123.0,5,5
+Jhunjhunun,3674.0,5,5
+Garhshankar,3247.0,5,5
+Kahalgaon,4375.0,5,7
+Chethipuzha,4726.0,5,7
+Nagda,4144.0,5,5
+Nagamalaipudukottai,2206.0,5,5
+Nangal,3592.0,5,5
+Sambra,4382.0,5,5
+Salur,2940.0,5,5
+"Plot No.7,Sector 47,Gurgaon",3564.0,5,5
+Pipariya,3240.0,5,5
+Dobaspet Industrial Area,2894.0,5,5
+Kudukkimotta,3766.0,5,6
+Atmakur,4670.0,5,8
+Kulgam,8898.0,5,8
+Dindori,3640.0,5,5
+Gulbarga,2805.0,5,5
+Phusro,4299.0,5,6
+Phillaur,3557.0,5,6
+Phaltan,3171.0,5,5
+Nadia,3076.0,5,6
+Garulia,4000.0,5,5
+Jutogh,3798.0,5,5
+Junnar,3355.0,5,5
+Jogipet,2765.0,5,5
+Kodungallur,5170.0,5,7
+Kodakara,3684.0,5,5
+Bijpur,2424.0,5,5
+Arcot,1773.0,5,5
+Perinad,3875.0,5,5
+Pen,3014.0,5,6
+Neduva,2986.0,5,5
+Barshi,3627.0,5,5
+Sattur,3802.0,5,5
+Sattenapalle,2670.0,5,5
+Ambarnath East,3163.0,5,5
+Utekhol,4120.0,5,5
+Uran Islampur,3995.0,5,5
+Uppala,2396.0,5,5
+Amla,4809.0,5,5
+Dhubri,4149.0,5,5
+Dholka,3575.0,5,5
+Ara,5026.0,5,5
+Khatauli,3508.0,5,5
+"Kharghar,Navi Mumbai",2954.0,5,5
+Qadian,3198.0,5,10
+Idar,5502.0,5,6
+Vilayat Gidc,3381.0,5,7
+Akhnoor,2827.0,5,5
+Khamgaon,2348.0,5,5
+Talasari,3528.0,5,6
+Takhatpur,4954.0,5,6
+Tadipatri,3265.0,5,5
+Dhamnod Dhar District,4481.0,5,6
+Chikhal Kasa,4286.0,5,5
+Murshidabad,3901.0,5,6
+Naugarh,3201.0,5,5
+Nathdwara,4340.0,5,5
+Chemancheri,2981.0,5,5
+Chelakkara,3924.0,5,6
+Narsipatnam,3367.0,5,5
+Liluah,4224.0,5,5
+Khalilabad,5606.0,5,7
+Kgf,4201.0,5,6
+Elampalloor,3991.0,5,5
+Chikodi,3219.0,5,5
+Mumbai 400101,3313.0,5,6
+Barnala,4081.0,5,5
+Barmer,4760.0,5,6
+Sulur,2661.0,5,5
+Sullurupeta,3176.0,5,5
+Maharajganj,4231.0,5,6
+Bodhan,4241.0,5,6
+Biswanath Chariali,5922.0,5,5
+Patratu,5042.0,5,8
+Badlapur West,4444.0,5,5
+Sujanpur,4971.0,5,6
+South 24 Parganas,3370.0,5,5
+Soreng,3212.0,5,5
+Mahasamund,4114.0,5,5
+Anpara,3337.0,5,5
+Kambam,4830.0,5,6
+Amethi Sultanpur District,3243.0,5,5
+Gadwal,3101.0,5,6
+Ghatshila,2523.0,5,6
+"New Town, Kolkata",3165.0,5,5
+New Raipur,3299.0,5,5
+New Panvel,2159.0,5,5
+New Barrackpur,4542.0,5,6
+Annur,3156.0,5,5
+Tiruchengode,3074.0,5,5
+Tiptur,3379.0,5,5
+Elamakkara,3973.0,5,6
+Eddumailaram,5121.0,5,5
+Paravoor,3057.0,5,5
+Vijay Pore,4714.0,5,6
+Venketraipur,4130.0,5,5
+Vasai East,2956.0,5,5
+Varangaon,3452.0,5,5
+Chirakkal,2871.0,5,5
+Moranhat,3195.0,5,5
+Chittorgarh,5005.0,5,6
+Mulamthuruthy,2692.0,5,5
+Mughalsarai,3344.0,5,5
+Majhihara,4472.0,5,5
+Kaveripattinam,4494.0,5,5
+Kattappana,3530.0,5,5
+Anjuna,4387.0,5,5
+Parappanangadi,2704.0,5,5
+Paradip,3189.0,5,5
+Pantheeramkavu,3232.0,5,6
+Bangalore Rural,3763.0,5,5
+Chodavaram,3065.0,5,5
+Kandukur,2858.0,5,5
+Udumalaipettai,3111.0,5,5
+Riico Industrial Area Neemrana,3487.0,5,5
+Rajam,2767.0,5,5
+Bagru,3052.0,5,5
+Sonepur,3604.0,5,5
+Debra,3363.0,5,6
+Dausa,3695.0,5,5
+Panchla,3449.0,5,5
+Panachikkad,3121.0,5,5
+Gooty,2735.0,5,5
+Itarsi,3130.0,5,5
+Datia,3683.0,5,5
+Kasganj,2499.0,5,5
+Karungal,3192.0,5,5
+Palwancha,2342.0,5,5
+Chittaranjan,3148.0,5,5
+Jamui,4497.0,5,5
+Oachira,2445.0,5,5
+Razole,3713.0,5,6
+Bazpur,3865.0,5,5
+Bathalapalle,2911.0,5,6
+Raisen,4780.0,5,5
+Rairangpur,3171.0,5,5
+Eranholi,3332.0,5,5
+Mangaon,2530.0,5,5
+Dankuni,3157.0,5,5
+Tiruttani,3007.0,5,5
+Dabhoi,5092.0,5,5
+Dalhousie,2942.0,5,5
+Chockli,3710.0,5,6
+Rau,4414.0,5,6
+Beltangadi,2492.0,5,5
+Ranebennur,3268.0,5,5
+Milak,5008.0,5,5
+Kanyakumari,2458.0,5,5
+Kankipadu,3323.0,5,5
+Kanker,4836.0,5,6
+Pallipalayam,2417.0,5,5
+Palasa Kasibugga,3431.0,5,5
+Central Delhi,4376.0,5,6
+Candolim,2601.0,5,5
+Ballepalle,4762.0,5,8
+Sidhpur,3782.0,5,5
+Melur,3489.0,5,5
+Shyamnagar,3358.0,5,5
+Goalpara,3483.0,5,5
+Jamtara,3230.0,5,5
+Gohana,4274.0,5,6
+"Colachal, Kanya Kumari District",5088.0,5,8
+Thikkody,3704.0,5,5
+Thane Dist,3123.0,5,5
+Bhongir,2362.0,5,5
+"Pimpri Chinchwad, Pune",3892.0,5,5
+Potheri,2800.0,5,5
+Prithvipur,3356.0,5,5
+Hansi,3759.0,5,6
+Hata,2620.0,5,5
+Abohar,3739.0,5,5
+Hindalco Industries Ltd,2744.0,5,5
+Wayanad,2977.0,5,5
+Yenagudde,3322.0,4,6
+Warud,1803.0,4,4
+Hindaun,4356.0,4,6
+Hindupur,2866.0,4,4
+Hinganghat,2882.0,4,4
+Yeola,2760.0,4,4
+Hardwar,3204.0,4,4
+Salcete,1895.0,4,4
+Nalasopara East,2217.0,4,4
+Baragaon,3858.0,4,4
+Gauripur,2161.0,4,4
+Ambala City,2769.0,4,4
+Gavaravaram,3013.0,4,8
+Chennur,1876.0,4,4
+Naigaon East,2353.0,4,5
+Nagrota,3453.0,4,4
+Nagarkurnool,2483.0,4,4
+Chennai.,1455.0,4,4
+Nandigama,2347.0,4,4
+Pipili,4608.0,4,5
+Pinjore,2752.0,4,4
+Ashoknagar,2254.0,4,4
+"Koyilandy, Kozhikode",4691.0,4,8
+Chunar,3433.0,4,4
+Sindri,2513.0,4,4
+Sindhnur,2435.0,4,5
+Ettimadai,1936.0,4,4
+Kanniyakumari District,3401.0,4,6
+Farakka Barrage Township,2771.0,4,4
+Falakata,2765.0,4,5
+Pala,2384.0,4,4
+Paduvilayi,1811.0,4,4
+Aliganj,3467.0,4,5
+Meenangadi,2772.0,4,4
+Balasore,2209.0,4,4
+Mauganj,3362.0,4,5
+Matla,2252.0,4,4
+Mejia Thermal Power Township,3102.0,4,4
+Balotra,2984.0,4,4
+Dakshina Kannada,2982.0,4,4
+Dahod,2152.0,4,4
+Cumbum,3073.0,4,4
+Sircilla,2230.0,4,4
+Balaramapuram,1925.0,4,4
+Balachaur,2367.0,4,4
+Fatehpur,3063.0,4,4
+Behror,2769.0,4,4
+Begowal,5293.0,4,7
+Challapalle,2027.0,4,4
+Belpahar,2570.0,4,4
+Belghoria,2806.0,4,4
+Rangia,4942.0,4,6
+Rampura Phul,2937.0,4,5
+Chaksu,3729.0,4,4
+Mirzapur,1947.0,4,4
+Ramanattukara,2641.0,4,4
+Ramanagara,3035.0,4,4
+Raman,2105.0,4,4
+Karimpur,3377.0,4,4
+Mangattidam,2665.0,4,4
+Mangalya,3067.0,4,4
+Sirkali,3601.0,4,4
+Karauli,4838.0,4,7
+Karanjia,2694.0,4,5
+Andipatti Jakkampatti,3614.0,4,4
+Tivim,2923.0,4,4
+Titagarh,2113.0,4,4
+Tiruvethipuram,3280.0,4,4
+Dadri,2617.0,4,4
+Marigaon,2105.0,4,4
+Mariani,2659.0,4,4
+Eravu,1798.0,4,4
+Jaggampeta,3745.0,4,4
+Pallippuram Thiruvananthapuram District,3219.0,4,4
+Ramnagar,4672.0,4,6
+Mettupalayam Coimbatore District,2613.0,4,4
+Shirpur,2391.0,4,4
+Obra,4076.0,4,5
+"Nuvem.   ( Do Not Ring The Door Bell, Call B4 Comg",3645.0,4,6
+Rehambal,2376.0,4,5
+Batlagundu,2450.0,4,4
+Chagallu,2196.0,4,4
+Pachora,2306.0,4,4
+Otur,1673.0,4,4
+Shikohabad,2357.0,4,4
+Ramgarh,3523.0,4,4
+Rameswaram,1311.0,4,4
+Jatari,2404.0,4,4
+Rajgir,3981.0,4,4
+Baguiati,2590.0,4,4
+Baggar,1959.0,4,4
+Mangaldoi,1984.0,4,4
+Boudh,2482.0,4,4
+Pandharkaoda,3080.0,4,5
+Pandalam,3036.0,4,5
+Gokavaram,2648.0,4,5
+Gonikoppal,2705.0,4,4
+Daryapur Banosa,2186.0,4,4
+Dariba,2748.0,4,4
+Mandideep,3234.0,4,6
+Kathaura,2335.0,4,4
+Karunagappally,3214.0,4,5
+Karkala,2638.0,4,5
+Deesa,2431.0,4,4
+"Makthal,Narayanpet Dist",1949.0,4,4
+Eranakulam,3100.0,4,5
+Islampur,2808.0,4,4
+Papanasam,2370.0,4,4
+Panmana,1800.0,4,4
+Kangayampalayam,3213.0,4,4
+Kanekal,3868.0,4,4
+Kandi,3641.0,4,4
+Udumbanchola,2628.0,4,4
+Amreli,3129.0,4,4
+Feroke,2113.0,4,4
+Chirkunda,2624.0,4,4
+Basavakalyan,2061.0,4,4
+Barwani,3140.0,4,4
+Jaygaon,3320.0,4,4
+Kawardha,2270.0,4,4
+Rahara,5025.0,4,5
+Akurdi,2661.0,4,4
+Vengathur,2271.0,4,4
+Jangipur,2602.0,4,4
+Alipurduar,2694.0,4,4
+Varapuzha,2648.0,4,4
+Chittur,1903.0,4,4
+Chittoor District,2801.0,4,4
+Mugkalyan,2580.0,4,4
+Shahpur,2575.0,4,4
+Shahbad,3355.0,4,5
+Shahada,2772.0,4,4
+Vengara,3387.0,4,4
+Inkollu,4067.0,4,4
+Dehri,2935.0,4,4
+Srinagar Garhwal,2677.0,4,4
+Mahrajganj Mahrajganj District,3448.0,4,4
+Mahmudabad,1767.0,4,4
+Anuppur,2591.0,4,4
+Fazilka,3593.0,4,4
+Upleta,2699.0,4,4
+Uliyazhathura,2005.0,4,4
+Chandpur,3194.0,4,4
+New Delhidelhi,2543.0,4,4
+Nerul,3462.0,4,4
+Chanchal,2967.0,4,4
+Chimur,3305.0,4,5
+Tirthahalli,2125.0,4,4
+Thuraiyur,3750.0,4,4
+Egra,2415.0,4,4
+Kayalpattinam,3341.0,4,4
+Madhapar,4294.0,4,4
+Suratgarh,1714.0,4,4
+Surajgarh,2252.0,4,4
+Sunam,3528.0,4,4
+"Mahadevapura, Bangalore",6529.0,4,6
+Bishunipur,3215.0,4,4
+Pattambi,1895.0,4,4
+Paschim Medinipur,1902.0,4,4
+Pattiom,1937.0,4,4
+Bhadreswar,4108.0,4,5
+Bhachau,4963.0,4,6
+Raebareli,3224.0,4,6
+Sullia,3560.0,4,5
+Badepalle,4435.0,4,6
+Bade Bacheli,2586.0,4,4
+Srinivaspur,2854.0,4,4
+Khagaria,2320.0,4,4
+Kesinga,3578.0,4,4
+Devarapalli,2348.0,4,4
+Madhira,1697.0,4,4
+Chimbel,2655.0,4,4
+Mumbaimumbai,1901.0,4,4
+Mumbai 400030,2513.0,4,4
+Gadchiroli,2126.0,4,4
+Gandhi Nagar,2406.0,4,5
+Ganaur,2543.0,4,4
+Ganapathipuram,2028.0,4,4
+Kalol Panch Mahals District,1837.0,4,4
+Baroda,4353.0,4,6
+Chavakkad,2526.0,4,4
+Nebadhai Duttapukur,3403.0,4,4
+Alok City,3767.0,4,4
+Vaijapur,3406.0,4,4
+Kalliyoor,3376.0,4,4
+Musabani,3429.0,4,4
+Murakambattu,2971.0,4,4
+Nabha,3516.0,4,5
+Nabarangapur,2030.0,4,4
+Narsinghpur,3317.0,4,4
+Narkatiaganj,1966.0,4,4
+Dewa,1923.0,4,4
+Lucknowlucknow,2678.0,4,5
+Loni Kalbhor,2480.0,4,4
+Lilong Imphal West,2514.0,4,4
+Khajuraho,3267.0,4,4
+Edathiruthy,1968.0,4,4
+Khaira Bari,4155.0,4,4
+Khailar,4126.0,4,4
+Kureekkad,2447.0,4,4
+Kurattissery,3039.0,4,4
+Kurali,2632.0,4,4
+Thottiyam,2491.0,4,5
+Radhapuram,2689.0,4,7
+Bhanjanagar,3231.0,4,4
+Pattamundai,2746.0,4,5
+Indapur,3462.0,4,4
+Ajnala,2446.0,4,4
+Perumanna,2456.0,4,4
+Khardah,2599.0,4,4
+Khambhat,1929.0,4,4
+Ayoor,2780.0,4,4
+Ayodhya,3093.0,4,4
+Macherla,2315.0,4,4
+Vakkom,1862.0,4,4
+Bina,4011.0,4,4
+Pehowa,3768.0,4,6
+Peddapuram,1872.0,4,4
+Ib Themal Power Plant Banharpali Township,2860.0,4,4
+Huzurabad,3156.0,4,4
+Huzur Nagar,2509.0,4,4
+Barpeta Road,3355.0,4,4
+Barpeta,3544.0,4,4
+Chhibramau,2895.0,4,4
+Chhatrapur,3084.0,4,4
+Mylavaram,2715.0,4,5
+Ambedkar Nagar,2043.0,4,4
+Nadim Tiruvuru,2065.0,4,4
+Dharapuram,2203.0,4,4
+Lachhmangarh,3398.0,4,4
+Kurseong,2911.0,4,4
+Avinashi,2133.0,4,4
+Puttaparthi,2081.0,4,4
+Puthunagaram,2177.0,4,4
+Purnea,3252.0,4,4
+Punjaipuliampatti,2868.0,4,4
+Bikramganj,2721.0,4,5
+Tamluk,2605.0,4,5
+Tambaram,1572.0,4,4
+Talcher,3110.0,4,4
+Khatima,3159.0,4,4
+Thripunithura,3002.0,4,4
+Arani Tiruvannamalai District,2889.0,4,6
+Arani Thiruvallur District,3879.0,4,5
+Periyanaickenpalayam,2073.0,4,4
+Perakam,3745.0,4,6
+Bindki,3006.0,4,4
+Koipady,2464.0,4,4
+Sasaram,2972.0,4,4
+Bansda,2009.0,4,4
+Bansberia,2330.0,4,4
+Sardarshahar,6058.0,4,7
+Sanivarapupeta,2600.0,4,4
+Nadbai,5515.0,4,5
+Ganj Dundwara,2055.0,4,4
+Ganganagar,3738.0,4,4
+Sagwara,2323.0,4,4
+Garoth,2933.0,4,5
+Jsw Steel Plant Township,2734.0,4,4
+Koil Palayam,4227.0,4,5
+Kodinar,2097.0,4,4
+Kizhakkummuri,3063.0,4,4
+Kinnigoli,2960.0,4,6
+Kovvur,1365.0,4,4
+Kottayam District,2236.0,4,4
+Kottamkara,3308.0,4,4
+Kottakkal,1754.0,4,4
+Kothakota,2362.0,4,5
+Taranagar,4735.0,4,4
+Tangutur,3464.0,4,5
+Tangi,2819.0,4,4
+Kozikode,2276.0,4,4
+Dist Thane,3742.0,4,4
+Diphu,2801.0,4,4
+Dinhata,1828.0,4,4
+Hole Narsipur,2931.0,4,4
+Ahemdabad,3494.0,4,4
+Dilshad Garden,2678.0,4,5
+Kudur,2068.0,4,4
+Haripal,1676.0,4,4
+West Tripura,2682.0,4,5
+Agar,3103.0,4,4
+Yellandu,3640.0,4,5
+Koratla,2997.0,4,4
+Koppa,2041.0,4,4
+Warora,2768.0,4,5
+Asika,3528.0,4,4
+Ashta,3138.0,4,4
+Kollancode,2504.0,4,4
+Kolambe,2281.0,4,4
+Kolaghat,2921.0,4,4
+Ariyalur,2830.0,4,4
+Pilicode,4454.0,4,10
+Bharthana,3166.0,4,4
+Ponkunnam,2707.0,4,4
+Jamkhandi,3100.0,4,4
+Gobardanga,2617.0,4,4
+Asaripallam,2918.0,4,4
+Thirumangalam,3430.0,4,5
+Thane - West,3043.0,4,4
+Dombivili East,2496.0,4,4
+Athiyannur,1679.0,4,4
+Athirampuzha,1957.0,4,4
+Bhota,3227.0,4,4
+Bhimadole,3200.0,4,4
+Ponneri,1946.0,4,4
+Bhayander (Easy),3270.0,4,4
+Hanumangarh,3304.0,4,5
+Halol,2569.0,4,4
+Halisahar,2603.0,4,4
+Walajapet,2480.0,4,4
+Hijuli,1968.0,3,3
+West Nimar,3554.0,3,3
+West Godavari,2873.0,3,4
+Hajira,1587.0,3,3
+Haddo,2461.0,3,3
+Haliyal,3164.0,3,3
+"Walkeshwar,Mumbai",2860.0,3,3
+Hassan (Amazon Arun),1403.0,3,3
+Harnaut,2234.0,3,3
+Harina,1683.0,3,3
+Zira,1126.0,3,3
+Zamania,2650.0,3,3
+Yerraguntla,2439.0,3,3
+"Kondapur, Hyderabad",1444.0,3,3
+Bhatpar Rani,3168.0,3,3
+Pimple Gurav,2806.0,3,3
+Pimpri Chinchwad Pune,2840.0,3,4
+Aimanam,3779.0,3,4
+Vishakapatnam,2517.0,3,3
+Vishrampur,2535.0,3,3
+Vythiri,1612.0,3,3
+"Wagholi, Pune",2741.0,3,4
+Walajabad,1869.0,3,3
+Holehonnur,3417.0,3,3
+Honnavar,2132.0,3,3
+Hoovina Hadagalli,1383.0,3,3
+Pettai,1401.0,3,3
+Bidadi,1529.0,3,3
+Phalodi,2669.0,3,3
+Phulia,2227.0,3,3
+Kinathukadavu,1133.0,3,3
+Kiratpur,1389.0,3,3
+Kiriburu,1908.0,3,3
+Dongargarh,1840.0,3,3
+"Kukatpally, Hyderabad",2012.0,3,4
+Dipka,1882.0,3,3
+Kumarghat,1797.0,3,4
+Kumbalangy,2248.0,3,3
+Kumily,2310.0,3,3
+Krishnapuram,1741.0,3,3
+Krishnarajpet,2157.0,3,3
+Kudlu,1761.0,3,3
+Tanda Ambedkar Nagar District,3281.0,3,4
+Tarakeswar,2218.0,3,3
+Kotagiri,1428.0,3,3
+Kotputli,2435.0,3,3
+Kuzhithurai,2279.0,3,4
+Dharmanagar,2507.0,3,3
+Aralvaimozhi,1745.0,3,3
+Arambagh,1785.0,3,3
+Areraj,3206.0,3,4
+Thullur,2452.0,3,4
+Kheda,1458.0,3,3
+Kheri,3150.0,3,3
+Kichha,3040.0,3,4
+Dibiyapur,2793.0,3,3
+Didwana,1582.0,3,3
+Taloda,2123.0,3,3
+Talwara,2548.0,3,3
+Tamnar,1762.0,3,3
+Aut,2011.0,3,3
+Kunnathur,2499.0,3,4
+Tadepalli,3380.0,3,4
+"Tadigadapa,Vijayawada",2307.0,3,4
+Tadong,2741.0,3,5
+Ayacode,2314.0,3,3
+Azhikode,2277.0,3,3
+Lakhipur Cachar District,1544.0,3,4
+Lanka,1764.0,3,3
+Khanakul I,1753.0,3,4
+East Khasi Hills,1787.0,3,5
+Edacheri,1501.0,3,3
+Kharghar,2559.0,3,3
+"Kharghar, Navi Mumbai",1641.0,3,3
+Khariar,2902.0,3,3
+Kurumpilavu,5289.0,3,8
+Kuruvattur,2050.0,3,3
+Kuthuparamba,1993.0,3,3
+Babugarh,2429.0,3,3
+Madakasira,2665.0,3,3
+Dergaon,2037.0,3,3
+Khairthal,1955.0,3,3
+Edavanakad,1796.0,3,3
+Khambhalia,1853.0,3,3
+Leh Ladakh,4206.0,3,4
+Leimakhong Town,6498.0,3,10
+"Liluah,Howrah",1970.0,3,3
+Lohardaga,1496.0,3,3
+Dhar,1142.0,3,3
+Dhakholi,2403.0,3,3
+Lunglei,1364.0,3,3
+Lakhimpur Kheri,2438.0,3,4
+Badami,2244.0,3,3
+T Narsipura,2428.0,3,3
+Daund,1568.0,3,4
+Thumbe,2322.0,3,3
+Thuvakudi,1975.0,3,3
+Tirora,2138.0,3,3
+Delhi Cantt,2098.0,3,3
+Deoli,3050.0,3,3
+Badnawar,2733.0,3,3
+Badra,1876.0,3,3
+Sri Madhopur,1937.0,3,6
+Sricity,2669.0,3,3
+Mahnar Bazar,2183.0,3,3
+Sringeri,1449.0,3,3
+Badgam,2024.0,3,3
+Sukhchar,2041.0,3,4
+Maduranthakam,2057.0,3,3
+Machhiwara,2043.0,3,3
+Somandepalle,1573.0,3,3
+Bagepalli,2056.0,3,3
+Anupuram,1928.0,3,3
+Ankleshwr,1689.0,3,3
+Ankola,1835.0,3,3
+Annamalai Nagar,2290.0,3,5
+Kattur,3738.0,3,5
+Maihar,1567.0,3,3
+Makrana,1999.0,3,3
+Dehra H.O,3558.0,3,4
+Malappuram P O,3065.0,3,8
+Malaut,1511.0,3,3
+Malerkotla,2339.0,3,3
+"Malpur Road, Modasa",2851.0,3,6
+Malur,2335.0,3,4
+Malur Industrial Area,1751.0,3,3
+Baheri,1695.0,3,3
+Bahjoi,1909.0,3,3
+Baihar,2086.0,3,3
+Mangalvedha,2353.0,3,3
+Mangrulpir,1090.0,3,3
+Erattupetta,1978.0,3,3
+Ernakulam District,2622.0,3,3
+Kasauli,2417.0,3,3
+"Kataram, Jayashankar Bhupalapally District",1784.0,3,3
+Enkakkad,1647.0,3,3
+Manalmedu,4369.0,3,6
+Mandamarri,1344.0,3,3
+Mandhar Industrial Area,2401.0,3,3
+Mandi Govindgarh,2684.0,3,3
+Danapur,1716.0,3,3
+Malwan,2788.0,3,3
+Dahi,3648.0,3,3
+Mannar,1915.0,3,3
+Mannarkad I,2300.0,3,3
+Mansarovar (Ksmothe),1293.0,3,3
+Manugur,2321.0,3,4
+Curtorim,1313.0,3,3
+Titabor Town,1777.0,3,3
+Titlagarh,2424.0,3,3
+Tohana,1730.0,3,3
+"Andheri East, Mumbai",2345.0,3,3
+Town Mapusa,1846.0,3,3
+Trichur,3171.0,3,4
+Karanja Lad,2130.0,3,3
+Dantewada,3003.0,3,3
+Sohagpur,2789.0,3,4
+Baharagora,2436.0,3,3
+Mawana,1096.0,3,3
+Mawlai,1576.0,3,4
+Meenachil,1593.0,3,3
+Kannanoor,1594.0,3,3
+Kannauj,2213.0,3,3
+"Kanuvai, Coimbatore",3930.0,3,3
+Kapkot,1870.0,3,3
+Singarayakonda,2477.0,3,3
+Sinnar,1540.0,3,3
+Sipcot Perundurai,2077.0,3,3
+Sirhind,2113.0,3,3
+Martur,2519.0,3,3
+Matenhail,2241.0,3,3
+Cooch Behar,3770.0,3,4
+Maniyat,1654.0,3,3
+Manmad,1623.0,3,3
+Miramar,3255.0,3,4
+Farrukhnagar,1552.0,3,3
+Tufanganj,1593.0,3,3
+Tuljapur,1787.0,3,3
+Meghraj,1858.0,3,3
+Bandia,1430.0,3,3
+Sholingur,1950.0,3,3
+Shopian,3033.0,3,3
+Shrigonda,1363.0,3,3
+Colva,2680.0,3,3
+Mehkar,1668.0,3,3
+Merces,1826.0,3,3
+Sidlaghatta,2694.0,3,3
+Sikandarabad Industrial Area,2126.0,3,3
+Ballabgarh,2365.0,3,3
+Ballarpur,2687.0,3,3
+Fci Township,1669.0,3,3
+Ferozepur Jhirka,2299.0,3,3
+Ancharakandy,2180.0,3,3
+Udalguri,1329.0,3,3
+Udgir,1532.0,3,3
+Kanhirode,1921.0,3,3
+Choglamsar,2547.0,3,3
+Chopda,1937.0,3,3
+Shamshabad,1270.0,3,3
+Sheopur,3710.0,3,4
+Banbasa,1123.0,3,3
+Bandel,1812.0,3,3
+Mokameh,2913.0,3,3
+Chitrakoot,2741.0,3,3
+Churachandpur,2257.0,3,3
+Mihijam,2460.0,3,3
+Mungeli,1536.0,3,3
+Umarkote,1488.0,3,3
+Kanchikacherla,1560.0,3,3
+Fatwah,2561.0,3,3
+Shahabad,1444.0,3,3
+"Shahunagar, Dharavi,Mumbai",1475.0,3,3
+Bangalore North,1841.0,3,3
+Mukerian,3187.0,3,3
+Muktsar,2057.0,3,3
+Mulagumudu,2017.0,3,3
+Mormugao,2919.0,3,4
+Muddanur,1598.0,3,3
+Mudhol,2211.0,3,3
+Chippada Pharma Sez,1799.0,3,3
+Chitapur,2483.0,3,3
+Chitgoppa,2620.0,3,3
+Musafirkhana,2449.0,3,3
+Muthukulam,1715.0,3,3
+Chicalim,2104.0,3,3
+Chickballapur,1141.0,3,3
+Chikmagalur,1711.0,3,3
+Kalpi,1599.0,3,3
+Kalyan E,1244.0,3,3
+"Kalyan, Thane",2545.0,3,3
+Fort.Mumbai,1986.0,3,5
+Gadag,1438.0,3,3
+Mumba,2573.0,3,3
+Mumbai -400064,1880.0,3,3
+Chinsurah,1791.0,3,3
+Chintalapudi,1430.0,3,3
+Mundera Bazar,3249.0,3,4
+Mundra,1963.0,3,3
+Nadaun,2427.0,3,3
+Sankari,2384.0,3,3
+Sarigam,2488.0,3,3
+Sarita Vihar,2367.0,3,3
+Uravakonda,2479.0,3,3
+Usgao,2535.0,3,3
+Uthukkottai,1149.0,3,3
+Uttam Nagar,2432.0,3,3
+Ambattur,1154.0,3,3
+Kalinga Nagar Industrial Area,1880.0,3,3
+Satyavedu,2185.0,3,3
+Sausar,1047.0,3,3
+Sector 22 B,2663.0,3,3
+N.Delhi,2216.0,3,3
+Nadapuram,1921.0,3,3
+Murbad,2058.0,3,3
+Nagrota Bagwan,1858.0,3,3
+Cheppad,1961.0,3,3
+Cherpu,3468.0,3,4
+Najafgarh,3600.0,3,4
+Nalagarh,2439.0,3,3
+Samrala,2133.0,3,3
+Kagal,1667.0,3,3
+Kagaznagar,1744.0,3,3
+Ganjimutt,2086.0,3,3
+Kaikalur,1806.0,3,3
+Kaimganj,1771.0,3,3
+Kajora,1930.0,3,3
+Kakkanadu.Ernakulam,1473.0,3,3
+Kaladhungi Haldwani,3009.0,3,3
+Gangoh,1825.0,3,3
+Nadathara,1919.0,3,3
+Samalkot,1633.0,3,3
+Barauni Ioc Township,1523.0,3,3
+Gauriganj,2417.0,3,3
+Vadakkekara,2407.0,3,3
+Vadakkummuri,1931.0,3,3
+Amaravathi,1680.0,3,3
+Vaghodia,2425.0,3,3
+Kachchh,1813.0,3,3
+Kadi,1933.0,3,3
+Sanchore,1889.0,3,3
+Baramula,1874.0,3,3
+Nallasopara East,2369.0,3,3
+Nallasopra East Mumbi,1331.0,3,3
+Namagiripettai,2111.0,3,3
+Chennai 600042,3343.0,3,3
+Chevvoor,2627.0,3,5
+Navimumbai,1731.0,3,3
+Nawalgarh,1549.0,3,3
+Jhargram,1558.0,3,3
+Ghansoli,1598.0,3,3
+Joda,1569.0,3,3
+Gauri Bazar,1921.0,3,3
+Nanjangud,3101.0,3,3
+Nanjikottai,2113.0,3,3
+Nanmanda,1262.0,3,3
+Nannilam,2287.0,3,3
+Sabang,1410.0,3,3
+Salakati,3016.0,3,3
+Barhalganj,1899.0,3,3
+Narasimharajapura,2273.0,3,4
+Narasingapuram Vellore District,2064.0,3,3
+Nambol,2394.0,3,3
+Nirjuli,1616.0,3,3
+Njarackal,2195.0,3,3
+Nohar,3822.0,3,4
+Ribander,2390.0,3,4
+Jaysingpur,2153.0,3,3
+Valanchery,2652.0,3,7
+Vallachira,2222.0,3,3
+Vanjipalayam,2983.0,3,4
+Jetpur Navagadh,1698.0,3,3
+Nazira,2039.0,3,3
+Chatra,2030.0,3,3
+Roing,2372.0,3,3
+Rosera,2330.0,3,3
+Rupnarayanpur,1669.0,3,3
+Nashik. Gst No. 27Alxpd3261A1Z9,1132.0,3,3
+Naugachhia,3572.0,3,4
+Renigunta,2503.0,3,3
+Repalle,1839.0,3,3
+"Old Panvel, Navi Mumbai",1731.0,3,4
+Varanasivaranasi,2295.0,3,3
+Allur,4112.0,3,5
+Janjgir,1784.0,3,3
+Jaora,2751.0,3,3
+Ghatampur,1231.0,3,3
+Basavana Bagevadi,2930.0,3,3
+Bassein,2395.0,3,3
+Roha,2146.0,3,4
+Ntpc Simhadri Township,1317.0,3,3
+Numaligarh Refinery Township,1575.0,3,3
+Changodar Gidc,2317.0,3,3
+Changsari,2640.0,3,3
+Nidadavole,1708.0,3,3
+Cachar,1995.0,3,3
+Gobra Nawapara,1949.0,3,4
+Jallaram,3088.0,3,3
+Jalor,1827.0,3,3
+Jamai,2118.0,3,3
+Ranaghat,2450.0,3,3
+Ranbirsinghpora,2374.0,3,3
+Beldanga,2186.0,3,3
+"Chalakudy , Thrissur",4314.0,3,5
+Chalthan,2005.0,3,3
+Ratangarh,2176.0,3,3
+"Ravet, Pune",1645.0,3,3
+Beed,1951.0,3,3
+Othakadai,1865.0,3,3
+Othukkungal,2647.0,3,6
+Bawal,1799.0,3,3
+Bengalur,1212.0,3,3
+Bengaluru 560037,5336.0,3,5
+Pallippuram Alappuzha District,1647.0,3,3
+Pamidi,1355.0,3,3
+Pamur,1233.0,3,3
+"Vashi, New Mumbai.",1128.0,3,3
+Vasind,3267.0,3,3
+Vatakara,1523.0,3,3
+Veerapandianpattinam,3797.0,3,5
+Alangulam Tirunelveli District,1980.0,3,5
+Velim,1887.0,3,3
+Vellanikkara,1424.0,3,3
+Jahangirabad,1954.0,3,3
+Padmanabhapuram,2119.0,3,3
+Palacoderu,2259.0,3,3
+Palitana,1683.0,3,3
+Rajgurunagar Khed,1431.0,3,3
+Panruti,1434.0,3,3
+Borsad,1811.0,3,3
+Irugur,1735.0,3,3
+Isagarh,1462.0,3,3
+Isnapur,1624.0,3,3
+Gola Gokarannath,1947.0,3,3
+Gondia,1814.0,3,3
+Jagat Puri,1669.0,3,3
+Jaggaiahpet,1369.0,3,3
+Buldana,1529.0,3,3
+Butibori Midc,2870.0,3,3
+Brahmapur,1731.0,3,3
+Brahmapuri,1894.0,3,3
+Brahmavar,1158.0,3,3
+Belthara Road,3778.0,3,3
+Patancheru,3210.0,3,3
+Bobbili,2207.0,3,3
+Iringal,1507.0,3,3
+Vetapalem,1634.0,3,3
+Iringaprom,1897.0,3,3
+"Iritty,Kannur",2861.0,3,4
+Parassala,1779.0,3,3
+Paratwada,3863.0,3,5
+Raghunathpur,1456.0,3,3
+Bengalurubangalore,2682.0,3,3
+Bestawaripeta,2315.0,3,3
+Betalbatim,1394.0,3,3
+Pargi,1719.0,3,3
+Parner,1549.0,3,3
+Rajauri,1798.0,3,3
+Rajgarh Rajgarh District,2780.0,3,3
+Vikas Puri,2954.0,3,3
+Airoli,1793.0,3,3
+Akbarpur Near Kanpur,1396.0,3,3
+Ichchapuram,3339.0,3,3
+Igatpuri,2934.0,3,3
+Ilayangudi,2103.0,3,3
+Ilkal,1787.0,3,3
+Patti,1237.0,3,3
+Raghogarh,3098.0,3,4
+Bhaderwah,1789.0,3,3
+Pattukkottai,2925.0,3,4
+Pauri Garhwal,1285.0,3,3
+Parwanoo,2205.0,3,3
+Bokaro,2751.0,3,3
+Bokaro Thermal Township,1754.0,3,3
+Pasighat,3553.0,3,5
+Peruvilai,1977.0,3,3
+Pethapur,1993.0,3,3
+"Hoskote, Bangalore",2018.0,3,3
+Hospet,2130.0,3,3
+Gudivada,2297.0,3,3
+Hunsur,1613.0,3,3
+Hyderabad (500034),1565.0,3,3
+Gtb Nagar,2387.0,3,4
+Hyderbad,2399.0,3,5
+Aland,2011.0,3,3
+Vijayapura,1947.0,3,3
+Bishnupur Bankura District,1850.0,3,3
+Perecherla,2471.0,3,3
+Perinjanam,1856.0,3,3
+Periyakulam,2702.0,3,4
+"Perole,Nileshwar P.O, Kasaragod District",1883.0,3,3
+Bhunter,2093.0,3,3
+Bhuvanagiri,1251.0,3,3
+Biccavolu,1483.0,3,3
+Hosanagara,1727.0,3,3
+"Vindhyanagar, Singrauli",1808.0,3,3
+Viralimalai,3703.0,3,5
+Virar East,2101.0,3,3
+Ahmed Nagar,993.0,3,3
+Ahore,2111.0,3,3
+Guntur District,2064.0,3,3
+Hosdurg,2209.0,3,3
+Bilha,3261.0,3,4
+Puthuppally,1715.0,3,3
+Bhainsa,1554.0,3,3
+Bhalwal,2311.0,3,3
+Perumbaikad - Kottayam,2935.0,3,4
+Kondapi,2611.0,3,5
+Hingoli,2490.0,3,3
+Bhavanisagar,1406.0,3,3
+Poothakkulam,2278.0,3,4
+Porathissery,1452.0,3,3
+Porayar,2435.0,3,3
+Pimpri Pune,1569.0,3,3
+Pittalavanipalem,1629.0,3,3
+Pochampalli,2513.0,3,3
+Podakkudi,3309.0,3,6
+Bhind,1900.0,3,3
+Puduvayal,2171.0,3,5
+Pulwama,1259.0,3,3
+Pune Kalyani Nagar,2099.0,3,3
+Bhatkal-Uttara Kannada,2472.0,3,3
+Bhatkuli,3012.0,3,3
+Doddaballapur,2235.0,3,3
+Kottakuppam,1198.0,3,3
+Kottaram,2696.0,3,3
+Koyyalagudem,2522.0,3,3
+Thiruthangal,1467.0,3,3
+Thiruthuraipoondi,3278.0,3,4
+Thisayanvilai,1743.0,3,3
+Ariyallur,2934.0,3,3
+Korwa,1792.0,3,3
+Dombivali E,2200.0,3,3
+Kosi Kalan,2093.0,3,3
+Telhara,1688.0,3,3
+Terdal,2305.0,3,3
+Thalakkulathur,1365.0,3,3
+Atholi,2462.0,3,3
+Kondagaon,1819.0,3,3
+Zarugumilli,2385.0,2,2
+लखनऊ,2003.0,2,2
+Yellapur,1792.0,2,2
+Adbhar,1882.0,2,3
+Halwara,1158.0,2,2
+Achanta,891.0,2,2
+Wcl Umred,870.0,2,2
+Afzalgarh,1708.0,2,2
+Adra,1264.0,2,2
+Adinad,1306.0,2,2
+Warangal Rural,1141.0,2,2
+Ahmadabad,1465.0,2,2
+Ahiwara,991.0,2,2
+Aheri,1082.0,2,2
+Ahemedabad,1823.0,2,2
+Agiripalle,1412.0,2,2
+Agarpara,792.0,2,2
+Agar Malwa,886.0,2,2
+Wada,1534.0,2,2
+Vylathur,1204.0,2,2
+"Vrindavan, Mathura",1320.0,2,2
+Hanskunda,814.0,2,2
+Voletivaripalem,1327.0,2,2
+Vita,740.0,2,2
+Vissannapet,1332.0,2,2
+Ahmadpur,1079.0,2,2
+Villianur Taluk,1600.0,2,2
+Vilappilsala,700.0,2,2
+Akividu,1733.0,2,2
+Akalgarh,1745.0,2,2
+Vilangad,1034.0,2,2
+Alamuru,1174.0,2,2
+Alagappapuram,1708.0,2,4
+Vijapur,1112.0,2,2
+Vijainagar Ajmer District,1289.0,2,2
+Vicarabad,752.0,2,2
+Vettaikaranpudur,922.0,2,2
+Haripad,1542.0,2,2
+Haringhata Farm,1013.0,2,2
+Hari Nagar,1262.0,2,2
+Hargaon,929.0,2,2
+"Hajipur, Vaishali",1175.0,2,2
+Haflong,1040.0,2,2
+Venganoor,1241.0,2,2
+Vellore District,1406.0,2,2
+Alipore Kolkata,1576.0,2,2
+Alangad,1134.0,2,2
+Veerakkalpudur,1220.0,2,2
+"Vashi, Navi Mumbai",1064.0,2,2
+Vasco-Da-Gama,2602.0,2,3
+Allahabad Prayagraj,2066.0,2,2
+Hatta,1948.0,2,3
+Hasanpur,1259.0,2,2
+Harur,1326.0,2,2
+Harugeri,1053.0,2,2
+Alipurduat,1194.0,2,2
+Vasai (E),1184.0,2,2
+Varamballi,1304.0,2,2
+Vaniyambadi,924.0,2,2
+"Vallioor Via, Tirunelveli District",944.0,2,2
+Vallam Thanjavur District,1838.0,2,3
+Vallabh Vidyanagar,1421.0,2,2
+Vaibhawadi,1089.0,2,2
+Amalner,977.0,2,2
+Vaduj,781.0,2,2
+Vaddakkankulam,1036.0,2,2
+Vadakkumkara,748.0,2,2
+Ambasamudram,800.0,2,2
+Hd Kote,1616.0,2,2
+Hayathnagar,2155.0,2,3
+Havelock,844.0,2,2
+Gyanpur,895.0,2,2
+Uttara Kannada,769.0,2,2
+Uttar Satali,2188.0,2,2
+Uttar Kusum,1060.0,2,2
+Utraula,975.0,2,2
+Uthamapalayam,1067.0,2,2
+Urmar Tanda,1011.0,2,2
+Urgadur. Shivamogga,1228.0,2,2
+Uran,1332.0,2,2
+Uppinangady,1460.0,2,2
+Amila,2270.0,2,2
+Ambikanagara,926.0,2,2
+Hissar,3255.0,2,3
+Hirmi,1119.0,2,2
+Hiranagar,2172.0,2,3
+Himatnagar,1496.0,2,2
+Herbertpur,1876.0,2,2
+Uppal,1380.0,2,3
+Unjha,1479.0,2,2
+Unguturu,1506.0,2,2
+Unai,681.0,2,2
+Umred,1858.0,2,2
+Umling,966.0,2,2
+"Umalla ,Di:Bharuch",593.0,2,2
+"Ulwe,Navi Mumbai",1262.0,2,2
+Ulhasnagar 3,1531.0,2,3
+Ulavapadu,1486.0,2,2
+Ukwa,1997.0,2,2
+Ukai,1308.0,2,2
+Honda,1193.0,2,3
+Homnabad,1416.0,2,2
+"Holealur, District: Gadag",1253.0,2,2
+Holalkere,1392.0,2,2
+Gurugramgurgaon,937.0,2,2
+Gurugaon,2457.0,2,3
+Udumalpet,1538.0,2,2
+Anakapalli,1034.0,2,2
+Amta,971.0,2,2
+"Amruthahalli, Jakkur Post",2990.0,2,4
+Ammapettai Erode District,2106.0,2,2
+Udaiyalur,669.0,2,2
+Udaipurudaipur,1798.0,2,2
+Turkapally,1039.0,2,2
+Ananthapur,1284.0,2,2
+Gudalur Coimbatore District,2874.0,2,2
+"Gundlupet Taloku,Chamarajanagara Distic",1738.0,2,2
+Gumia,1400.0,2,2
+Trombay,1416.0,2,2
+Triprayar,700.0,2,2
+Tribeni,979.0,2,2
+"Andoorkonam, Trivandrum",788.0,2,2
+Andipatti,811.0,2,2
+"Andheri West, Mumbai",1493.0,2,2
+Tiruvarur,1334.0,2,2
+"Anna Nagar West, Chennai",987.0,2,3
+Anklav,1286.0,2,2
+Tirupathur Sivaganga District,1244.0,2,3
+Tirunelveli Town,870.0,2,2
+Aonla,1938.0,2,2
+Anthiyur,949.0,2,2
+Howrah 711112,755.0,2,2
+Howli,1252.0,2,2
+Guduvanchery,1092.0,2,2
+Gudipala,1323.0,2,2
+Gudibanda,1224.0,2,2
+"Anpara,Sonebhadra",1596.0,2,2
+Annavaram,1739.0,2,2
+Tirukkoyilur,1228.0,2,2
+Tirukalukundram,1770.0,2,2
+Tiruchirapalli,2274.0,2,2
+Tiruchendur,1392.0,2,2
+Tinsukia District,2476.0,2,2
+Tilhar,1801.0,2,2
+Thurayur,1419.0,2,3
+Arambol,998.0,2,2
+"Thrikkodithanam P O, Changanacherry",988.0,2,2
+"Hyderabad,",1278.0,2,2
+Hyderaba,2332.0,2,3
+Huzur,1437.0,2,2
+Arni,2008.0,2,2
+Armoor,1978.0,2,4
+Arjunda,798.0,2,2
+Thiruverumbur,801.0,2,2
+Thiruverkadu,1443.0,2,2
+Thiruvanathapuram,1147.0,2,2
+Thiruvananthapuram District,596.0,2,2
+"Thiruvalla, Pathanamthitta",1932.0,2,2
+"Asansol, West Barddhaman",950.0,2,2
+"Aryanad,Trivandrum",1886.0,2,2
+Arwal,1684.0,2,2
+"Arvi,Dist- Wardha",2034.0,2,2
+Arvi,1075.0,2,2
+Aruppukottai,717.0,2,2
+Thirunageswaram,870.0,2,2
+Thiruchengode,3205.0,2,5
+Hyderabad.,894.0,2,2
+Greater Noida West Sec 2,1148.0,2,2
+"Greater Noida West ,Gautam Budh Nagar",1055.0,2,2
+Greater Noida West (Noida Extension),1544.0,2,2
+Greater Noida (West),798.0,2,2
+Greater Faridabad,1319.0,2,2
+Thikkanamcode,1183.0,2,2
+Thennala,1119.0,2,2
+Thenhippalam,1474.0,2,2
+Thatipaka,2067.0,2,2
+Tharial,1114.0,2,2
+Thane(W),1067.0,2,2
+"Thane West, Mumbai",995.0,2,2
+Ilampillai,916.0,2,2
+"Igatpuri ,Nasik District",1196.0,2,2
+Idukki Township,1401.0,2,2
+Ichapore,1402.0,2,2
+Thane (West),1929.0,2,2
+Ateli,891.0,2,2
+Assandh,1033.0,2,2
+Thana,990.0,2,2
+"Thakurli, Dist Thane",1609.0,2,2
+Thakurli,1671.0,2,2
+"Tezpur, Majgaon",766.0,2,2
+Teok,1852.0,2,2
+Teleni Para,1271.0,2,2
+Aurad,1598.0,2,2
+Attilli,1374.0,2,2
+"Tehsil - Sikandrabad, District - Bulandshahr",1371.0,2,2
+Tcpimpri Chinchwad,897.0,2,2
+Tattilli,1390.0,2,2
+Tarapur,1053.0,2,2
+Taraori,1909.0,2,3
+Tarantaran,2402.0,2,2
+"Goregaon West, Mumbai",1303.0,2,2
+Goregaon Mumbai,1152.0,2,2
+Industrial Area Devakathikoppa And Sidlipura,1999.0,2,2
+Indri,2129.0,2,2
+"Indirapuram, Ghaziabad",1165.0,2,2
+Indian Tehephone Industry Mankapur,1741.0,2,2
+Tapan,1418.0,2,2
+Taoru,1571.0,2,3
+Tanjavur,946.0,2,2
+"Tangi, Cuttack",2955.0,2,4
+Avinissery,786.0,2,2
+Aversa,809.0,2,2
+Iragavaram,1371.0,2,2
+Gourdanda,666.0,2,2
+Gothra,970.0,2,2
+Auroville,1700.0,2,2
+Taliparamba Kannur,2000.0,2,2
+Talipady,735.0,2,2
+Taleigao,1633.0,2,2
+Talegaon,1064.0,2,2
+Baba Bakala,1643.0,2,2
+Azhiyur,1379.0,2,2
+Talala,967.0,2,2
+Tala,4819.0,2,5
+Tada,1419.0,2,2
+T Kallupatti,1495.0,2,3
+Susner,1124.0,2,2
+Jagalur,1983.0,2,2
+Jagadhri,2384.0,2,2
+Jadcherla,2135.0,2,2
+Itwa,1823.0,2,2
+Itahar,1433.0,2,2
+Ismailabad,1447.0,2,2
+Iriveri,1025.0,2,2
+Suntikoppa,1099.0,2,2
+Sundarapandiapuram,2070.0,2,2
+Sundarapandiam,886.0,2,2
+Sumerpur,1245.0,2,2
+Sulthan Batheri,1406.0,2,2
+Sullurupet,832.0,2,2
+Badlapur (East),1514.0,2,3
+Badi,1386.0,2,2
+Badharghat,1009.0,2,2
+Sujangarh,1529.0,2,2
+Sufipind,822.0,2,2
+Goregaon East,1623.0,2,2
+"Goregaon - East, Mumbai",540.0,2,2
+Subarnapur,1075.0,2,2
+Sriganganagar,1784.0,2,2
+"South Kalamassery, Ernakulam",1083.0,2,2
+Bagasara,1256.0,2,2
+Bagalkote,915.0,2,2
+Badnagar Jill Ujjain,2776.0,2,4
+Badli,1583.0,2,2
+South East Delhi,1286.0,2,2
+"South Bopal, Ahmedabad",1542.0,2,2
+South Andaman,2149.0,2,2
+Soro,1073.0,2,3
+"Sopanbaug, Pune",1354.0,2,2
+Bagli,1129.0,2,2
+Jalalabad,1714.0,2,2
+Sonarpur,1596.0,2,3
+Sonamura,1388.0,2,2
+Sonamukhi,1093.0,2,2
+Somvarpet,1434.0,2,2
+Somasundarapalaya,1061.0,2,2
+"Somanur, Coimbatore",830.0,2,2
+Sojat,1345.0,2,2
+Baisinga,2326.0,2,2
+Baidyabati,1487.0,2,2
+Bahirgram,903.0,2,2
+Sohawal,1962.0,2,3
+Sodpur,917.0,2,2
+"Sodepur, Kolkata",1401.0,2,2
+Sobhaganj,1013.0,2,2
+Sivagiri Virdhunagar District,1330.0,2,2
+Jalalabad Shahjahanpur District,1473.0,2,2
+Sirsha,4075.0,2,4
+Balapallam,1486.0,2,2
+Baksar,2132.0,2,2
+Bakhtiarpur,1206.0,2,2
+Siralkoppa,1479.0,2,2
+"Sira Taluk, Bukkapatna",637.0,2,2
+Sipcot Industrial Park Sriprumbudur,1626.0,2,2
+Sindkhed Raja,2069.0,2,2
+Sindgi,1148.0,2,3
+Simdega,2294.0,2,2
+Simar Sir,2022.0,2,3
+Sillod,893.0,2,2
+Sikkathambur Palayam,1949.0,2,2
+Sikanderpur Ballia District,1802.0,2,2
+Jalore,1604.0,2,2
+Jaleswar,1684.0,2,2
+Sihunta/Samote,1812.0,2,3
+Siddapur,1188.0,2,2
+Balodabazar,1324.0,2,2
+Balod,1146.0,2,2
+Shyamdhan,2359.0,2,4
+Sholavandan,1223.0,2,3
+Shoghi,1594.0,2,2
+"Bandra East, Mumbai",954.0,2,2
+Bandhawagarh,1788.0,2,3
+"Banaganapalli, Kurnool",958.0,2,2
+Shirwal,1312.0,2,3
+Shiroli Midc,1467.0,2,2
+"Shirgaon, Badlapur East",2436.0,2,3
+Shirala,1397.0,2,3
+Jandiala Amritsar District,1024.0,2,2
+Goa,1318.0,2,2
+Giddaluru,1563.0,2,2
+Shikrapur,1128.0,2,2
+Sheoraphuli,1198.0,2,2
+Shenkottai,796.0,2,2
+Shaktinagar,1427.0,2,2
+Shakarpur,1672.0,2,3
+Shahpur Burhanpur District,1359.0,2,2
+Shahkot,871.0,2,2
+Shahapur,1424.0,2,2
+Shadnagar,1507.0,2,2
+Seloo Wardha District,1632.0,2,2
+Seethanagaram,1206.0,2,2
+Secunderabad.,971.0,2,2
+Bankimnagar,1011.0,2,2
+Bangla Chouraha,1826.0,2,4
+Ghatal,834.0,2,2
+Jaynagar Mazilpur,1778.0,2,2
+Jawharnagar,1428.0,2,2
+Jaunpurjaunpur,1398.0,2,2
+Jathlana,906.0,2,2
+Jaspur,920.0,2,2
+"Sector 3, Salt Lake , Kolkata",1396.0,2,2
+Sayan,1713.0,2,3
+Savner,1696.0,2,2
+Savarkundla,1142.0,2,2
+Saundatti Yellamma,1025.0,2,2
+Satagalli 1St Stage,1194.0,2,2
+Saswad,1497.0,2,2
+Sasvad,2922.0,2,2
+"Bantwal, Dakshina Kannada",1776.0,2,2
+Banswada,776.0,2,2
+Jeypore,743.0,2,2
+Jewar,1036.0,2,2
+Jetpur,1511.0,2,2
+Jaypee Nagar,1906.0,2,2
+Ghiraur,1117.0,2,2
+Saroornagar,1677.0,2,3
+"Sargasan, Gandhinagar",1494.0,2,2
+Sargasan Village,1407.0,2,2
+Sardhana,1126.0,2,2
+Sarbhog,1432.0,2,2
+Saranga,743.0,2,2
+Saran,1454.0,2,2
+Sarai Mir,1752.0,2,2
+Sarai Lahur,1270.0,2,2
+Santokhgarh,2099.0,2,5
+Santipur,1258.0,2,2
+Gautam Budh Nagar,1134.0,2,2
+Jhunjhunu,1755.0,2,2
+Jhinjhak,1288.0,2,2
+Jharia Khas,2203.0,2,2
+Jharia,1134.0,2,2
+Jhalod,2258.0,2,3
+Santa Cruz,1427.0,2,2
+Sanpada Sector 1,1141.0,2,2
+Sankeshwar,1299.0,2,2
+Baramkela,1171.0,2,2
+"Baramati,Pune",798.0,2,2
+Sanaur,677.0,2,2
+Samuktola,1077.0,2,2
+Samudrapur,760.0,2,2
+Barbigha,1655.0,2,3
+Baraut,2011.0,2,2
+Gharaunda,1748.0,2,2
+Gazipur,1835.0,2,2
+Sambhar,1049.0,2,2
+Samana,1766.0,2,2
+Barkakana,932.0,2,2
+Barhani Bazar,1123.0,2,2
+Barh,842.0,2,2
+Bargur,1331.0,2,2
+"Barendrapara,Near-Avinandan Furniture, Po-Sonarpur",1061.0,2,2
+Salasar,2084.0,2,3
+Sakti,1598.0,2,2
+Sakleshpur,1171.0,2,2
+Sainthia,2383.0,2,2
+Saiha,1870.0,2,2
+Saifai Etawah,1738.0,2,3
+Sahibabad,2516.0,2,2
+"Sahar Road, Andheri-East, Mumbai",798.0,2,2
+Garobadha,965.0,2,2
+Junagarh,1535.0,2,2
+Jourian,1361.0,2,2
+Johrat,1098.0,2,2
+"Sabbavaram,Visakhapatnam",798.0,2,2
+Barwala,1078.0,2,2
+Barwaha,1270.0,2,2
+Baruni,1457.0,2,2
+Barughutu,1506.0,2,2
+Rura,1824.0,2,2
+Rupnagar,1644.0,2,2
+Rupaisiding Tinsukia District,2298.0,2,2
+Rudraprayag,1525.0,2,2
+Rohru,1112.0,2,2
+Rohini Sector 8,1281.0,2,2
+Roha Midc,732.0,2,2
+Basmath,1424.0,2,2
+Gautam Buddh Nagar,2326.0,2,2
+Gaurela,928.0,2,2
+Gaura Kala,1546.0,2,2
+Risod,828.0,2,2
+Rishra Hooghly,920.0,2,3
+Risali Bhilai,2045.0,2,4
+Riico Industrial Area Khushkhera,1470.0,2,2
+Riico Industrial Area Kant Kalwar,1285.0,2,2
+Ribandar,1057.0,2,2
+Renukoot,1128.0,2,2
+Reckong Peo,1298.0,2,2
+Reasi,835.0,2,2
+Bayyanagudem,930.0,2,2
+Bayad,1898.0,2,2
+Raymond Chhindwara,1575.0,2,2
+Rayagada,1224.0,2,2
+Garabandha,1211.0,2,2
+"Kahalgaon, Bhagalpur",1315.0,2,2
+Kadipur,1524.0,2,2
+Kadegaon,1660.0,2,2
+Rawan Ambuja Cement Plant,1031.0,2,2
+Ravulapalem,886.0,2,2
+Begusarai District,893.0,2,2
+Begamganj,1225.0,2,2
+Ratti Industrial Area,1149.0,2,2
+Ratnapur,946.0,2,2
+Ratia,1128.0,2,2
+Rath,593.0,2,2
+Rasra,1506.0,2,2
+Rasayani,1782.0,2,2
+Kaikamba,778.0,2,2
+Kaij,894.0,2,2
+Garhwa,1060.0,2,2
+Ranni,1158.0,2,2
+Ranipet,1367.0,2,2
+"Ranip,Ahmedabad",6737.0,2,8
+Bellampalle,1416.0,2,2
+Belghria,834.0,2,2
+Belgharia,967.0,2,2
+Belagavi Shedbal,1551.0,2,2
+Rangia Part,1160.0,2,2
+Rangapara,889.0,2,2
+Rangampeta,2408.0,2,2
+Rampurhat,828.0,2,2
+Rampachodavaram.East Godavari Dist,1327.0,2,2
+Bengaluru 560043,798.0,2,2
+Kakkodi,883.0,2,2
+"Kakkanad, Kochi",812.0,2,2
+Kakkanad West,868.0,2,2
+Bengaluru-560085,754.0,2,2
+Bengaluru Rural,2430.0,2,2
+Bengaluru North,2787.0,2,2
+Bengaluru East,910.0,2,2
+Bengaluru 562125,725.0,2,2
+Rajgarh,885.0,2,2
+Rajgangpur,1279.0,2,2
+"Rajarhaat , Kolkata",1378.0,2,3
+Rajapalayam,1275.0,2,2
+Rajamahendravaram,804.0,2,2
+Rajam Srikakulam District,955.0,2,2
+Raikot,1652.0,2,2
+Raikal,1962.0,2,2
+Kalamboli,1655.0,2,2
+"Kalaiyanur, Coimbatore",1505.0,2,4
+Gangavalli,2468.0,2,2
+Gangapur City,1047.0,2,2
+Raigad,1924.0,2,2
+Betul Bazar,1955.0,2,3
+Bethuadahari,1505.0,2,2
+Beri,1465.0,2,2
+Benipatti,1481.0,2,3
+Rahuri,1052.0,2,2
+Bhadra,2825.0,2,4
+Bhadarva,1306.0,2,3
+Bhabua,1284.0,2,2
+Bhander,2185.0,2,2
+"Puttaparthi, Anantapur District",1034.0,2,2
+Puthur,1187.0,2,2
+Kaliapani,2676.0,2,2
+Kaliabor,1556.0,2,2
+Puthalam,1883.0,2,2
+Pushkar,2155.0,2,3
+Pusad Midc,1521.0,2,2
+Purulia,1270.0,2,2
+Purba Bardhaman,885.0,2,2
+Punganur,1725.0,2,2
+Pune411002,988.0,2,2
+Pune-412207,1936.0,2,2
+Bharwari,1772.0,2,2
+"Pune,",1586.0,2,2
+Pune City,1603.0,2,2
+Pune 412207,917.0,2,2
+Pune 411041,867.0,2,2
+Pune 411004,1338.0,2,2
+Pune 36,1038.0,2,3
+Pune 16,2028.0,2,2
+Pundri,1411.0,2,2
+Gajapathinagaram,1343.0,2,2
+Pulpally,1534.0,2,2
+Puliankudi,1341.0,2,2
+Bheemunipatnam,1499.0,2,3
+Bheemunipatanm,965.0,2,2
+Bhayander East,798.0,2,2
+"Bhayander (E), Thane",956.0,2,2
+Bhayandar East,813.0,2,2
+Powayan,882.0,2,2
+"Powai, Mumbai",1473.0,2,2
+Pothia,1522.0,2,3
+Port Blair / South Andaman,1793.0,2,2
+Porsa,1631.0,2,2
+"Kalpetta, Wayanad",1206.0,2,2
+Kalpakam,2114.0,2,2
+Ganderbal,1729.0,2,2
+Ganapavaram,1156.0,2,2
+Gampalagudem,1398.0,2,2
+Galiakot,1469.0,2,2
+Ponnamaravathi,930.0,2,2
+Bhokar,736.0,2,2
+"Bhojipura, Bareilly",2676.0,2,2
+Bhogaon,748.0,2,2
+Bhinga,1352.0,2,2
+Bhinder,998.0,2,2
+Pondycherry,1437.0,2,2
+Ponduru,1350.0,2,2
+Pondura,1818.0,2,2
+"Kalyanpur,Lucknow",700.0,2,2
+Kalyandurg,993.0,2,2
+Kalyan(W),1571.0,2,2
+Kalyan (West),744.0,2,2
+Kalyan (W),2028.0,2,3
+Kalwakurthy,1170.0,2,2
+"Pollachi, Coimbatore",1059.0,2,2
+Polba Dadpur,1082.0,2,2
+Pokaran,1092.0,2,2
+Pithapuram,1408.0,2,2
+Pimpri-Chinchwad,1487.0,2,2
+Bhubaneshwar,775.0,2,2
+"Bhosari, Pune",1775.0,2,2
+"Pimpri, Pune",1381.0,2,2
+Pimpri,883.0,2,2
+Pimple Saudagar,1113.0,2,2
+Pillanallur,862.0,2,2
+Kamavarapukota,1159.0,2,2
+Gagret,918.0,2,2
+Gadhinglaj,1191.0,2,2
+Fortkochi,1577.0,2,2
+Forbesganj,1055.0,2,2
+Pilani,1432.0,2,2
+Piduguralla,847.0,2,2
+Pichhore Shivpuri District,1574.0,2,2
+Biaora,1177.0,2,2
+"Phulpur,Allahabad",2267.0,2,2
+Phulera,1135.0,2,2
+"Phanigiri Road,Chaitanyapuri,Hyderabad",1616.0,2,2
+Bijbehara,1670.0,2,2
+Bihta Begusarai District,911.0,2,2
+Bilandapur,1158.0,2,2
+Kanchipuram District,1332.0,2,4
+"Kanchikacherla, Krishna District",3932.0,2,4
+Kanchepuram,1798.0,2,2
+Kanchanbagh  Hyderabad,1877.0,2,2
+Kamothe,1738.0,2,3
+Perumandi,1005.0,2,2
+"Perinthalmanna, Malappuram Dt",2954.0,2,3
+Peravurani,1471.0,2,2
+Perambakkam,669.0,2,2
+Peralasseri,838.0,2,2
+Peraiyur,1810.0,2,2
+Penugonda,1334.0,2,2
+Bishnupur,1073.0,2,2
+Bishama Katak,1531.0,2,2
+Bisalpur,1064.0,2,2
+Birpur,919.0,2,2
+Birpara Tea Garden,1009.0,2,2
+Kandla,2198.0,2,2
+Kandivali East Mumbai,1112.0,2,2
+Fazi Nagar,834.0,2,2
+Binola Industrial Area,1131.0,2,2
+Binnaguri,1581.0,2,2
+Pentapadu,1013.0,2,2
+"Pennukkara,Chengannur,Alappuzha",729.0,2,2
+Pennagaram,1138.0,2,2
+Penha De Franca,1323.0,2,2
+Peermade,1157.0,2,2
+Peddapalli District,1495.0,2,2
+Pedapudi,867.0,2,2
+Payradanga,1650.0,2,2
+Payimbra,1031.0,2,2
+Payakaraopeta,1593.0,2,2
+"Kaniyapuram, Thiruvananthapuram District",3042.0,2,6
+Fatehpur Bara Banki District,1356.0,2,2
+Fatehgarh Panjtoor,1488.0,2,2
+Pauni,1293.0,2,2
+"Bodakdev, Ahmedabad",1332.0,2,2
+Patiyala,874.0,2,2
+Pathsala,1078.0,2,2
+Pathardih,1032.0,2,2
+Pathankot Lamini,851.0,2,2
+Pathalgaon,1334.0,2,2
+Bonaigarh,1116.0,2,2
+Bokakhat,2180.0,2,3
+Bokajan,939.0,2,2
+Parsa,1230.0,2,2
+Pariyaram,781.0,2,2
+Parichha,1778.0,2,2
+Paravai,870.0,2,2
+Paravada Industrial Area,1963.0,2,2
+Farakka Pts Township,912.0,2,2
+Farakka,1012.0,2,2
+Ezhudesam,1017.0,2,2
+Parasi,798.0,2,2
+Borli Panchtan,2015.0,2,4
+Borim,921.0,2,2
+Boothapandi,1730.0,2,3
+Bongaon,1221.0,2,2
+Para,1086.0,2,2
+Pappireddipatti,877.0,2,2
+Pappinivattom,2031.0,2,2
+Pappanamcode Thiruvananthapuram,1450.0,2,2
+Papannapet,2205.0,2,3
+Pantnagar,922.0,2,2
+Pantherankave  P.O,1111.0,2,2
+Kapileswarapuram,1264.0,2,2
+Kansal,1713.0,2,2
+Kanpur Nagar,1574.0,2,2
+Kannapuram,1373.0,2,2
+Panoor,1250.0,2,2
+Pannaipuram,1060.0,2,2
+Panna,1750.0,2,2
+"Buchireddipalem, Nellore",1418.0,2,2
+Brajarajnagar,1807.0,2,2
+Pandual,845.0,2,2
+Pandhurna,1724.0,2,2
+Pandav Nagar Janta Garden,1588.0,2,3
+Panchgani,1319.0,2,2
+Panagarh,2177.0,2,2
+Burhar,1324.0,2,2
+Buldhana,870.0,2,2
+Etmadpur,1730.0,2,2
+Erode District,2225.0,2,2
+Ernakullam,1675.0,2,2
+Pampakuda Via,764.0,2,2
+Pamarru,995.0,2,2
+Pallipuram,1032.0,2,2
+Calcutta,895.0,2,2
+"Calangute, Bardez",1271.0,2,2
+Pallikonda,1204.0,2,2
+"Pallikkunnu, Kannur",1170.0,2,2
+Paliganj,1811.0,2,2
+"Palayamkottai, Tirunelveli",1438.0,2,2
+Cansaulim,866.0,2,2
+Palakonda,992.0,2,2
+Pal Chaurai,939.0,2,3
+Pakyong,1336.0,2,2
+"Pakhowal Road, Ludhiana",1100.0,2,2
+Painkulam,1597.0,2,3
+Karera,1425.0,2,2
+Kareli,988.0,2,2
+Karari Chandpur,700.0,2,2
+Karapakkam Chennai,1775.0,2,2
+Karanja,1346.0,2,2
+Padur,1920.0,2,4
+Chakia,1750.0,2,2
+P O Peerumadara District Nainital,1687.0,2,2
+Ottapalam,1108.0,2,2
+Ordnance Factory Itarsi Township,1245.0,2,2
+Ordnance Factory Bhadravati Township,691.0,2,2
+Orathanadu,1834.0,2,2
+Chamrail,1810.0,2,2
+Chambenahalli Sarjapura Road Banglore,1016.0,2,2
+Chamarajanagara,1130.0,2,2
+Chaltia,825.0,2,2
+Karjan,1619.0,2,2
+Kariyannur,1102.0,2,2
+Kariyangala,935.0,2,2
+Ernakulam Dist.,1714.0,2,2
+Erayamkudy,1542.0,2,2
+"Eravipuram,Kollam",867.0,2,2
+Olavanna,868.0,2,2
+Ocl Industrial Township,2497.0,2,3
+Nuh,1096.0,2,2
+Ntpc Tanda Colony,2214.0,2,2
+Ntpc Barh Township,1234.0,2,2
+North Dinajpur,1106.0,2,2
+Chandvad,857.0,2,2
+Chandur Amravati District,560.0,2,2
+Chandkheda,1003.0,2,2
+Karunagapally,1275.0,2,2
+Karumathampatti,662.0,2,2
+Karukachal,2022.0,2,2
+Chandigarhchandigarh,691.0,2,2
+Njrackel,1262.0,2,2
+"Nizampet Village, Ranga Reddy District, Hyderabad",1382.0,2,2
+Niwai Industrial Area,1167.0,2,2
+Nirsa,1620.0,2,2
+Nimta,1774.0,2,3
+Neyyoor,812.0,2,2
+Chapar,2662.0,2,2
+Channarayapatna,927.0,2,2
+Channapatna,1368.0,2,2
+Changlang,821.0,2,2
+Changanassery,856.0,2,2
+"Changanacherry, Kottayam",1061.0,2,2
+"Newtown, Kolkata",1086.0,2,2
+Newdelhi,1600.0,2,2
+New Town/ Kolkata,785.0,2,2
+New Town - Kolkata,1042.0,2,2
+New Tehri,1542.0,2,2
+"New Panvel, Navi Mumbai, Raigad Dist.",1542.0,2,2
+New Delhii,1520.0,2,2
+New Delhi-110033,1355.0,2,2
+New Chandigarh,1191.0,2,2
+"Nerul, Navi Mumbai",785.0,2,2
+Nerul Navi Mumbai,1450.0,2,2
+Neral,1002.0,2,2
+Nellore City,893.0,2,2
+Nelamangala,2193.0,2,3
+Neemrana,2618.0,2,2
+Neem Ka Thana,1562.0,2,2
+Chebrolu,1391.0,2,2
+Chattukappara,1014.0,2,2
+Katni,1165.0,2,2
+Kathor,936.0,2,2
+Eral,1587.0,2,3
+Eloor,1348.0,2,2
+Charkhi Dadri,1489.0,2,2
+Chariduar,2098.0,2,2
+Near Laurel'S International School,1110.0,2,2
+Near Bptp Astaire Garden/M3M Escala,1676.0,2,2
+Nayarambalam,1200.0,2,2
+Nawabganj Unnao District,985.0,2,2
+"Navi Mumbai, Village,Jaskhar Uran Raigad",752.0,2,2
+Navi Mumbai 410218,2095.0,2,2
+Nautanwa,1266.0,2,2
+Natrampalli,1277.0,2,2
+Kavali Industrial Area,870.0,2,2
+Kausani,1362.0,2,2
+Kattumannarkoil,926.0,2,2
+Nasirabad,1410.0,2,2
+"Chembur, Opp Bldg No . 112, Mumbai",2250.0,2,2
+"Chembur, Mumbai",1134.0,2,2
+Chembur Mumbai,1946.0,2,4
+"Chembur East, Mumbai",1458.0,2,2
+Chelavoor Po,600.0,2,2
+Chekonidhara,1052.0,2,2
+Nashik 422003,828.0,2,2
+Narsimhapur,1304.0,2,2
+"Narsapur , Medak District",1580.0,2,2
+Narpala,700.0,2,2
+Ekangar Sarai,1690.0,2,2
+Edavilangu,879.0,2,2
+Keekan,1467.0,2,2
+"Kedareswara Pet ,  Vijayawada",728.0,2,2
+Kazhakuttom. Thiruvananthapuram,660.0,2,2
+Kayyur,1460.0,2,2
+Narikkuni,1620.0,2,2
+Narayangaon,1611.0,2,3
+Naobaicha,933.0,2,2
+"Nannilam, Tiruvarur",1222.0,2,2
+Nani Daman,710.0,2,2
+Chengelpattu,1022.0,2,2
+"Chengannur, Alappuzha District",1962.0,2,3
+"Nanganallur, Chennai",2153.0,2,2
+Nandikotkur Kurnool,1556.0,2,4
+Chennai Thiruvallur District,1353.0,2,2
+Chennai 126,1301.0,2,2
+Kelambakam,957.0,2,2
+Kekri,938.0,2,2
+Elamakkara Kochi,1828.0,2,4
+Nalasopara West,1710.0,2,2
+Nakrekal,1233.0,2,2
+Cherthalacherthala,1755.0,2,2
+Chennnai,1282.0,2,2
+Chennaichennai,736.0,2,2
+Naidupet-Nellore District,1751.0,2,2
+Naharlugun Model Arunachal Pradesh,602.0,2,2
+Naharkatiya,1246.0,2,2
+Cheyyur,1966.0,2,2
+Cheyyar,808.0,2,2
+Nagothane,1245.0,2,2
+Nagothana,1527.0,2,4
+Nagojanahalli,1371.0,2,2
+Nagina,1334.0,2,2
+"Khajaguda, Gachibowli",1629.0,2,2
+Khairagarh,1309.0,2,2
+Khairabad Mau District,1125.0,2,2
+Khacharod,701.0,2,2
+Kewalpur,798.0,2,2
+Keshod,1636.0,2,2
+Nagaram,898.0,2,2
+Nadsal,781.0,2,2
+Nacharam,1224.0,2,2
+Chhoti Sadri,1657.0,2,2
+Chhota Udaipur,1359.0,2,2
+"Chhibramau,Kannauj",1247.0,2,2
+Chhapi,967.0,2,2
+Muzhappilangad,2281.0,2,3
+Dwaraka Tirumala,922.0,2,2
+Dwarahat,906.0,2,2
+Khaliapali,1900.0,2,2
+"Edapally, Ernakulam",1542.0,2,2
+Murliganj,1834.0,2,2
+"Murarai,Birbhum",1051.0,2,2
+Chimakurthy,1109.0,2,2
+Chiknayakanhalli,1295.0,2,2
+Munirabad Project Area,1252.0,2,2
+Mumbra,1214.0,2,2
+Mumbai.,1267.0,2,2
+Chinnampalayam,1270.0,2,2
+Chinnamanur,1005.0,2,2
+Chinnalapatti,845.0,2,2
+"Chinnakalapet, Puducherry",1531.0,2,2
+Chinnagottigallu,1684.0,2,2
+Chingoli,2386.0,2,2
+Mumbai-400064,1459.0,2,2
+Mumbai-400051,2213.0,2,2
+Mumbai-400001,1473.0,2,3
+"Mumbai, Bandra East",1423.0,2,3
+Edaikodu,1089.0,2,2
+Mumbai Dadar  West,1136.0,2,2
+Mumbai 400070,1136.0,2,2
+Mumbai 400057,1621.0,2,2
+Mumbai 400 020,1435.0,2,2
+Mumbai -13,1407.0,2,2
+Mumbai - 400062,2116.0,2,4
+"Mulund (West), Mumbai",1537.0,2,2
+Multai,972.0,2,2
+Mullanpur Garib Dass,1151.0,2,2
+Mulbagal,1592.0,2,2
+Mulavukad,1620.0,2,2
+Mulanthuruthy,1951.0,2,2
+Muktainagar,1148.0,2,2
+Kharsang,1331.0,2,2
+Duilllya,1481.0,2,2
+Mudinepalle,1111.0,2,2
+Chitbara Gaon,2212.0,2,3
+Chirmiri,1309.0,2,2
+Chirgaon,1618.0,2,2
+Chirayinkeezhu,893.0,2,2
+Chiramanangad,2026.0,2,2
+Mudhole,998.0,2,2
+Movva,1417.0,2,2
+Mouje Anjanvel,1686.0,2,2
+Moshi Pradhikaran,875.0,2,2
+Morshi,2694.0,2,3
+Khilchipur,1270.0,2,2
+Khetri Nagar Jhunjhunu,807.0,2,2
+Khedar,1406.0,2,2
+Khategaon,848.0,2,2
+Kharsia,1698.0,2,2
+Chittethukara,1123.0,2,2
+Moodbidri,920.0,2,2
+Mokokchung,2006.0,2,2
+"Miyapur, Hyderabad",1133.0,2,2
+Miyapur,1215.0,2,2
+Chorao,1851.0,2,3
+Chopan,1456.0,2,2
+Chityala,1539.0,2,2
+Mirganj,2067.0,2,2
+Mihan,871.0,2,2
+Chuari Khas,1814.0,2,2
+Khusrupur,926.0,2,2
+Mettupalayam Tiruchirappalli District,1542.0,2,2
+Mettupalayam,1262.0,2,2
+Meppayyur,1095.0,2,2
+Mehsana,1251.0,2,2
+Coimbatore 641041,1570.0,2,3
+City,1637.0,2,3
+Medha,1692.0,2,2
+Mecheda,1923.0,2,2
+Mayyanad,1534.0,2,4
+Mayurbhanj,1560.0,2,2
+Mayur Vihar Phase-1,1148.0,2,2
+Mauda,1275.0,2,2
+Mau,1737.0,2,2
+Courtalam,1284.0,2,2
+Coochbehar,1485.0,2,2
+Doraha,3179.0,2,3
+Dondaicha Warwade,1103.0,2,2
+Kirti Nagar,1426.0,2,4
+Masaurhi,1130.0,2,2
+Margherita,2054.0,2,2
+Marcela,898.0,2,2
+Marcel,1035.0,2,2
+"Mapusa, Bardez",1634.0,2,2
+Manteswar,2328.0,2,2
+Mannuthy,1258.0,2,2
+Dalsinghsarai,1863.0,2,3
+Dalkhola,1450.0,2,2
+Dakshin Rajyadharpur,2135.0,2,2
+Dakshin Jhapardaha,1441.0,2,2
+Dakor,1827.0,2,2
+Dahivadi,1413.0,2,2
+Dahej Sir,1289.0,2,2
+Kishangarh Ajmer District,1247.0,2,2
+Draksharamam,1380.0,2,2
+"Manipal,Udupi",994.0,2,2
+Mangrol,1501.0,2,2
+Mangan,1559.0,2,2
+Mangaluru 575008,1002.0,2,2
+Danguwapasi,1667.0,2,2
+Danara,1240.0,2,2
+Damara Patpara,1853.0,2,2
+Damanjodi,1661.0,2,2
+Mangalam,1570.0,2,2
+Maner,1219.0,2,2
+Mandvi,807.0,2,2
+Mandleshwar,1824.0,2,2
+Dattapur Dhamangaon,828.0,2,2
+Darwha,1600.0,2,2
+Darsi,862.0,2,2
+Darlaghat,1620.0,2,2
+"Dombivli East, Dist: Thane",1167.0,2,2
+Koida,1542.0,2,2
+Kodur,1204.0,2,2
+Kodinhi P O,2230.0,2,2
+Kodavasal,916.0,2,2
+Dapoli Camp,1378.0,2,2
+Mandi Dabwali,2638.0,2,2
+Mandawa,1356.0,2,2
+Mandavalli,855.0,2,2
+Manchar,1922.0,2,2
+Manapparai,1644.0,2,2
+Manantheri,1341.0,2,2
+Manakunnam,1573.0,2,2
+Manakondur,1098.0,2,2
+Debipur,742.0,2,2
+Debai,1215.0,2,2
+Debagarh,1598.0,2,3
+Donakonda,772.0,2,2
+Dombivli(West),1680.0,2,2
+Dombivli(East),835.0,2,2
+Dombivli(E),945.0,2,2
+Daulatpur,1112.0,2,2
+Daudnagar,1409.0,2,2
+Malout,1654.0,2,2
+Mallur,781.0,2,2
+Malkangiri,1914.0,2,2
+Malkajgiri,977.0,2,2
+Malikipuram,1998.0,2,2
+Malavalli,870.0,2,2
+Malappuram District,1358.0,2,2
+Dehri On Sone,5013.0,2,5
+Dehardun,798.0,2,2
+Kolkata - 700028,986.0,2,2
+Deeg,1239.0,2,2
+Makronia Buzurg,1296.0,2,2
+Majorda,1170.0,2,2
+Majhaulia,1648.0,2,2
+Majgao Sawantwadi,850.0,2,3
+Mahroni,1974.0,2,2
+Mahrajganj Azamgarh District,1501.0,2,2
+Maholi,1864.0,2,2
+"Mahim (West), Mumbai",1247.0,2,2
+Mahilpur,1798.0,2,2
+Maheshwar,1075.0,2,2
+Dera Gopipur,1250.0,2,2
+Deodar,1550.0,2,2
+"Kompally, Hyderabad",1176.0,2,2
+Kollur,1620.0,2,2
+Kollumangudi,1333.0,2,3
+Kollegal,2112.0,2,2
+"Magarpatta City, Pune",1467.0,2,2
+Magam,1284.0,2,2
+"Maduravoyal,Chennai",1987.0,2,2
+Devarakonda,1901.0,2,2
+Deulia,807.0,2,2
+Deulgaon Raja,2254.0,2,5
+Desamangalam,1770.0,2,2
+Madipakam Chennai,763.0,2,2
+Madhuban,968.0,2,2
+Dhaligaon,1202.0,2,2
+Devinagar,2760.0,2,2
+Lumding,1418.0,2,2
+Dombivli (West),1418.0,2,2
+Dombivli (East),1091.0,2,2
+Dombivli ( West),2878.0,2,4
+Lonavla,1133.0,2,2
+Dharamshala,1356.0,2,2
+Dharampur Industrial Estate,924.0,2,2
+Dharampur,2074.0,2,2
+Dharamgarh,798.0,2,2
+Lingapalem,869.0,2,2
+Lido Town,1444.0,2,2
+Laxmi Nagar New Delhi,620.0,2,2
+Lauriya,2271.0,2,2
+Laskarpara,1187.0,2,2
+Lasalgaon,2084.0,2,2
+Lansdowne,848.0,2,2
+Kopargaon,1607.0,2,2
+Koothparamba,1951.0,2,4
+Koothappar,1147.0,2,2
+Lalru,886.0,2,2
+Lalpur,1231.0,2,2
+Lakhipur Goalpara District,1779.0,2,2
+Lakhanpur,1481.0,2,3
+Ladnun,1350.0,2,2
+Ladnu,1249.0,2,2
+Kuttippuram,1898.0,2,2
+Kuthiathode,1780.0,2,2
+Dhrangadhra,1126.0,2,2
+Dhekiajuli,1698.0,2,3
+Dhaura Tanda,2086.0,2,3
+"Kurnool, India",1148.0,2,2
+Kuraoli,1300.0,2,2
+"Kunrathur, Chennai",1158.0,2,2
+Dombivali West,1523.0,2,2
+"Dombivali Midc, Thane",979.0,2,2
+Dombivali (West) -421202,1380.0,2,2
+Dombivali  East,1194.0,2,2
+Kunnummal,1280.0,2,2
+Kunnamangalam ( Via) Calicut,1470.0,2,2
+Kunnamangalam,1680.0,2,2
+"Dibiyapur,Auraiya",754.0,2,2
+Kundrathur,655.0,2,2
+Kunda; Pratapgarh,1062.0,2,2
+Kumaranellur,2140.0,2,2
+Dist : Nadia,1756.0,2,2
+Dist - Dibrugarh,1788.0,2,2
+Dindaspur,2378.0,2,2
+Kudus,1668.0,2,2
+Kudchi,944.0,2,2
+Kudasan,1033.0,2,2
+District Mandi,1730.0,2,2
+Kotla Nihang,1150.0,2,2
+Kotkapura,1539.0,2,2
+Kothanallur,1103.0,2,2
+Kothacheruvu,1124.0,2,2
+Dist Una,932.0,2,2
+Krishnaraja Sagara,1638.0,2,2
+Krishna,937.0,2,2
+Koyra,933.0,2,2
+Kotturu,1716.0,2,2
+Kottayam Dist,1350.0,2,2
+Dod Ballapur,1596.0,2,2
+Zamin Uthukuli,1198.0,2,2
+Zaidpur,1963.0,2,2
+Ysr District,3424.0,2,5
+Abhayapuri,1034.0,2,2
+Yerrabalem,1234.0,2,2
+Yanam,798.0,2,2
+Yacharam,1276.0,2,2
+6Th Mile Tadong,698.0,1,1
+Westparasi,471.0,1,1
+West Patel Nagar,518.0,1,1
+"West Godavari District, Eluru",1199.0,1,1
+West Champaran,749.0,1,1
+West Bengal,335.0,1,1
+Halvad,965.0,1,1
+Halishar,696.0,1,1
+Halhali,1213.0,1,1
+Haldwani. (District: Nainital),421.0,1,1
+"Haldwani,Nainital",999.0,1,1
+Haldwani Golapar,484.0,1,1
+Haldwani District Nainital,1099.0,1,1
+Zundal,836.0,1,1
+Williamnagar,435.0,1,1
+"Adajan Gam, Surat",486.0,1,1
+Achhnera,1163.0,1,1
+Doddaballapura,696.0,1,1
+Doda,1031.0,1,2
+Dobiwali,363.0,1,1
+Diyun,499.0,1,1
+Distt.Shimla,574.0,1,1
+Distt Shamli,1099.0,1,1
+Distt - Mandi,1126.0,1,1
+Kottakal,382.0,1,1
+Zakiesato,484.0,1,1
+"Abhayapuri, Bongaigaon",487.0,1,1
+Aalo,1099.0,1,1
+7Barasat,363.0,1,1
+Zuari Nagar,399.0,1,1
+"Adarsh Nagar, Jaipur",511.0,1,1
+Yol,744.0,1,1
+Yoi Cantt,645.0,1,1
+Kovvuru,429.0,1,1
+"Kovur,Chennai",487.0,1,1
+Kovoor,432.0,1,1
+"Kovaipudur, Coimbatore",301.0,1,1
+Kotulpur,690.0,1,1
+Kottaym,771.0,1,1
+Kottayampoyil/Thalassery,521.0,1,1
+"Kottaram, Kanyakumari",728.0,1,2
+"Kottarakara, Kollam",1115.0,1,1
+Kottarakara,292.0,1,1
+Kottapuram Po,736.0,1,1
+"Kottakkal, Malappuram",833.0,1,1
+Dogadda,345.0,1,1
+Dogachhia Barddhaman District,788.0,1,1
+Doddaballapura Bengaluru Rural District,459.0,1,1
+Doddaballapura Apparel Park,694.0,1,1
+Dist. - N 24 Parganas,449.0,1,1
+Dist-Rohtas,1388.0,1,1
+Dist-Koraput,881.0,1,1
+Dist- Paschim Medinipore,641.0,1,1
+"Krishnarajpet, Krishnarajpet Tq.,Mandya Dist.",874.0,1,1
+Krishnarajanagara,735.0,1,1
+"Krishnaraja Nagara, Mysore",1163.0,1,1
+"Krishnapuram, Coimbatore",301.0,1,1
+Krishnapur Hugli District,635.0,1,1
+Krishnaganj,292.0,1,1
+Krishna District,625.0,1,1
+"Kphb 9Th Phase, Near Forum Mall, Hyderabad",568.0,1,1
+Kozhippilly Parashalappady,499.0,1,1
+"Kozhenchery, Pathanamthitta",725.0,1,1
+Koyilandy,301.0,1,1
+Kowkoor,736.0,1,1
+District Kamareddy,725.0,1,1
+District Fatehabad,626.0,1,1
+Dist. Ratnagiri. ( Mob. No. 9860115770 ),460.0,1,1
+Kottagoundampati,967.0,1,1
+"Kothrud,Pune",649.0,1,1
+Kothrud,533.0,1,1
+"Kothri, Sehore",399.0,1,1
+Kothri,399.0,1,1
+Kothavalasa,399.0,1,1
+Kothapeta,771.0,1,1
+"Kothapalle, E.G.Dt",622.0,1,1
+Kothapalle,495.0,1,1
+Koteshwar,380.0,1,1
+Kotekar,969.0,1,1
+"Kotdwara,Pauri Garhwal",824.0,1,1
+Dist. Bokaro,729.0,1,1
+"Dinhata , Coochbehar",442.0,1,1
+Dinabandhunagar,487.0,1,1
+Kulasekarapuram,798.0,1,1
+Kulasekaram,1294.0,1,1
+Kulada,759.0,1,1
+Kukatpally,771.0,1,1
+"Kukatpalli, Hyderabad",496.0,1,1
+Kudra,459.0,1,1
+Kudithipalem,967.0,1,1
+Kudal- Sindhudurg,457.0,1,1
+District:- Sangli,499.0,1,1
+District- Burdwan,471.0,1,1
+District Raigadh,599.0,1,1
+District Pune,744.0,1,1
+District Petlad 388160,735.0,1,1
+District Kangra Tehsil. Dheera,1111.0,1,1
+Kundarki,376.0,1,1
+Kundam,301.0,1,1
+Kunda,854.0,1,1
+Kumher,560.0,1,1
+Kumbabad,575.0,1,1
+Kumarkhand,759.0,1,1
+Kumardhubhi,735.0,1,1
+Kumarakom,458.0,1,1
+Kumaragiri,517.0,1,1
+Kulti,549.0,1,1
+Kullukullu,698.0,1,1
+"Kulayankarisal,Thoothukudi District",353.0,1,1
+Kulasekharapuram P.O Kerla,626.0,1,2
+Kulasekharapuram,537.0,1,1
+Dist Alipurduar,801.0,1,1
+Dirba,682.0,1,1
+Dokmoka,744.0,1,1
+Kunnathunad.,735.0,1,1
+Kunnamthanam,1937.0,1,5
+Kunjathur,965.0,1,1
+Kunigal,698.0,1,1
+Dighwara,1115.0,1,1
+Digapahandi,612.0,1,1
+Dicarpali - Navelim,666.0,1,1
+Di-Tapi,499.0,1,1
+Dhupguri,362.0,1,1
+Dhuliyan,376.0,1,1
+Dhulasimla,429.0,1,1
+Dhubulia,399.0,1,1
+Kundrathur Chennai,547.0,1,1
+Kundli Tdi City Kingsbury,721.0,1,1
+Kundgol,549.0,1,1
+Kurla East Mumbai,560.0,1,1
+Kurkheda,729.0,1,1
+Kurduwadi,435.0,1,1
+Kurattikadu,443.0,1,1
+Kuppepadav,311.0,1,1
+"Kotdwar, Distt. Pauri Garhwal",685.0,1,1
+Kotananduru,558.0,1,1
+Kotabammali,301.0,1,1
+Kosli,1099.0,1,1
+Kosigi,588.0,1,1
+"Kosi Kalan , Mathura",2164.0,1,2
+"Dombivali East, Kalyan District",301.0,1,1
+"Dombivali East,",560.0,1,1
+"Dombivali (East), Thane",399.0,1,1
+Dombivali ( East),685.0,1,1
+Dolvan,999.0,1,1
+Kurwai,941.0,1,1
+Kuruppapady (Via),685.0,1,1
+Kurundvad,1238.0,1,1
+"Dholka, Ahmedabad",499.0,1,1
+Dhekiajuji,563.0,1,1
+Dhauli Payu ...Mathura,850.0,1,1
+Dhatrigram,399.0,1,1
+"Dhasai, Shahapur",1112.0,1,1
+Dharwad - 580003.,735.0,1,1
+Kuruli,729.0,1,1
+Kurud,424.0,1,1
+Kurseong -734204,699.0,1,1
+Kurnool Dist,899.0,1,1
+Kurnool - Dist,1442.0,1,1
+Kurmannapalem,399.0,1,1
+Kurla West Mumbai,914.0,1,2
+Lagola,599.0,1,1
+Ladwa State- Kurukshetra,399.0,1,1
+Ladwa,382.0,1,1
+Labhpur,435.0,1,1
+L.N.D Peta (Lakshmi Narayana Devi Peta),359.0,1,1
+Kymore,666.0,1,1
+"Kyathsandra, Tumkur",2410.0,1,2
+Kuzhupilly,385.0,1,1
+Kuvettu,625.0,1,1
+Kutukuluru,459.0,1,1
+"Kuttur, Thrissur",435.0,1,1
+Kuttipuram Malappuram District,376.0,1,1
+Kuttemperoor,357.0,1,1
+Kuttanad,758.0,1,1
+Kutiyana,969.0,1,1
+Kuthanallur,499.0,1,1
+Lakhna,999.0,1,1
+Lakhimpur-Kheri,544.0,1,1
+Lakheri,665.0,1,1
+Lakhani,1115.0,1,1
+Laharpur,696.0,1,1
+Dharni,435.0,1,1
+Dharmshala,487.0,1,1
+Dharmasthala,329.0,1,1
+Dharmaram Karimnagar District,405.0,1,1
+Dharmaj,665.0,1,1
+Dhariwal. Teh & Distt Gurdaspur,376.0,1,1
+Dhariwal,2067.0,1,2
+Dhariawad,499.0,1,1
+Dharangaon Dist Jalgaon,603.0,1,1
+Laharighat,1140.0,1,1
+Lahar,399.0,1,1
+Koottilangadi,999.0,1,1
+Kootikada,468.0,1,1
+Koothanallur,626.0,1,1
+Lanjigarh Road,824.0,1,1
+Lanjigarh,759.0,1,1
+Lanja,1349.0,1,1
+Lamlai,319.0,1,1
+Lalkuan,1075.0,1,1
+Lalgudi,523.0,1,1
+Lalganj Azamgarh U. P,517.0,1,1
+Lalganj Azamgarh,517.0,1,1
+Lala,1338.0,1,1
+Laksar,471.0,1,1
+Lakkavaram,329.0,1,1
+Lakhni,1523.0,1,1
+Lakhnadon,432.0,1,1
+Laxmi Nagar,852.0,1,1
+Lavasa,339.0,1,1
+"Laukaha , Madhubani",599.0,1,1
+Laukaha,690.0,1,1
+Lathi,1152.0,1,1
+Lateri,1199.0,1,1
+Doimukh,771.0,1,1
+Dohrighat,487.0,1,1
+Korochi,563.0,1,1
+"Kornepadu, Guntur",362.0,1,1
+Koregaon,1349.0,1,1
+Koraon,319.0,1,1
+Koramangala Bangalore,382.0,1,1
+Kora Jahanabad,885.0,1,1
+Koppam,693.0,1,1
+Koovalaseery.P.O,603.0,1,1
+Dhaniakhali,635.0,1,1
+Dhania,301.0,1,1
+Dhandhuka,301.0,1,1
+Lonand,1154.0,1,1
+Lingsugur,744.0,1,1
+Limla,471.0,1,1
+Limkheda,442.0,1,1
+Limdi,1112.0,1,1
+Lilia,325.0,1,1
+Likabali,726.0,1,1
+Lepetkata,459.0,1,1
+Lehragaga,801.0,1,1
+"Leh, Alt No 9419844047",788.0,1,1
+Ledo,668.0,1,1
+Leather Complex Industrial Area,841.0,1,2
+"Laxmi Nagar, Delhi",1163.0,1,1
+Dombivilli East,1318.0,1,2
+Dombivalli,293.0,1,1
+"Ludhiana, Punjab (India)",486.0,1,1
+Ludhiana Punjab India,316.0,1,1
+Lucknown,735.0,1,1
+Lucknowl,487.0,1,1
+Lucknow Cantt,464.0,1,1
+"Loni, Ghaziabad",399.0,1,1
+Loni Ghaziabad,1088.0,1,1
+Dharamsala,487.0,1,1
+Dharampuri,582.0,1,1
+Dhar Kalan,979.0,1,1
+Dhanyakuria,499.0,1,1
+Dhanwar,376.0,1,1
+Dhanualti,349.0,1,1
+Dhaniyanicheruvu.Village,886.0,1,1
+Dhamnod,534.0,1,1
+Dhalavoipuram,318.0,1,1
+Devikulam,449.0,1,1
+"Devgad, Sindhudurg",399.0,1,1
+Ludhianaludhiana,399.0,1,1
+Kooraikundu,735.0,1,1
+Konni,399.0,1,1
+Kongorpilly,441.0,1,1
+"Kondur, Cuddalore",696.0,1,1
+Konch,850.0,1,1
+Dombivli East  Thane,729.0,1,1
+Dombivli - West,471.0,1,1
+Dombivli (W),499.0,1,1
+"Dombivli (East), Thane",788.0,1,1
+Dombivli (E) Dist.Thane,688.0,1,1
+Dombivli (E),886.0,1,2
+Madapura,589.0,1,1
+Madappally College,895.0,1,1
+Madappally,1096.0,1,1
+Madanganj-Kishangarh  Ajmer,1744.0,1,2
+Madanganj Kishangarh,382.0,1,1
+Madangad,666.0,1,1
+Madanapalli,459.0,1,1
+"Madanapalle, Chittoor District",1287.0,1,1
+Machhlishahr,357.0,1,1
+Machhali Shahar Jaunpur,459.0,1,1
+"Maachavaram, Piduguralla",771.0,1,1
+Luxettipet,597.0,1,1
+"Lunger Houz , Hyderabad",486.0,1,1
+Dhanaura,788.0,1,1
+Dhanaulti,471.0,1,1
+Dhana,399.0,1,1
+Madukkur,316.0,1,1
+Madikonda,744.0,1,1
+"Madikeri,Kodagu.",399.0,1,1
+"Madikeri, Coorg",517.0,1,1
+Madhurai Uthangudi,2278.0,1,2
+Madhupur,744.0,1,1
+Madhugiri,534.0,1,1
+"Madhu Vihar, Lucknow Kanpur Highway",399.0,1,1
+Madhoor,599.0,1,1
+"Madhapur, Hyderabad",365.0,1,1
+Madgoan,735.0,1,1
+"Madeenaguda, Chandanagar, Hyderabad",984.0,1,3
+Maddur Town,499.0,1,1
+Madayi,435.0,1,1
+Madathukulam Po,736.0,1,1
+Madathukulam,725.0,1,1
+Magadi.,345.0,1,1
+Magadi,845.0,1,1
+Maduvankarai/Chennai,1133.0,1,1
+"Maduravoil,Chennai",597.0,1,1
+Madurai- 625004,399.0,1,1
+Madurai North,459.0,1,1
+Devgad,435.0,1,1
+Devdhari,435.0,1,1
+Devarkadra,989.0,1,1
+Devanur,737.0,1,1
+Devakottai.Sivagangai District.,2177.0,1,2
+Devakottai,752.0,1,2
+Derlakkatte,899.0,1,1
+Derapur,399.0,1,1
+Deralakatte/ Mangalore,387.0,1,1
+Madurai - 625006,487.0,1,1
+"Kolkata, India",399.0,1,1
+Delhiq,910.0,1,2
+Delhi-92.,459.0,1,1
+Mahendragarh District,1065.0,1,1
+Mahe,788.0,1,1
+"Mahavir Enclave,Delhi",696.0,1,1
+Mahasla,999.0,1,1
+Maham,1186.0,1,1
+"Mahalakshmi Layout, Banagalore",517.0,1,1
+Mahagma,376.0,1,1
+Mahagama,345.0,1,1
+"Mahad, Raigad",432.0,1,1
+Mahad Midc,283.0,1,1
+Mahad (Raigad ),635.0,1,1
+Mahabaleshwar,1823.0,1,2
+"Magarpatta City , Pune",824.0,1,1
+Deralakatte,399.0,1,1
+Derabassi,599.0,1,1
+Dera Bassi Industrial Area Mohali,469.0,1,1
+Deola,1349.0,1,1
+Denduluru,725.0,1,1
+Dombivali West - 421202,493.0,1,1
+Konavattam,353.0,1,1
+"Kompally , Hyd",452.0,1,1
+Komalapuram,518.0,1,1
+Kollakadavu,469.0,1,1
+Kolkatal,622.0,1,1
+Kolkatakolkata,725.0,1,1
+Kolkata-700101,641.0,1,1
+Kolkata-700064,721.0,1,1
+Kolkata- 700031,751.0,1,1
+"Kolkata,Sinthi",885.0,1,1
+Kolayat,759.0,1,1
+Kolar Gold Fields,635.0,1,1
+Deganga,399.0,1,1
+Dediapada,517.0,1,1
+"Deccan , Pune",690.0,1,1
+Mala,399.0,1,1
+Makthal,399.0,1,1
+"Makkada,Kozhikode",316.0,1,1
+"Makhla, Uttarpara, Hooghly",399.0,1,1
+Makavarapalem,301.0,1,1
+Majitha(Amritsar),353.0,1,1
+Maithon,574.0,1,1
+"Mainaguri, Jalpaiguri",399.0,1,1
+Mailladudurai,442.0,1,1
+Maigal Ganj,574.0,1,1
+Maheswaram Mandal,1896.0,1,3
+Dehu Cantt Civil Township,471.0,1,1
+Dehradund,1088.0,1,1
+Dehradun 248001,471.0,1,1
+Kolkata 700104,568.0,1,1
+Kolkata 700078,885.0,1,1
+Kolkata 700063,507.0,1,1
+Kolkata 700050,783.0,1,1
+Kolkata 700039,376.0,1,1
+Kolkata 700036,999.0,1,1
+Kolkata 700034,518.0,1,1
+Kolkata 700029,646.0,1,1
+Kolkata 56,709.0,1,1
+Kolkata 53,764.0,1,1
+Kolkata  39,399.0,1,1
+Kolhar-Bhagwatipur,1036.0,1,1
+Kolhar,850.0,1,1
+"Mallital, Nainital",999.0,1,1
+Mallawan,478.0,1,1
+Mallappally,487.0,1,1
+Mallanwala Khass,999.0,1,1
+Mallanwala Khas/Ferozepur,625.0,1,1
+Malkapur Midc,551.0,1,1
+Malkapur Dist: Buldhana,362.0,1,1
+Malkapur Buldana District,399.0,1,1
+"Malkajgiri, Hyderabad",771.0,1,1
+Malegaon Dist Nasik,1122.0,1,1
+Malbazar,666.0,1,1
+Malatipur,480.0,1,1
+Malad West,376.0,1,1
+"Mala,Thrissur",671.0,1,1
+Delhi 110085,631.0,1,1
+Delhi -86,688.0,1,1
+Daunddaund,1523.0,1,1
+Daund Pune,969.0,1,1
+Kolar Gold Field - Kgf,666.0,1,1
+Koithoorkonam,471.0,1,1
+Koippad Chathannoor,376.0,1,1
+Koilakuntla,426.0,1,1
+Dona Paula,1442.0,1,1
+Dombvli West,744.0,1,1
+Dombiwali (E),382.0,1,1
+Dombiwali,431.0,1,1
+Dombivli-East,487.0,1,1
+Dombivli-E,751.0,1,1
+"Dombivli,Kalyan",1168.0,1,1
+"Dombivli West, Thane Dist",1127.0,1,1
+Malshiras,599.0,1,1
+Malnaka Ratnagiri,545.0,1,1
+Mandi Gobindgarh,627.0,1,1
+Manavalassery,549.0,1,1
+"Manavadar, Junagdh",565.0,1,1
+Manasa,292.0,1,1
+"Mananthavady,",449.0,1,1
+Manamadurai,641.0,1,1
+Manalur,1421.0,1,2
+Managuru,517.0,1,1
+Manadan House,301.0,1,1
+"Mambakkam, Chingleput Dist",429.0,1,1
+"Malwani Church, Malad West , Mumbai.",543.0,1,1
+"Malviya Nagar,New Delhi",690.0,1,1
+"Debipur, Panagarh",1186.0,1,1
+Davorlim,920.0,1,1
+Davangere-577004,399.0,1,1
+Daurala,357.0,1,1
+"Daudhar, Moga",1335.0,1,2
+Darjeelingd,1287.0,1,1
+Dariyabad,1127.0,1,1
+Dombivli West 421202,435.0,1,1
+Dombivli East Thane,375.0,1,1
+Kohlapur,549.0,1,1
+Koheda,597.0,1,1
+Kognoli,471.0,1,1
+Koduvayur,1186.0,1,1
+Koduru,1245.0,1,1
+Kodungalur,832.0,1,1
+Kodoli Panhala,635.0,1,1
+Koderma,1556.0,1,1
+Kodarma,399.0,1,1
+Dapodi Pimpri Chinchwad Pune,729.0,1,1
+"Mandi,",499.0,1,1
+Manipura Dendoorkatte,824.0,1,1
+Mangon,387.0,1,1
+Manglore,363.0,1,1
+Manglaur,648.0,1,1
+Mangalwedha,1399.0,1,1
+Danta,426.0,1,1
+Dandeli(Uttar Kannada),824.0,1,1
+"Danapur,Patna,Bihar",319.0,1,1
+"Danapur, Patna",1523.0,1,1
+Damua,666.0,1,1
+"Damdim, Jalpaiguri",597.0,1,1
+"Mangalam, Tirupati",511.0,1,1
+Mandya District,568.0,1,1
+Mandya Distic,1648.0,1,1
+Mandvi Surat District,1204.0,1,1
+Mandrem,442.0,1,1
+Dubbak,329.0,1,1
+Dstr-  Dehradun,523.0,1,1
+Dramapur,435.0,1,1
+Dahanu West,799.0,1,1
+"Manmad, Dist- Nasik",301.0,1,1
+Mankapur,474.0,1,1
+Manjummel,545.0,1,1
+Manjlegaon,725.0,1,1
+Manjhanpur,449.0,1,1
+Manjhana,721.0,1,1
+Manjeri P.O,1542.0,1,2
+Manja Fish Market,791.0,1,1
+Maniyur,349.0,1,1
+Maniyar,435.0,1,1
+"Maniyankuzhi, Kanyakumari",735.0,1,1
+Manipuzha Kottayam,267.0,1,1
+Mannanchery,854.0,1,1
+Mannancherry,735.0,1,1
+Dalmau,517.0,1,1
+Dakshina Kannada District,824.0,1,1
+Dakshin Deogaon,999.0,1,1
+Kodannur,603.0,1,1
+Kodagu Dist,749.0,1,1
+Kodagu,459.0,1,1
+Kochin,735.0,1,1
+Kochi Ernakulam,759.0,1,1
+Kizhuvalam Koonthalloor,735.0,1,1
+Kizhuparamba,544.0,1,1
+Kishangarh (Ajmer),546.0,1,1
+Dudhnai,666.0,1,1
+"Dudahi, Kushinagar",967.0,1,1
+Dubbak Peddagundavelli,574.0,1,1
+Cuttackcuttack,487.0,1,1
+Cuttack Sadar,824.0,1,1
+Cuttack - 14,399.0,1,1
+"Curtorim,South Goa",517.0,1,1
+Marhaura,499.0,1,1
+Margao Salcete,771.0,1,1
+"Marathakkara, Thrissur",399.0,1,1
+Marancheri,688.0,1,1
+Marakkanam,449.0,1,1
+Mapusa Guirim,989.0,1,1
+Mapusa - Nachinola,388.0,1,1
+Manwath,399.0,1,1
+Mansurpur,696.0,1,1
+Mansa,1186.0,1,1
+"Mannarkkad , Palakkad",1515.0,1,2
+Mannarkkad,359.0,1,1
+"Kinnigoli,Mangluru",877.0,1,1
+Kinnigoli Post Talipady,999.0,1,1
+Kim,449.0,1,1
+Masturi,1127.0,1,1
+Maslandapur,491.0,1,1
+"Masi,Almora",486.0,1,1
+Marudur,1043.0,1,1
+Marturu,735.0,1,1
+Marteru,399.0,1,1
+Marihan,435.0,1,1
+Dagshai,1173.0,1,1
+Daddi,645.0,1,1
+Dachepalli,517.0,1,1
+Dabra,1248.0,1,2
+Dabolim,301.0,1,1
+Dabi,788.0,1,1
+Convoy Ground,426.0,1,1
+"Contai, East Medinipur",399.0,1,1
+Mathigiri Hosur,435.0,1,1
+Matelli,835.0,1,1
+Matampally,828.0,1,1
+Masuda,899.0,1,1
+Dowleshwaram... Rajahmundry (R),527.0,1,1
+Dostpur,357.0,1,1
+Dornakal,359.0,1,1
+"Doraha, District Ludhiana.",545.0,1,1
+Donimalai,693.0,1,1
+Kisanganj,999.0,1,1
+Kirtinagar,359.0,1,1
+Kirpind,613.0,1,1
+"Kirnahar , Birbhum",438.0,1,1
+Kiraoli,1442.0,1,1
+Mecheri,353.0,1,1
+Mazbat,1523.0,1,1
+"Mayuri Nagar, Miyapur",771.0,1,1
+Mayurbhanja,698.0,1,1
+Mayur Vihar-3,1133.0,1,1
+Mavelikara,449.0,1,1
+Maurawan Road Lucknow,696.0,1,1
+Maurawan,612.0,1,1
+Mauranipur,824.0,1,1
+Maudaha,487.0,1,1
+Mathurapur,721.0,1,1
+"Mathura, Vrindavan",788.0,1,1
+Cuddalore/Pondy Road,301.0,1,1
+Cortalim,487.0,1,1
+Corlim,497.0,1,1
+Coramendal Post Kgf,602.0,1,2
+Cochi,1224.0,1,2
+"Clappana, Kollam",422.0,1,1
+City -Dharuhera,950.0,1,1
+City & Mandal : Koratla ;(District: Jagtial Dist.),743.0,1,1
+Mehgaon,771.0,1,1
+"Mehdipatnam, Hyderabad",530.0,1,1
+Mehatpur,599.0,1,1
+Mehandipur,1442.0,1,1
+Meham Distt. Rohtak,635.0,1,1
+"Mehadipatnam ,Hyderabad",443.0,1,1
+Meerut Cantt,517.0,1,1
+Meenadom,568.0,1,1
+"Medipally ,Hyderabad",399.0,1,1
+"Medical College , Calicut",832.0,1,1
+"Medchal District, Shamirpet Mondal. Hyderabad",376.0,1,1
+"Medavakkam, Chennai",368.0,1,1
+Melpattampakkam,376.0,1,1
+Melmaruvathur,751.0,1,1
+Melmanavoor,735.0,1,1
+Mellahalli,357.0,1,1
+Mellacheruv,376.0,1,1
+Mekkamandabam,788.0,1,1
+Mehnagar Azamgarh,301.0,1,1
+Mehnagar,1122.0,1,1
+Mehmdabad,387.0,1,1
+Mehidpur Road,376.0,1,1
+Colonelganj,301.0,1,1
+Coimbatore-641041,469.0,1,1
+Coimbatore Rural,497.0,1,1
+Coimbatore I,293.0,1,1
+Coimbatore 25,458.0,1,1
+Coimb,1338.0,1,1
+"Khodiyar, Ahmedabad",449.0,1,1
+Khoardanga,683.0,1,1
+Khliehriat,301.0,1,1
+Khirkiya,1111.0,1,1
+Khirai,399.0,1,1
+Chovva,607.0,1,1
+"Mettupalayam ,Coimbatore District.",1125.0,1,1
+Methermia,751.0,1,1
+Merta City,1399.0,1,1
+Merrut,1186.0,1,1
+Meppadi,399.0,1,1
+Menhdawal,597.0,1,1
+Mendipathar,387.0,1,1
+Memari; Maheshpur Primary School,533.0,1,1
+Memari,690.0,1,1
+"Melur, Madurai (Dt)",888.0,1,1
+Churhat,771.0,1,1
+Churchugundi,426.0,1,1
+"Chunkankadai, Nagercoil",549.0,1,1
+Chunchale Tal Chopda Dis Jalgaon,776.0,1,1
+Chrompet,788.0,1,1
+"Chovva,Kannur",399.0,1,1
+Kilvelur,399.0,1,1
+Kilapavoor,241.0,1,1
+"Kidderpore, Kolkata,",788.0,1,1
+Kidangoor,517.0,1,1
+Khutar,999.0,1,1
+Khurja(Bulandshar),432.0,1,1
+"Khurda,Bhubaneswar",517.0,1,1
+Khurda,1139.0,1,1
+"Khumani Chowk,Bemina Budgam",1442.0,1,1
+Khopoli-Pali Road.Mh06,1163.0,1,1
+Mira Road East Thane,1065.0,1,1
+Mira Road (East),475.0,1,1
+Mira Bhayander,545.0,1,1
+"Mira Bhayandar,Thane",1063.0,1,1
+Minakhan,561.0,1,1
+Milakpur,788.0,1,1
+"Milak, Rampur",591.0,1,1
+Midnapore,949.0,1,1
+Middha,654.0,1,1
+Mhveer Society Javal Chokak,471.0,1,1
+Mhow Gaon,955.0,1,1
+"Mettur,Salem",459.0,1,1
+"Mettur, Salem",999.0,1,1
+Mettur Dam,689.0,1,2
+Cip Hospital Kanke Q No N3 14 Ranchi,626.0,1,1
+Cinna Kottakuppam,1199.0,1,1
+Mithapur,999.0,1,1
+Misrikh Cum Neemsar,574.0,1,1
+Chopra,547.0,1,1
+Choppadandi,449.0,1,1
+Choornikkara,574.0,1,1
+Chomu Jaipur,786.0,1,1
+Chomu,646.0,1,1
+Chogawan,376.0,1,1
+Chitvel,353.0,1,1
+"Chittur, Palakkad",569.0,1,1
+Mirzapur Chitavanpur,399.0,1,1
+Miraroad,565.0,1,1
+Miranpur,376.0,1,1
+Miran Sahib  Jammu,1399.0,1,1
+Mira Road.....,771.0,1,1
+"Mira Road East, Mumbai 401107",588.0,1,1
+Mohopada,788.0,1,1
+"Mohli, Dharamshala",495.0,1,1
+Mohanur,431.0,1,1
+"Mohanraopet, Korutla Mandal, Jagityal Dist",487.0,1,1
+"Mohan Garden, Uttam Nagar,New Delhi",560.0,1,1
+Mohammadpur Urf Chainpur,301.0,1,1
+Mohammadabad Farrukhabad District,426.0,1,1
+Mohali Zirakpur,319.0,1,1
+Mohal,832.0,1,1
+Mohadi Midc,1432.0,1,1
+"Mogra Badshahpur, Jaunpur",788.0,1,1
+Mogaltur,348.0,1,1
+Modasa,1432.0,1,1
+Modak,493.0,1,1
+Miyapur Hyderabad,725.0,1,1
+"Miyapur ,Hyderabad",771.0,1,1
+Khatav,399.0,1,1
+Morigaon,799.0,1,1
+Morazha,735.0,1,1
+Moran,696.0,1,1
+Moolavaikkal,345.0,1,1
+Chittranjan Park New Delhi,1301.0,1,1
+"Chittethukara, Kakkanad,Cochin",735.0,1,1
+Chittapur Tq,612.0,1,1
+Chitranjan,533.0,1,1
+Chitrada Village,730.0,1,1
+"Chitpadi, Udupi",666.0,1,1
+Moodubelle,735.0,1,1
+Moodabettu,518.0,1,1
+"Mondh , Bhadohi",657.0,1,1
+Mokama,1338.0,1,1
+Mohpa,382.0,1,1
+Moti Bhoyan,413.0,1,1
+Motebennur,399.0,1,1
+Motbung,788.0,1,1
+Moshi,735.0,1,1
+Morjim,471.0,1,1
+Morinda,591.0,1,1
+Khetri Nagar,597.0,1,1
+Khetri,709.0,1,1
+Kherwara Chhaoni,563.0,1,1
+Kherli,1112.0,1,1
+Kherdi,1156.0,1,2
+Kheragarh,1063.0,1,1
+Khelari,1808.0,1,2
+Khekada,743.0,1,1
+Khedbrahma,471.0,1,1
+Khatra,1593.0,1,1
+Dugda,399.0,1,1
+Mukkom,763.0,1,1
+"Mukhathala, Kollam",587.0,1,1
+Mukanpur,471.0,1,1
+Muhamma,771.0,1,1
+Mughal Sarai,1542.0,1,2
+Mudipu,1163.0,1,1
+Chirch Compond,475.0,1,1
+Chirayankil,459.0,1,1
+Chipurupalle.  Vizianagaram Dist,664.0,1,1
+"Mudichur,Chennai",376.0,1,1
+Muddebihal,399.0,1,1
+Movva. Mandal,1137.0,1,1
+Mount Abu,1186.0,1,1
+Moujpur New Delhi,999.0,1,1
+Moti Daman,635.0,1,1
+Mulakalapally Mandl,399.0,1,1
+Mulakalapally,661.0,1,2
+Mul,382.0,1,1
+Kharod,563.0,1,1
+Kharkhauda,345.0,1,1
+Kharkhari,625.0,1,1
+Kharijapikon,771.0,1,1
+Khargupur,368.0,1,1
+Duvvur,852.0,1,1
+"Duvva, Tanuku Mandalam,",1499.0,1,1
+"Durgapur, West Bengal",1120.0,1,3
+"Durganagar ,Nimta South",499.0,1,1
+Durah,471.0,1,1
+Duliajan No 1,471.0,1,1
+Duldula,968.0,1,1
+Dukli,484.0,1,1
+Mumbai 400005,545.0,1,1
+Mumbai - 400092.,629.0,1,1
+Mumbai (E),360.0,1,1
+Mumb,1719.0,1,2
+Mulur,380.0,1,1
+"Mulund, East Mumbai",531.0,1,1
+"Mulund West, Mumbai",452.0,1,1
+Mulund W,939.0,1,1
+"Mulund East, Mumbai",649.0,1,1
+Mulund (East)Mumbai,1099.0,1,1
+"Mulund ( West), Mumbai, Pin 400080",1068.0,1,1
+"Mulugupally, Kataram",700.0,1,2
+Mullassery,891.0,1,2
+Mullanpur,574.0,1,1
+Mulky,721.0,1,1
+Mulgund,1488.0,1,2
+Mumbai'S,387.0,1,1
+Mumbai No. 400053,715.0,1,1
+Mumbai Mumbai,544.0,1,1
+Mumbai Maharashtra,478.0,1,1
+Mumbai 40092,685.0,1,1
+Mumbai 40064,499.0,1,1
+Mumbai 400098,443.0,1,1
+Mumbai 400071,396.0,1,1
+Mumbai 400067,859.0,1,1
+Mumbai 400066,771.0,1,1
+Mumbai 400064,513.0,1,1
+Mumbai 400063,888.0,1,1
+Mumbai 400053,688.0,1,1
+Mumbai 400050,589.0,1,1
+Mumbai 400049,599.0,1,1
+Mumbai 400023,563.0,1,1
+"Mumbai,",330.0,1,1
+"Kharghar,",379.0,1,1
+"Kharar, Mohali",788.0,1,1
+"Kharar, Distt : Mohali",729.0,1,1
+"Kharagpur, Paschim Midnapur",495.0,1,1
+Khaperkheda,852.0,1,1
+Khapat,487.0,1,1
+Khanivali,612.0,1,1
+"Ecil,Hyderabad",771.0,1,1
+East Vipparru,495.0,1,1
+East Singhbhum,399.0,1,1
+East Godavari District,471.0,1,1
+East Arjun Nagar,939.0,1,1
+"Dwarka, Sector - 22",368.0,1,1
+"Dwarka, New Delhi",758.0,1,1
+Dwarka 110078,493.0,1,1
+Mummidivaram,432.0,1,1
+Mumbai-400066,718.0,1,1
+Chinsurah R. S,427.0,1,1
+Chinsurah Hooghly,599.0,1,1
+Chinnaveerampatti,1126.0,1,1
+Chinnathadagam,487.0,1,1
+Chinnamandeam,399.0,1,1
+Chiniyalisaur,495.0,1,1
+Chinchwad Pune,308.0,1,1
+Mumbai-400 062,301.0,1,1
+Mumbai- 400054,721.0,1,1
+"Mumbai,Malad West,Malvani.",533.0,1,1
+"Mumbai,Malad  East",529.0,1,1
+"Mumbai, Powai",1044.0,1,1
+"Mumbai, Mulund (W)",493.0,1,1
+"Mumbai,  Andheri West",1099.0,1,1
+"Murbad,Thane",820.0,1,1
+Muppathadam,431.0,1,1
+Chinchwad Gaon Pune,471.0,1,1
+Chinchwad,791.0,1,1
+Chinchpokli,999.0,1,1
+Chincholi Midc,696.0,1,1
+"Chinchinim, South Goa",487.0,1,1
+Chimbelpanjim,543.0,1,1
+Chilkur,612.0,1,1
+Chikode,399.0,1,1
+Mundlamuru,1186.0,1,1
+Mundiyeruma,399.0,1,1
+"Mundhawa, Pune",1187.0,1,1
+Munderi,325.0,1,1
+Munagapadu,908.0,1,1
+Munagala,435.0,1,1
+Edappally North,735.0,1,1
+Edappadi,842.0,1,1
+Muttukuru,357.0,1,1
+Muttayyapuram,301.0,1,1
+Muthur,468.0,1,1
+Muthupet,459.0,1,1
+Muthukadu,381.0,1,1
+Muthialpet,999.0,1,1
+Muthi,1186.0,1,1
+Mustafabad,824.0,1,1
+Musheerabad,399.0,1,1
+Musalgaon Midc,1063.0,1,1
+Murum,471.0,1,1
+Murugeshpalya Bangalore,788.0,1,1
+Mursan,399.0,1,1
+Murmadi,735.0,1,1
+Chikamagalur,654.0,1,1
+Chik Ballapur,759.0,1,1
+Chigur,1301.0,1,1
+Chickaballpur,698.0,1,1
+Chi V Greater Noida,471.0,1,1
+"Muvattupuzha , Ernakulam Dst",635.0,1,1
+Khandapara,375.0,1,1
+Khandala Satara,635.0,1,1
+Khandala,671.0,1,1
+Khammam District,307.0,1,1
+"Khammam ,Nelakondapalli",1403.0,1,2
+Khalapur,1065.0,1,1
+"Edathiruthy,Thrissur",725.0,1,1
+Edathirinji,376.0,1,1
+"Edat, Payyanur,Kannur",597.0,1,1
+"Edappally, Ernakulam",744.0,1,1
+Chhata,522.0,1,1
+Chharchha,635.0,1,1
+Chhaprauli,356.0,1,1
+Nababpur,452.0,1,1
+N.Paravoor,735.0,1,1
+"N L Road, Dimapur",443.0,1,1
+Mysurumysore,671.0,1,1
+Mysore District,1398.0,1,2
+Mylaudy,568.0,1,1
+Mydukur,828.0,1,1
+My Home Industries Pvt Ltd,405.0,1,1
+Muzaffarpurindia,635.0,1,1
+Chikkbalapura,666.0,1,1
+Chikkamangalore,736.0,1,1
+Chikiti,493.0,1,1
+Chikballapur,759.0,1,1
+"Nagaon Town,Nagaon,Assam.",545.0,1,1
+"Nagaon , North Haibourgaon",399.0,1,1
+"Nagamangla Taluk,Mandya District",771.0,1,1
+Nagamangala,735.0,1,1
+Nagalapuram,735.0,1,1
+Nagal Chaudhry,1099.0,1,1
+Naduvannur,248.0,1,1
+Naduvaneri,399.0,1,1
+"Nadathara, Thrissur",885.0,1,1
+Nadakuduru,743.0,1,1
+Nadakkavu,534.0,1,1
+Chhutmalpur,725.0,1,1
+Chhotaudepur,562.0,1,1
+Chhipabarod,759.0,1,1
+"Chhaya, Porbandar",1168.0,1,1
+"Chhata , Mathura",763.0,1,1
+Nagla,671.0,1,1
+Nagireddipalle,885.0,1,2
+"Nagercoil-4, 629004",728.0,1,1
+"Nagercoil, Kanyakumari Dist.,",435.0,1,1
+"Edapally, Cochin",563.0,1,1
+Edapally North Po,761.0,1,1
+Edakkode,699.0,1,1
+Khairabad Sitapur District,435.0,1,1
+Khair,579.0,1,1
+Khaga,771.0,1,1
+"Khadki,Pune",1221.0,1,1
+Kesopur Sathla,612.0,1,1
+Keskal,888.0,1,1
+Keshampet,589.0,1,1
+Nagercoil -  2,461.0,1,1
+Nagbhid,442.0,1,1
+Nai Bazar,517.0,1,1
+Naharlgun Nirjuli,1099.0,1,1
+Chhachhrauli,376.0,1,1
+"Chhabra, Baran",563.0,1,1
+Chhabra,759.0,1,1
+Chevuturu,1099.0,1,1
+Chettuva,1399.0,1,1
+Chettipalayam Coimbatore District,429.0,1,1
+Chetpet,301.0,1,1
+Cherukunnu,459.0,1,1
+Cherukolpuzha,735.0,1,1
+Cherukavu,452.0,1,1
+Nagri Kalan,441.0,1,1
+Nagpur.,376.0,1,1
+Nagpur City,735.0,1,1
+Nagod,759.0,1,1
+"Nala Road, Patna",666.0,1,1
+Nakkapalle,1213.0,1,1
+"Naini, Allahabad",1477.0,1,1
+Cherthala City,513.0,1,1
+Cherkala,345.0,1,1
+Cherial,698.0,1,1
+Cheranmadevi,788.0,1,1
+Chentrappinni,353.0,1,1
+"Chentrappini (Via ),Chamakkala",471.0,1,1
+Chennithala,999.0,1,1
+Chennimalai,854.0,1,1
+Naini Industrial Area,699.0,1,1
+Naigoan East,981.0,1,2
+Naidupeta,442.0,1,1
+Nai Ledri,852.0,1,1
+"Nai Bazar ,Bhadohi",387.0,1,1
+Elappara,319.0,1,1
+Elanji P.O,399.0,1,1
+Chennai 106,313.0,1,1
+Chennai - 8,399.0,1,1
+Nallur Tirunelveli District,459.0,1,1
+Nallasopara(West),399.0,1,1
+Nallasopara (East),589.0,1,1
+"Nallapadu, Guntur",442.0,1,1
+Nallampatti,442.0,1,1
+Nalla-Sopara,345.0,1,1
+Naliya,495.0,1,1
+Nalikul,471.0,1,1
+Nalasorapra (E),988.0,1,1
+"Nalasopara,Palghar",339.0,1,1
+Nalasopara,852.0,1,1
+Nalanda,725.0,1,1
+Chennai Kancheepuram,1333.0,1,2
+Chennai 81,529.0,1,1
+Chennai 64,1168.0,1,1
+Chennai 600004,484.0,1,1
+Chennai 42,788.0,1,1
+Kesarval,999.0,1,1
+"Kenwad, Malegaon Jahagir",724.0,1,2
+Kengeri,835.0,1,1
+Kemri,382.0,1,1
+Kelveroad,399.0,1,1
+Kelamangalam,568.0,1,1
+Keezhkulam,735.0,1,1
+Elchuru,345.0,1,1
+Elayavoor,636.0,1,1
+Elavanasurkottai,319.0,1,1
+Elavally,744.0,1,1
+Nandi,442.0,1,1
+Nandhaluru,771.0,1,1
+Nandgaonpeth Midc,646.0,1,1
+Nandgaon,435.0,1,1
+Nanded Maharashtra,1112.0,1,1
+Nandapur,475.0,1,1
+Nanda,654.0,1,1
+Nanauta,301.0,1,1
+"Nana Kapaya, Mundra",329.0,1,1
+"Namli, Tehsil-Ratlam, Dist. Ratlam",1369.0,1,1
+Namchi South Sikkim,771.0,1,1
+Namchi Bazaar,1295.0,1,2
+Chennai600031,368.0,1,1
+Chennai.600073.,1238.0,1,1
+Chennai- 603103,569.0,1,1
+Chennai- 600040,499.0,1,1
+"Chenghlepet Taluk, Kancheepuram Dt.",518.0,1,1
+Chengannur Alapuzha,736.0,1,1
+Chengam,301.0,1,1
+Chengalpet,824.0,1,1
+Chengalpattu Taluk,558.0,1,1
+Chengalpattu  D.T,2135.0,1,2
+Chenani,376.0,1,1
+Chenai,715.0,1,1
+Nangavalli,475.0,1,1
+Nandyala District,1133.0,1,1
+Nandurbar District,788.0,1,1
+Nandura,744.0,1,1
+"Nandivaram Guduvancheri,",824.0,1,1
+Nandivaram Guduvancher,635.0,1,1
+Nandikotkur,899.0,1,1
+Nandigram,399.0,1,1
+Narikombu,316.0,1,1
+Narharpur,1258.0,1,1
+Nargund,382.0,1,1
+Narendrapuram,597.0,1,1
+Narela Delhi,631.0,1,1
+Narela,463.0,1,1
+Narayankhed,573.0,1,1
+Narasaropet,791.0,1,1
+Narasaraopet Guntur District,612.0,1,1
+Narasannapeta,599.0,1,1
+Naranapura,517.0,1,1
+Nanpara,819.0,1,1
+"Nannambra,( Po)",744.0,1,1
+"Nani Daman,Daman",1399.0,1,1
+Nangloi,518.0,1,1
+Chenkalpattu,458.0,1,1
+Narsingarh,859.0,1,1
+Narsapur,342.0,1,1
+Narpatganj,533.0,1,1
+Narnaund,399.0,1,1
+Narla,549.0,1,1
+Narkatia,379.0,1,1
+"Elakamon, Varkala",744.0,1,1
+"Egattur, Chennai",459.0,1,1
+"Edulamustoor ,Bathalapalle",295.0,1,1
+"Keeranoor,Mallur",471.0,1,1
+Keelamanjakudi,693.0,1,1
+Keelakarai,1127.0,1,1
+Kedgaon,1284.0,1,1
+Kazipet,399.0,1,1
+Kazhakoottam Thiruvananthapuram District,665.0,1,1
+Kayatharu,518.0,1,1
+Katras,537.0,1,1
+Natepute,459.0,1,1
+Natchiarkoil,301.0,1,1
+Nasvadi Chhotaudepur,1442.0,1,1
+Naspur,824.0,1,1
+Nasiyanur,631.0,1,1
+"Chembur , Mumbai",399.0,1,1
+"Chembur (East), Mumbai",799.0,1,1
+Chelpur,659.0,1,1
+Chelora,484.0,1,1
+Chelari,1096.0,1,1
+Chelannur,589.0,1,1
+"Chekkanoorani, Madurai",382.0,1,1
+Chegunta,771.0,1,1
+"Narwana, Jind",999.0,1,1
+Narwana,399.0,1,1
+"Nautanwa, Maharajganj",857.0,1,1
+Naubatpur,357.0,1,1
+Nathampannai,435.0,1,1
+Natham,399.0,1,1
+Kayankulam,835.0,1,1
+"Kayamkulam,Alappuzha",399.0,1,1
+Kawai,709.0,1,1
+Kaveripakkam,487.0,1,1
+Kavaratti,845.0,1,1
+"Kavali,Nellore Dt",771.0,1,1
+"Kausa, Mumbra",788.0,1,1
+Kauntarpur,487.0,1,1
+Katwa,471.0,1,1
+Kattangal,376.0,1,1
+"Kattanam  , Allepy",626.0,1,1
+Katrenikona,612.0,1,1
+Naya Nangal,399.0,1,1
+Naya Gaon,744.0,1,1
+Naya Baradwar,1238.0,1,1
+Nawkothi,1133.0,1,1
+Nawanshahar,825.0,1,1
+Nawagarh Janjgir,1281.0,1,1
+Nawabganj Gonda District,730.0,1,1
+Navnagar Bagalkot,544.0,1,1
+"Navile , Shivamogga",544.0,1,1
+"Navi Mumbai,Thane",571.0,1,1
+"Navi Mumbai,",352.0,1,1
+Navasari,771.0,1,1
+"Navarkulam, Lawspet",599.0,1,1
+Navanagar Bagalkot,1186.0,1,1
+"Navalur, Chennai",847.0,1,1
+Navalgund,435.0,1,1
+Charummoodu,599.0,1,1
+Charibatia,771.0,1,1
+Near Vighnaharta Ganesh Mandir,353.0,1,1
+"Near Tmcaa Auditorium,Medical College, Thrissur",799.0,1,1
+Near Shauchaley,549.0,1,1
+Near Nahur Railway Station Nahur  East Mumbai,459.0,1,1
+Near Kaushalya Vatika Nh2 Etawah,435.0,1,1
+Near District Jail,771.0,1,1
+Near Counselor House Basanti Dey Biswas,629.0,1,1
+Nazra,599.0,1,1
+Nazirpur,1199.0,1,1
+Nazerath,376.0,1,1
+Nayathode,301.0,1,1
+Nayathod Angamaly,771.0,1,1
+Nayagaon,399.0,1,1
+Naya Raipur,852.0,1,1
+"Chaul,Katkar Ali,Alibag,Raigad",345.0,1,1
+Chatrapatti,599.0,1,1
+"Katra, District Reasi",631.0,1,1
+Katra Shahjahanpur District,999.0,1,1
+Katigorah,635.0,1,1
+Kathlal,330.0,1,1
+Kathiar,568.0,1,1
+Kathhara,824.0,1,1
+Kathgodam (Haldwani),999.0,1,1
+Eramalloor,435.0,1,1
+Eramala,399.0,1,1
+Engandiyur Village,603.0,1,1
+Endada/Vishaka Patnam,744.0,1,1
+Enathu,2669.0,1,5
+Chathannoor.,442.0,1,1
+Chathannoor,799.0,1,1
+Nellore(Dt),442.0,1,1
+Nellore District,476.0,1,1
+Nellore Dist.,399.0,1,1
+Nellithope,544.0,1,1
+Nellikuppam,744.0,1,1
+"Nelamangala Taluk ,Bengaluru",771.0,1,1
+Nelamangala Bangaluru,696.0,1,1
+Neeralagi,434.0,1,1
+Neemkathana Sikar,357.0,1,1
+Neelipudi,399.0,1,1
+Neelbad,517.0,1,1
+"Neelakudi, Thiruvarur",744.0,1,1
+"Cheepurupalli, Vizianagaram Dist",574.0,1,1
+Chebrole Khandrika,376.0,1,1
+Chazhoor,633.0,1,1
+Chaumuhan,908.0,1,1
+New Delhi (North),693.0,1,1
+New Delh,1442.0,1,1
+New Chennai,449.0,1,1
+New Barrackpore,725.0,1,1
+New Ashok Nagar,442.0,1,1
+Nevasa,329.0,1,1
+Neura Pequeno,524.0,1,1
+"Nerul East, Navi Mumbai",487.0,1,1
+Nerul (East),989.0,1,1
+Nermand,399.0,1,1
+Nereducherla,1125.0,1,1
+Nereducharla,721.0,1,1
+"Neral East, Karjat Raigad",788.0,1,1
+Nenmenikkara,1920.0,1,2
+Nelluvai,725.0,1,1
+Nellorenellore,939.0,1,1
+"New Delhi, Delhi Cantt",1163.0,1,1
+New Delhi Dwarka Secter 6,885.0,1,1
+New Delhi 45,879.0,1,1
+New Delhi 41,574.0,1,1
+New Delhi 110076,791.0,1,1
+New Delhi 110075,999.0,1,1
+New Delhi 110070,869.0,1,1
+New Delhi 110059,518.0,1,1
+New Delhi 110058,908.0,1,1
+New Delhi 110045,399.0,1,1
+New Delhi 110034,471.0,1,1
+New Delhi 110032,292.0,1,1
+New Delhi 110023,432.0,1,1
+New Delhi 110017,582.0,1,1
+New Delhi 110016,968.0,1,1
+New Delhi -110067,1186.0,1,1
+New Tehri (Baurari),607.0,1,1
+"New Perungalathur, Chennai",653.0,1,1
+New Perungalathur,835.0,1,1
+"New Panvel, Raigarh",387.0,1,1
+"New Panvel, Navi Mumbai",791.0,1,1
+New Mumbai,1186.0,1,1
+New Guwahati Tiniali,518.0,1,1
+New Delhis,376.0,1,1
+New Delhilhi,775.0,1,1
+New Delhihbjo,477.0,1,1
+New Delhi.53,1281.0,1,1
+New Delhi-59,568.0,1,1
+New Delhi-35,625.0,1,1
+New Delhi-110075,825.0,1,1
+New Delhi-110008,788.0,1,1
+"New Delhi, Other No. 9667856896",549.0,1,1
+"Ellora Park, Vadodara",835.0,1,1
+Ellora,380.0,1,1
+Ellenabad,595.0,1,1
+Elgaid,301.0,1,1
+"Elettil Vattoli,Kozhikode",399.0,1,1
+"Electronic City Phase-1, Bangalore",631.0,1,1
+"Kathghariya, Haldwani",1099.0,1,1
+Kathar,568.0,1,1
+Kataiya Gopalganj,399.0,1,1
+Kataiya,729.0,1,1
+Kasumpti Shimla,487.0,1,1
+Kasrawad,771.0,1,1
+Kasol,799.0,1,1
+Kasibugga,648.0,1,1
+Kashinagara,547.0,1,1
+Kashimnagar,399.0,1,1
+Ngo Quarters,801.0,1,1
+Neyveli Township,1099.0,1,1
+Charhi,665.0,1,1
+Charama,399.0,1,1
+Chanthavila,1710.0,1,2
+Channgiri,721.0,1,1
+Channagiri,958.0,1,1
+Changanacheri,399.0,1,1
+Newbarrackpur,1523.0,1,1
+"Newasa-Phata, Tal-Newasa, Dist-Ahmednagar",1126.0,1,1
+Newasa,487.0,1,1
+New-Delhi,646.0,1,1
+New Usmanpur 1 Pusta,692.0,1,1
+"New Town, Rajarhat",574.0,1,1
+"New Town , Kolkata",885.0,1,1
+New Thakurli,1453.0,1,3
+Nimbhore Budruk,345.0,1,1
+Nimapada,599.0,1,1
+Nilokheri,432.0,1,1
+Nilje Dombivli East,406.0,1,1
+Nileshwaram,1088.0,1,1
+Nileshwar,888.0,1,1
+Nilanga,685.0,1,1
+Nilambur Kalikavu,382.0,1,1
+Nilakkottai,399.0,1,1
+Nilagiri,399.0,1,1
+"Nigdi, Pune",526.0,1,1
+Nigadi Pune,635.0,1,1
+Nigadi Pradhikaran Pune,1492.0,1,4
+Nichlaul,399.0,1,1
+Niali,459.0,1,1
+Nhangattiri,635.0,1,1
+Karkamb,597.0,1,1
+Chandipur Maldah District,625.0,1,1
+Chandil,376.0,1,1
+No.1 Singimari,627.0,1,1
+Nk Sweets Vikasnagar,432.0,1,1
+Njarackal P.O,1299.0,1,1
+Nizar (Bardoli),699.0,1,1
+Nizambadh,399.0,1,1
+"Nizamabad,Telangana",517.0,1,1
+Niz Hajo,850.0,1,1
+Niyotni,1173.0,1,1
+Niwari,605.0,1,1
+Niwai,648.0,1,1
+Niuland,442.0,1,1
+Nit Faridabad,741.0,1,1
+Nirsa Dist-Dhanbad,654.0,1,1
+Chandrakona,999.0,1,1
+Chandpur North Twenty Four Parganas District,788.0,1,1
+"Chandlodia, Ahmedabad",475.0,1,1
+"Chandkheda, Ahmedabad",399.0,1,1
+"Kasheli, Taluka Bhiwandi, District Thane",666.0,1,1
+Kasba,376.0,1,1
+Kasargod,512.0,1,1
+Karwi Chitrakoot,568.0,1,1
+Karuvanthuruthy,635.0,1,1
+Karur(Dt),540.0,1,1
+Karur District,459.0,1,1
+Karur - 6,431.0,1,1
+Karuppur,399.0,1,1
+Kartarpur,376.0,1,1
+Karnawal,888.0,1,1
+Karnaprayag,968.0,1,1
+North Kalamassery,329.0,1,1
+Nooranad,735.0,1,1
+Noidanoida,521.0,1,1
+Noida. Gautam Buddh Nagar,342.0,1,1
+"Noida, Sec -44",399.0,1,1
+"Noida,",648.0,1,1
+Noida Sector 76,699.0,1,1
+Noida Sector 75,999.0,1,1
+Noida Gautam Buddha Nagar,728.0,1,1
+Noida Extention,1540.0,1,3
+Noida Extension (Greater Noida West),814.0,1,1
+Noida 201301,635.0,1,1
+Chandurbazar,729.0,1,1
+"Chandur Railway, Dist - Amravati",549.0,1,1
+Chandrupatla,471.0,1,1
+Chandrugonda,1116.0,1,2
+Chandigar,886.0,1,2
+Chandiagarh,771.0,1,1
+Chandgad,1075.0,1,1
+Chanderi,476.0,1,1
+Chandausi Dist.Sambhal,435.0,1,1
+Chandapura,382.0,1,1
+"Chandannagar, Hooghly",518.0,1,1
+"Chandannagar, District - Hooghly",999.0,1,1
+"Chandanagar, Hyderabad",664.0,1,1
+Ntpc Dadri,744.0,1,1
+"Ns Rd 10, Jvpds, Vile Parle (W) Mumbai",348.0,1,1
+Nowrozabad,1068.0,1,1
+North Paroor,798.0,1,2
+"North Paravur,Ernakulam",807.0,1,1
+North Paravur,635.0,1,1
+North Lakhimpur-787001,540.0,1,1
+"Ollur, Thrissur",999.0,1,1
+Ollur,648.0,1,1
+"Old Mathigiri, Hosur",1115.0,1,1
+"Old Goa, North Goa District",399.0,1,1
+Old Delhi,641.0,1,1
+Old Alwal  Secunderabad,788.0,1,1
+Olaulim Pomburpa,311.0,1,1
+Okha,612.0,1,1
+Ochira,725.0,1,1
+Obra Sonebhadra,725.0,1,1
+Obedullahganj,1442.0,1,1
+Obaidullaganj,301.0,1,1
+Nungabakam Chennai,399.0,1,1
+Nuapatna,685.0,1,1
+Ntpc Sipat Township,527.0,1,1
+Chandigarh - 160023,1432.0,1,1
+Champa,376.0,1,1
+Chamkaur Sahib,349.0,1,1
+"Chamarajanagar, District And Subdistrict",523.0,1,1
+Karkala Taluk,612.0,1,1
+"Ernakulam, Kochi",824.0,1,1
+Ernakulam Kochi,467.0,1,1
+Ernakulam (Dt),735.0,1,1
+Ernad,641.0,1,1
+Eravattur,469.0,1,1
+"Eratupetta,Kottayam(District)",435.0,1,1
+Erattayar,612.0,1,1
+"Eranholi, Thalassery",471.0,1,1
+"Karimnagar,",339.0,1,1
+Challakere,771.0,1,1
+Omalur,518.0,1,1
+Olpad,597.0,1,1
+"Orathanad Taluk, Thanjavur Dt",1856.0,1,2
+Orang,495.0,1,1
+Oragadam,468.0,1,1
+Opposite To Sri Mookambika Temple Kollur,376.0,1,1
+"Opposite Jains Public School,Thirumudivakam",599.0,1,1
+Opposite Air Force Station,743.0,1,1
+Opp Tata Motor.Ajmera,625.0,1,1
+Ootacamund The Nilgiri,432.0,1,1
+Oodlabari,1349.0,1,1
+"Ongole, Prakasam Dist",545.0,1,1
+Ongallur Ii,499.0,1,1
+Ongallur I,399.0,1,1
+Onda,648.0,1,1
+Champua,664.0,1,1
+Champdani,568.0,1,1
+"Champakulam, Alappuzhaa",435.0,1,1
+Pachwad Tal Wai District Satara,399.0,1,1
+Pachore,1442.0,1,1
+Pachmarhi,888.0,1,1
+P.O.Chirakkal,1115.0,1,1
+"P.O.-Rahara , P.S.-Khardah.",925.0,1,1
+P.O Chettipadi,435.0,1,1
+P.O Bambolim Complex,459.0,1,1
+P.N.Patti,2130.0,1,2
+P.Gannavaram Mandal,399.0,1,1
+P. S.  Duttapukur,448.0,1,1
+P. O. Cherpu,735.0,1,1
+"Owe Gaon, Kharghar, Navi Mumbai",496.0,1,1
+"Ottapalam, Palakkad",725.0,1,1
+Orlim Salcette,574.0,1,1
+Orlim,435.0,1,1
+Orgao,499.0,1,1
+Padra,517.0,1,1
+Padoor,517.0,1,1
+Padne,379.0,1,1
+Padmapur,788.0,1,1
+Padiyam,1112.0,1,1
+"Paderu, Visakhapatnam",544.0,1,1
+"Chakrata Road, Dehradun",735.0,1,1
+Chakmano,1149.0,1,1
+Chakluwa Kaladhungi,799.0,1,1
+Chakia Pipra,1133.0,1,1
+Chakia Chandaulu,885.0,1,1
+Chakapara,1093.0,1,1
+Chainpur,353.0,1,1
+"Padamugal, Kakkanad,Kochi",631.0,1,1
+Padampur,665.0,1,1
+Padagha,540.0,1,1
+Pal Road Jodhpur,828.0,1,1
+Pakwara,725.0,1,1
+Paithan,416.0,1,1
+Karimanagar,1549.0,1,1
+Kariapatti,771.0,1,1
+Karhal,1099.0,1,1
+"Kargikala, Kota, Bilaspur",2541.0,1,2
+Karatagi,458.0,1,1
+Karari,685.0,1,1
+Karanja (Laad),346.0,1,1
+Karamsad Anand,1088.0,1,2
+Karamsad - Anand,582.0,1,1
+Karamchedu,1409.0,1,2
+Karambakkam Porur Chennai,999.0,1,1
+Paharpur,1133.0,1,1
+Padubidri,432.0,1,1
+"Cbd Belapur,Navi Mumbai",442.0,1,1
+Cbd Belapur Navi Mumbai,648.0,1,1
+"Cbd Belapur , Navi Mumbai",869.0,1,1
+Cbd Belapur,584.0,1,2
+Casne-Amberem-Poroscadem Vp,969.0,1,1
+"Carona, Aldona",540.0,1,1
+Carmona,737.0,1,1
+"Caranzalem, Panjim",528.0,1,1
+Caranzalem - Tiswadi,999.0,1,1
+"Camurlim, Bardez",591.0,1,1
+Calicut Kunnamangalam,463.0,1,1
+Palakurthy,399.0,1,1
+Palakkarai,382.0,1,1
+Palakkadpalakkad,540.0,1,1
+Palakkad Kerala,832.0,1,1
+"Pala, Kottayam",758.0,1,1
+Pallikoda,626.0,1,1
+Pallikkal,376.0,1,1
+"Pallikaranai, Chennai",908.0,1,1
+Pallana Gari Palli,388.0,1,1
+Pallakad,481.0,1,1
+Palladam,788.0,1,1
+Palia Kalan Lakhimpur Kheri,519.0,1,1
+Palghar( East),999.0,1,1
+Palavoor,517.0,1,1
+Palavalasa,469.0,1,1
+Palasbari,635.0,1,1
+"Palarivattom, Ernakulam",692.0,1,1
+Palarivattom,735.0,1,1
+Palari,533.0,1,1
+Palam,1128.0,1,3
+Chabua,1099.0,1,1
+"Ernakulam, Kolenchery",824.0,1,1
+Kappalur Sidco Industrial Estate,2467.0,1,2
+Pampalner,525.0,1,1
+Pampady,435.0,1,1
+Palus,597.0,1,1
+Palurgada,699.0,1,1
+"Palta, North 24 Paraganas, West Bengal",475.0,1,1
+Calicut Dist,799.0,1,1
+C.C.C Naspur,581.0,1,1
+Bypassroad Kondapuram,487.0,1,1
+Byatryanpura,259.0,1,1
+Byadgi,666.0,1,1
+Buttayagudem,721.0,1,1
+"Butibori, Nagpur",471.0,1,1
+"Butibori Midc,",735.0,1,1
+Pallikunnu (P O),771.0,1,1
+Buhana,666.0,1,1
+Budni,599.0,1,1
+"Budhuwari , Korba",1068.0,1,1
+Budhlada,533.0,1,1
+Pampora,1432.0,1,1
+Karaikkudi Sivagangai,759.0,1,1
+Kaptanganj.  Kushinagar,749.0,1,1
+Kaprain,1354.0,1,1
+Ettaiyapuram,399.0,1,1
+Etha,496.0,1,1
+Erumappetty,292.0,1,1
+Eroor  Kochi,869.0,1,1
+Eroor,574.0,1,1
+Erodeerode,382.0,1,1
+Ernakulam.,1245.0,1,1
+"Ernakulam,Aluva",735.0,1,1
+Pandripani,625.0,1,1
+"Pandhurna,",801.0,1,1
+Pandhana,788.0,1,1
+Pandaria Kabirdham,725.0,1,1
+Pandamangalam,459.0,1,1
+Pandalkudi,635.0,1,1
+Pandakasala Chirayinkizh,487.0,1,1
+Panchpara,1338.0,1,1
+Panchgram,399.0,1,1
+"Panchgaon, Manesar, Gurgaon",1349.0,1,1
+Panch Mahals,751.0,1,1
+Panangad Thrissur District,771.0,1,1
+Panagudi,453.0,1,1
+Panagar,1928.0,1,2
+Burari,292.0,1,1
+Bundia,499.0,1,1
+Kannamangalam,386.0,1,1
+Panskura,1186.0,1,1
+Pansemal,771.0,1,1
+Panpoli,517.0,1,1
+Panniyannur,301.0,1,1
+Panitola,376.0,1,1
+Budhana,1093.0,1,1
+"Budamangalam , Thiruvarur District",399.0,1,1
+Brg Shangri-La  Indore,549.0,1,1
+Bramhapuri,597.0,1,1
+"Brahmavar, Udupi",825.0,1,1
+Botad,1281.0,1,1
+Panipat Road,633.0,1,1
+Panipat Refinery Township,999.0,1,1
+Panikoili,545.0,1,1
+Pangode,799.0,1,1
+Paranda,1388.0,1,1
+Paramathy Velur,363.0,1,1
+Paramathi,399.0,1,1
+Pappinisseri,329.0,1,1
+Papparapatti Dharmapuri District,382.0,1,1
+Kapikad Kinnigoli,399.0,1,1
+Kanyakumari District,469.0,1,1
+"Kanuru, Vijayawada",857.0,1,1
+Kanumolu,729.0,1,1
+Kanti,653.0,1,1
+Kanth Moradabad District,788.0,1,1
+Kantabanji,399.0,1,1
+Kanpurkanpur,319.0,1,1
+Kannyakumari,771.0,1,1
+"Kannur District,",497.0,1,1
+Kannod,698.0,1,1
+Kanjirapilly,969.0,1,1
+Parasuvaikkal,459.0,1,1
+Parasi/Anpara,493.0,1,1
+"Borivali-West, Mumbai",373.0,1,1
+"Borivali,Mumbai",449.0,1,1
+"Borivali West, Munbai",345.0,1,1
+"Borivali West, Mumbai",376.0,1,1
+Borivali West Mumbai,382.0,1,1
+"Borivali East, Mumbai",574.0,1,1
+"Borivali (W), Mumbai",786.0,1,1
+Borawar,824.0,1,1
+Bopodi Pune,690.0,1,1
+Bopal Ahmedabad,801.0,1,1
+Bongaigaon Rpcl Township,1091.0,1,1
+"Paras,Akola",399.0,1,1
+Paras,459.0,1,1
+Paripally,788.0,1,1
+Parikshitgarh,979.0,1,1
+Paria,376.0,1,1
+Pareo,495.0,1,1
+Kannadiparamba,1065.0,1,1
+Kannad,399.0,1,1
+Faridabad-121004,1112.0,1,1
+"Faridabad, Sector-91",870.0,1,1
+Faridabad My First Floor,1126.0,1,1
+Faizabad...Karma Chauraha,1099.0,1,1
+"Faizabad, Ayodhya",618.0,1,1
+Faizabad Ayodhya,480.0,1,1
+"Evershine City, Vasai (East)",599.0,1,1
+"Ettumanoor,Kottayam",435.0,1,1
+"Kanke, Ranchi",399.0,1,1
+Kanjoor,3986.0,1,4
+"Pasur,Erode",771.0,1,1
+Bongaigaon Iocl Township,665.0,1,1
+"Bonda,Banarpal",1112.0,1,1
+Bommuru Rajahmundry,434.0,1,1
+Bomdila,788.0,1,1
+Boko,771.0,1,1
+Bokaro Thermal,771.0,1,1
+Boinchi,1192.0,1,1
+Pasan,741.0,1,1
+"Parvathynagar, Old Perungalathore",690.0,1,1
+"Parvathipuram, Vizianagaram Dist",852.0,1,1
+Partapgarh,1115.0,1,1
+Parra,665.0,1,1
+Parola,1068.0,1,1
+Parli Vaijnath,1292.0,1,3
+Park City,717.0,1,1
+Biswan,597.0,1,1
+Bishrampur,1112.0,1,1
+Pattabiram,471.0,1,1
+Patran,744.0,1,1
+Patoda,399.0,1,1
+Patnapatna,499.0,1,1
+Patnagarh,1099.0,1,1
+"Patna, Patna",788.0,1,1
+Patiram,399.0,1,1
+Pathiyoor Alappuzha District,1399.0,1,1
+Pathardi,999.0,1,1
+Patharberia,566.0,1,1
+Pathankot ( Mamun ),955.0,1,1
+Pathanamthitta District,382.0,1,1
+"Patas , District Daund, Puna",568.0,1,1
+Patalganga Midc,1523.0,1,1
+Fatehganj Pashchimi,684.0,1,1
+Farsabahar,999.0,1,1
+Farrukh Nagar,1152.0,1,1
+Pavagada,852.0,1,1
+"Patto,  Panaji -Goa",510.0,1,1
+"Pattambi,Palakkad",948.0,1,1
+"Pattambi, Palakkad",989.0,1,1
+Pattambi Palakkad,399.0,1,1
+"Boduppal, Hyderabad - 92",1523.0,1,1
+Boduppal,563.0,1,1
+Bodri,295.0,1,1
+"Bodinayakanur, Theni Dt",376.0,1,1
+Bodh Gaya,1338.0,1,1
+Bodeli,1163.0,1,1
+"Bit Campus Mesra, Ranchi",353.0,1,1
+"Biswanath Chariali, Biswanath",569.0,1,1
+Pedaamiram,799.0,1,1
+Pebbair,744.0,1,1
+Pazhuvil West,511.0,1,1
+Pazhugal,545.0,1,1
+Payyoli,390.0,1,1
+Payambra,376.0,1,1
+Kanjiramkulam,735.0,1,1
+Kanjikode,680.0,1,1
+Kanjikkuzhi,376.0,1,1
+Kaniyur Tiruppur District,471.0,1,1
+Kaniyarkode,1463.0,1,1
+"Kanipora,Nowgam Srinagar",582.0,1,2
+Kanina,1115.0,1,1
+Kaniha,1323.0,1,1
+Fatehnagar,832.0,1,2
+Fatehgarh Churian,1075.0,1,1
+Fatehpur Pundri,491.0,1,1
+Fatehpur District,534.0,1,1
+Bindki Fatehpur,790.0,1,1
+Pendra,835.0,1,1
+Penamaluru,1186.0,1,1
+"Pen, Dist : Raigad",1186.0,1,1
+Peint,747.0,1,1
+Peddapally,1063.0,1,1
+Peddapalli,721.0,1,1
+Pedavegi,435.0,1,1
+Pedaparupudi,692.0,1,1
+Pedapalli,736.0,1,1
+"Pedapadu,Westgodavari",459.0,1,1
+Pedapadu Mandal,760.0,1,1
+Pedapadu,635.0,1,1
+Pedana,597.0,1,1
+Bishnugarh,653.0,1,1
+Birur,851.0,1,2
+Birbhum,499.0,1,1
+"Birati, Kolkata",518.0,1,1
+Biramitrapur,1354.0,1,1
+"Faridpur,Bareilly",988.0,1,1
+Kanhan,666.0,1,1
+Kangeyam,549.0,1,1
+Kandivali (W),848.0,1,1
+"Kandivali (E), Mumbai",690.0,1,1
+Kandikandi,471.0,1,1
+Kandhar,359.0,1,1
+Fhatehpur,449.0,1,1
+Ferozpur Cantt,825.0,1,1
+Ferozepur Cantt,560.0,1,1
+Ferozepur,634.0,1,1
+Kampli,571.0,1,1
+Bikaner 9680830319,899.0,1,1
+Bijuri,788.0,1,1
+"Perumanallur, Tirupur",787.0,1,2
+Perumachery,747.0,1,1
+Perla Town,771.0,1,1
+Periyamanali,999.0,1,1
+Periyakodiveri,299.0,1,1
+Periya,764.0,1,1
+Perintalmanna,666.0,1,1
+"Peringara P O,Tiruvalla",597.0,1,1
+Peravali,435.0,1,1
+Perambra,307.0,1,1
+Peramangalam,735.0,1,1
+Peralam,376.0,1,1
+"Penumur, Chittoor",518.0,1,1
+Bilhaur,345.0,1,1
+Bilgram,1481.0,1,1
+Bileipada,475.0,1,1
+"Bilaspur,",496.0,1,1
+Bikram,1133.0,1,1
+Biknoor,301.0,1,1
+Kandanassery,845.0,1,1
+"Kandanadu Po, Ernakulam",1112.0,1,1
+Kandaghat,856.0,1,1
+Kanchipadi,435.0,1,1
+Kancheepuram District,587.0,1,1
+Kanathur,549.0,1,1
+Kanagal,399.0,1,1
+Kamtaul,458.0,1,1
+Kamshet,799.0,1,1
+Kampur Town,684.0,1,1
+Bihpuria,368.0,1,1
+Bihar Sharif,1140.0,1,1
+Bihar,976.0,1,1
+"Bidhan Nagar, Kolkata- 700102",529.0,1,1
+"Bidhan Nagar, Kolkata",990.0,1,2
+Bidasar,1115.0,1,1
+Peyad,666.0,1,1
+Pethanaickenpalayam,775.0,1,2
+"Perzaadiguda, Hyderabad",475.0,1,1
+Peruvallur,2671.0,1,2
+"Perunna, Changanacherry, Kottayam",406.0,1,1
+Perundurai,359.0,1,1
+"Perumchery  Post, Thrissur",1497.0,1,3
+"Perumbavoor,Maruthukavala",725.0,1,1
+"Perumbakkam, Near Chettinadu Villa",499.0,1,1
+"Perumbakkam, Chennai",1168.0,1,1
+Pihani Dist. Hardoi,292.0,1,1
+Piarinagar,399.0,1,1
+Bibinagar Hyderabad,672.0,1,1
+Bhushan Steel Plant Meramandali Township,749.0,1,1
+"Bhusawal,",759.0,1,1
+Bhuragaon,1129.0,1,1
+Bhulepur,899.0,1,1
+"Bhugaon, Pune",325.0,1,1
+Bhugaon Mulshi Road,499.0,1,1
+Piali,799.0,1,1
+Phulpur Azamgarh District,301.0,1,1
+Phulpur Allahabad District,1112.0,1,1
+Phoolpur,777.0,1,1
+"Phondaghat, Kankavli",968.0,1,1
+Phirangipuram,888.0,1,1
+Bihta,1133.0,1,1
+"Pimple Saudagar,Pune",471.0,1,1
+"Pimple Saudagar, Pune",1258.0,1,2
+"Pimple Saudagar, Pimpri-Chinchwad",545.0,1,1
+"Pillaiarkuppam,  Manapet Post",499.0,1,1
+Pilkhuwa Hapur,518.0,1,1
+"Kamatgi,Hunugund Taluk,Bagalkot District",486.0,1,1
+"Kamatchipuram, Theni",432.0,1,1
+Kaman,1481.0,1,1
+Kamalpur,696.0,1,1
+Kamalganj,530.0,1,1
+Gairsain,574.0,1,1
+"Gahunje, Pune",788.0,1,1
+Gadarpur,999.0,1,1
+Gachibowli / Hyderabad,998.0,1,2
+Fort (Mumbai),499.0,1,1
+Firozpur Cantt,660.0,1,1
+Bhugaon,493.0,1,1
+Bhubaneswarb,771.0,1,1
+"Bhubaneswar, Khordha",468.0,1,1
+"Bhubaneswar, 751003",788.0,1,1
+"Bhubaneshwar, Odisha",685.0,1,1
+"Bhosari,Pune",569.0,1,1
+Bhoranj,771.0,1,1
+Bhor,399.0,1,1
+Bholar Dabri,759.0,1,1
+Pimpri-Chichwad,969.0,1,1
+"Pimpri,Pune",399.0,1,1
+Pimpri Gav,357.0,1,1
+"Pimpri Chinchwad, Chickli Pcntda, Pune",649.0,1,1
+Pimpri Chinchwad Pune.,569.0,1,1
+Pimpri Chinchawad,399.0,1,1
+Pimpri - Chinchwad,680.0,1,1
+Police Station - Bikram     Tehsil- Danapur,449.0,1,1
+"Pokharan Road 2, Thane (West)",493.0,1,1
+Podili,1187.0,1,1
+"Po-Jagannathpur,Phulnakhra Dist-Khurda",1099.0,1,1
+"Plot No. 8 Vaibhav Khand, Indirapuram, Ghaziabad",648.0,1,1
+Plaghar,517.0,1,1
+Pithampur Industrial Hub,692.0,1,1
+Pitampura,698.0,1,2
+Pirna,792.0,1,1
+Pirawa,383.0,1,1
+"Piprali, Sikar",1260.0,1,1
+Pipraich,631.0,1,1
+Piplya Mandi,563.0,1,1
+Pipiganj,989.0,1,1
+Pipariya Dist. Hoshangabad,715.0,1,1
+"Pimpri-Chinchwad,",969.0,1,1
+Ponjassery Perumbavoor,357.0,1,1
+Pomburpa,720.0,1,2
+"Polur,Thiruvannamalai District",399.0,1,1
+Polur Tiruvannamalai,399.0,1,1
+"Polur Taluk, Thiruvannamalai District, 606903",999.0,1,1
+"Polur Taluk, Thiruvanamalai District",442.0,1,1
+Kamalapuram,376.0,1,1
+Kamakshyanagar,735.0,1,1
+Kalyan-Dombivli,660.0,1,1
+Kalyan West/ Dist Thane,852.0,1,1
+Kalyan W Dist Thane,1268.0,1,1
+Kalyan East-421306,771.0,1,1
+Kalyan Dombivli,382.0,1,1
+"Kalyan - West, Thane",1112.0,1,1
+Kalyan (East),376.0,1,1
+Kalwan,744.0,1,1
+Poovachal Po,399.0,1,1
+"Poothakkulam,Parippally",771.0,1,1
+Ponneri. Chennai,499.0,1,1
+Ponneri Tk,364.0,1,1
+Ponnekallup,1112.0,1,1
+Ponnampet,589.0,1,1
+Bhojpur,749.0,1,1
+Bhojipura,376.0,1,1
+Bhognipur,973.0,1,2
+Bhiwapur,788.0,1,1
+Bhitarwar,399.0,1,1
+Bhisiana,633.0,1,1
+Bhinmal,1096.0,1,1
+Ponmanai,523.0,1,1
+"Ponkunnam, Kottayam District",519.0,1,1
+Ponkunnam (Kottayam),771.0,1,1
+Bhilai Charoda   Dist-Durg,458.0,1,1
+Bhilai  490020,788.0,1,1
+Bhilad,471.0,1,1
+Bhikhiwind,382.0,1,1
+Bhel Haridwar,360.0,1,1
+Kalwa-Thane,791.0,1,1
+Kalwa,569.0,1,1
+Kalugumalai,359.0,1,1
+Kaluahi,1399.0,1,1
+Kalpetta Wayanad,487.0,1,1
+Kalpakkkam,1399.0,1,1
+Ganavaram,653.0,1,1
+Gambhoi/Himmatnagar,453.0,1,1
+Galsi,459.0,1,1
+Gakulpur,1138.0,1,1
+"Poovattuparamba, Perumanna (Po)",426.0,1,1
+Prakasam District,759.0,1,1
+"Poyenge, Panvel, New Mumbai",1254.0,1,1
+"Pothreddipally, Sangareddy",850.0,1,1
+Post-Bokaro Thermal Dist- Bokaro,1338.0,1,1
+"Post Office-Harrawala, Dehradun",1338.0,1,1
+Porvorim Bardez,487.0,1,1
+Porumamilla,435.0,1,1
+Portblair Shadipur,301.0,1,1
+Portbair,828.0,1,1
+"Port Blair , South Andaman",518.0,1,1
+Bhimtal,899.0,1,1
+Bhimavaram 2,491.0,1,1
+Bhiloda,292.0,1,1
+"Bhilai-490006, District -Durg ,",373.0,1,1
+Bhilai Nagar,771.0,1,1
+Bhilai Durg,563.0,1,1
+"Pudukad Po, Thrissur",597.0,1,1
+Pudukad,376.0,1,1
+Puducherry 605003,848.0,1,2
+Puducherry 605001,432.0,1,1
+Bheem,521.0,1,1
+Bhayander West,545.0,1,1
+Bhayandar (West),725.0,1,1
+Bhawani Mandi,345.0,1,1
+Bhawan Bahadur Nagar,399.0,1,1
+Bhattanagar .Liluah .Howrah,699.0,1,1
+"Puduchatram, Namakkal",1199.0,1,1
+"Pub Daniram Pather,Hojai",955.0,1,1
+Premgadh Ta. Jetpur,631.0,1,1
+"Prem Nagar, Port Blair",1129.0,1,1
+Prattipadu,702.0,1,2
+Prantij,595.0,1,1
+Kalikiri,487.0,1,1
+Punawale Pimpri Chinchwad,563.0,1,1
+Pulla,721.0,1,1
+Puliyur,635.0,1,1
+"Puliyampettai, Thirupuvanam Thanjavur District",376.0,1,1
+"Pulivendula, Kadapa",999.0,1,1
+Pulivendhula,399.0,1,1
+Pulimath Kilimanoor,399.0,1,1
+Pulikkal,569.0,1,1
+Pulamanthole,859.0,1,1
+Pukhrayan,1149.0,1,1
+"Pujali,Budge Budge",399.0,1,1
+Pujali,480.0,1,1
+"Pudupattinam,Kalpakkam",855.0,1,1
+Pudupalayam Agraharam,432.0,1,1
+"Pudupakkam Village, Siruseri",721.0,1,1
+Pune 41104,599.0,1,1
+Pune 411030,588.0,1,1
+Gajendragarh,770.0,1,2
+"Kaloor, Kochi",771.0,1,1
+Kalna,698.0,1,1
+Kalmassery,967.0,1,1
+Kallur- Thrissur,474.0,1,1
+Kallur,1033.0,1,1
+Kallelibhagom,727.0,1,1
+Kallara/ Kottayam,406.0,1,1
+"Kallambalam ,28Th Mile Vettiyara P.O",431.0,1,1
+Kallakuruchi,382.0,1,1
+Kallakudi,399.0,1,1
+Kalladikkode,399.0,1,1
+Kalkulam,399.0,1,1
+Kalinagar,292.0,1,1
+Pune-411062,376.0,1,1
+Pune-411028,881.0,1,1
+Pune-411014,517.0,1,1
+Pune-15,1099.0,1,1
+Bhatni Bazar (Deoria),654.0,1,1
+Bhatinda,517.0,1,1
+Bhatgaon,399.0,1,1
+Bharsingi,729.0,1,1
+"Bharatpur , Bhubaneswar",501.0,1,1
+Bharatganj,772.0,1,1
+"Pune,Lohengao",517.0,1,1
+"Pune, Maharashtra",899.0,1,1
+"Pune, 51",345.0,1,1
+Pune Yerwada,449.0,1,1
+Pune 48,735.0,1,1
+Pune 411060,491.0,1,1
+Kalanad Post. Melparamba Kasaragod,699.0,1,1
+Kalamnuri,426.0,1,1
+Kalamjote,1354.0,1,1
+"Puthalam,Kanyakumari",735.0,1,1
+Pusaur,377.0,1,1
+Purusottampur,399.0,1,1
+Purulia I,382.0,1,1
+Purbo Medinepur,666.0,1,1
+Purbo Burdwan,495.0,1,1
+Purba Medinipur,709.0,1,1
+Puranpur,696.0,1,1
+Pura Acchai Phulpur  Allahabad,1186.0,1,1
+Pungdongbam Makha Leikai,493.0,1,1
+Punepune,989.0,1,1
+Pune51,1299.0,1,1
+Pune.,399.0,1,1
+Puthukdai,442.0,1,1
+"Puthoor ,Kollam",429.0,1,1
+Puthenpally; Guruvayoor,353.0,1,1
+Puthenchira,696.0,1,1
+Puthanathani,693.0,1,1
+Kaliachak ; Golapgonj,744.0,1,1
+"Kalewadi,Pune",824.0,1,1
+"Kalewadi, Pimpri Chinchwad, Pune",318.0,1,1
+Kalchini,280.0,1,1
+Kalayn,665.0,1,1
+Kalavoor,721.0,1,1
+Kalasapakkam,1137.0,1,1
+Kalasalingam University,364.0,1,1
+Kalarcode,416.0,1,1
+"Kalapatti, Coimbatore",666.0,1,1
+Kalanwali,1684.0,1,2
+Puzhakkal,487.0,1,1
+Bhanpura,599.0,1,1
+Bhanger,475.0,1,1
+Bhandup- East,574.0,1,1
+Bhandup Mumbai,599.0,1,1
+Bhandup East Mumbai,518.0,1,1
+"Bhandup (West), Mumbai - 400078",397.0,1,1
+"Bhamragad, Gadchiroli",563.0,1,1
+Bhalki,493.0,1,1
+"Bhakali, Rewari",663.0,1,1
+Bhakali,635.0,1,1
+Bhainsdehi,493.0,1,1
+Puvalur,435.0,1,1
+"Puttur, Chittooor",487.0,1,1
+Puttur Dk,458.0,1,1
+Puthuparamba,847.0,1,1
+Raha,636.0,1,1
+"Raghunathpur, Purulia",376.0,1,1
+Raghunathpur Puruliya District,1268.0,1,1
+Raghunathganj,399.0,1,1
+"Bhagya Nagar,9916015445,Koppal",715.0,1,1
+Bhabhar,442.0,1,1
+"Beyond 18Th Sector,C.H.B.Jodhpur",318.0,1,1
+Bewar,1112.0,1,1
+Raghunalhi Bcmc Layout,376.0,1,1
+Radhanpur,599.0,1,1
+Radaur,1122.0,1,1
+Raasi Cement Factory Wazirabad,791.0,1,1
+"R.C. Technical College Road, Ghatlodia, Ahmedabad",1399.0,1,1
+R Udayagiri,969.0,1,1
+Puzhathi,788.0,1,1
+"Puzhakkal P O, Thrissur",1186.0,1,1
+Gangakhed,824.0,1,1
+"Raigarh, Navi Mumbai",413.0,1,1
+Raigarh Town,471.0,1,1
+Raigarh Mh,799.0,1,1
+Raichur-584101,744.0,1,1
+Bettiyah,654.0,1,1
+"Betim,  Bardez",702.0,1,1
+"Berhampur, Ganjam",1238.0,1,1
+Bengoloor,690.0,1,1
+Raibareli,696.0,1,1
+"Raibander, Old Goa",399.0,1,1
+Rai  Industrial Area,654.0,1,1
+Rahuri Factory,735.0,1,1
+Rahata,376.0,1,1
+"Rahara Bazar,Khardah",475.0,1,1
+Raha Town,999.0,1,1
+Raisinghnagar,399.0,1,1
+Raipur Tehsil Pirawa District Jhalawar,872.0,1,1
+Raipur Bazar,435.0,1,1
+Raipur 492004,546.0,1,1
+Raighar,385.0,1,1
+Kalamasserycochin,379.0,1,1
+Kalamassery Ph No: 9074200347,626.0,1,1
+Kalakote,1099.0,1,1
+Kalady Ernakulam District,606.0,1,1
+Kalady,725.0,1,1
+"Kaladhungi Road,P.O- Katgharia ,Haldwani",329.0,1,1
+Ganguvarpatti,399.0,1,1
+"Gangtok, East Sikkim",735.0,1,1
+Gangnapur,895.0,1,1
+Gangarampur,518.0,1,1
+Gangapur,1432.0,1,1
+Bengaluru Rural Dist,379.0,1,1
+Bengaluru 560066,342.0,1,1
+Rajmahal,1163.0,1,1
+Rajgarh Dhar District,597.0,1,1
+Rajgarh Churu District,2372.0,1,2
+Rajgarh Alwar District,788.0,1,1
+Rajendranagar,1449.0,1,1
+Rajbalhat,399.0,1,1
+Rajasunakhala,690.0,1,1
+"Rajarhat, Kathgola",435.0,1,1
+Rajarhat New Town Action Area 3,788.0,1,1
+Rajarhat Gopalpur,727.0,1,1
+Rajarhaat,850.0,1,1
+Rajakkad,399.0,1,1
+"Rajagiri Valley P O, Kakkanad",771.0,1,1
+Raja Sansi,464.0,1,1
+"Ramachandra Puram, East Godavari",1099.0,1,1
+"Rallaguda Bridge, Besides Mallikarjuna Marbles And",771.0,1,1
+"Rajpura Town, Dist Patiala",545.0,1,1
+"Rajpur Sonarpur ,Kolkata ,India",301.0,1,1
+Rajpur,517.0,1,1
+Rajpipla,318.0,1,1
+Rajouri Garden,657.0,1,1
+Bengaluru; 560047,399.0,1,1
+Bengaluru.,1279.0,1,2
+Bengaluru-560098,382.0,1,1
+Bengaluru-560005,599.0,1,1
+Bengaluru-28,999.0,1,1
+Bengaluru-11,631.0,1,1
+"Bengaluru,Devnahalli",597.0,1,1
+"Bengaluru,",666.0,1,1
+Bengaluru South,824.0,1,1
+Kakkalur,280.0,1,1
+Kakinada (Urban),499.0,1,1
+Belthangadi,517.0,1,1
+Ramgarh Cantt,435.0,1,1
+Ramgarh Cantonment Township,666.0,1,1
+Ramgarh Cantonment,736.0,1,1
+Ramganjmandi,790.0,1,1
+Ramganj Mandi,301.0,1,1
+Ramdurg - Belgavi,435.0,1,1
+Ramdurg,545.0,1,1
+Ramavarmapuram,330.0,1,1
+"Ramapuram, Pala, Kottayam",758.0,1,1
+Ramapuram,307.0,1,1
+Ramanujganj,387.0,1,1
+Ramanathapuram Dist,549.0,1,1
+Ramachandrapuram,551.0,1,1
+Bengaluru - 560008,698.0,1,1
+Bengalure,1585.0,1,2
+Bengalore,743.0,1,1
+Bengalooru,379.0,1,1
+Beltola Guwahati,850.0,1,1
+Ganeshgiri (P O) Shoranur,449.0,1,1
+Gandidham,496.0,1,1
+Kalachowki Mumbai,612.0,1,2
+Kalaburgi 585102,885.0,1,1
+Kala Amb,357.0,1,1
+"Kakkodi, Kozhikode",771.0,1,1
+"Kakkodi Mukku,Kannadichal Road",899.0,1,1
+"Kakkanad,Kochi",1053.0,1,1
+"Kakkanad,Ernakulam",363.0,1,1
+"Kakkanad, Ernakulam",631.0,1,1
+"Kakkanad West P.O, Cochin-30",429.0,1,1
+Range Reddy Dist,352.0,1,1
+"Rangareddy District,Hyderabad",635.0,1,1
+Rangaareddy,1281.0,1,1
+Ranchi2,1122.0,1,1
+Ranapur,698.0,1,1
+Ramtek,399.0,1,1
+Rampurhat Ii,654.0,1,1
+Rampur Maniharan,495.0,1,1
+Rampur Bushahr,799.0,1,1
+Ramnagar Varanasi,836.0,1,1
+Ramghar,856.0,1,1
+Ramgarh Sikar District,1018.0,1,1
+Ramgarh Canttoment,399.0,1,1
+Bengaluru 560064,807.0,1,1
+Bengaluru 560062,729.0,1,1
+Bengaluru 560016,1145.0,1,2
+Garbeta,759.0,1,1
+Garawand,799.0,1,1
+Ranipur,435.0,1,1
+Ranipool,1186.0,1,1
+"Ranipet, Vellore Dt",699.0,1,1
+"Ranipet, Vellore",442.0,1,1
+Raninagar Ii,1168.0,1,1
+Bellare Village And Post,463.0,1,1
+Beliatore,399.0,1,1
+"Belgharia,Kolkata",330.0,1,1
+"Belgharia, Kolkata",645.0,1,1
+"Belgaum,",597.0,1,1
+Belda,788.0,1,1
+Rania,376.0,1,1
+Rani Block,845.0,1,1
+Rangjuli,486.0,1,1
+Rasol,1112.0,1,1
+Rashid Market,399.0,1,1
+Rasayani Mohopada,635.0,1,1
+Rasagobindapur,1075.0,1,1
+Ranpur,318.0,1,1
+Kakimada,301.0,1,1
+Kakdwip,487.0,1,1
+Kakdihi,825.0,1,1
+Kakanad,631.0,1,1
+Kaimur Bhabua,537.0,1,1
+Kailasahar,626.0,1,1
+Garhi Harsaru,969.0,1,1
+Garhakota,664.0,1,1
+Garh Kamalpur,435.0,1,1
+Gargeswari,654.0,1,1
+Gardhiwala,1099.0,1,1
+Rayabhupalapatnam,1258.0,1,1
+Raya,696.0,1,1
+"Raxaul, East Champaran, Pin-845305",949.0,1,1
+"Rawet, Pune",1199.0,1,1
+"Bela, Pratapgarh",759.0,1,1
+Behrampur,299.0,1,1
+Behea,635.0,1,1
+Behat,468.0,1,1
+"Behala, Kolkata",435.0,1,1
+"Begumpet, Hyderabad",939.0,1,1
+Beet Bazar,1201.0,1,1
+Bedi,549.0,1,1
+Ravet Pune,376.0,1,1
+"Rau,Indore",301.0,1,1
+Ratanpur,399.0,1,1
+Ratanpota,399.0,1,1
+Bathery,744.0,1,1
+Rayaparthi,517.0,1,1
+Rayagiri,744.0,1,1
+Gantyada,635.0,1,1
+Ganpatipule,315.0,1,1
+Gannavaram,1186.0,1,1
+Kahnuwan (Gurdaspur),599.0,1,1
+"Kaghaznagar, 9849771800.",435.0,1,1
+"Kaggalipura, Bengaluru",899.0,1,1
+"Kadugodi, Whitefield, Bengaluru",376.0,1,1
+"Kadri, Mangaluru, Dakshina Kannada (D)",363.0,1,1
+Kadikkad,612.0,1,1
+Kadayanallur,311.0,1,1
+Kadapra Niranam,665.0,1,1
+"Kadapara, Tiruvalla",1473.0,1,1
+Rayachoty,899.0,1,1
+"Roadpali, Kalamboli",1126.0,1,1
+Ripponpete,751.0,1,1
+Riico Industrial Area Rupangarh,329.0,1,1
+Riico Industrial Area Gudli,399.0,1,1
+Rhenock,1199.0,1,1
+Revdanda,545.0,1,1
+Rengali,684.0,1,1
+Redhakhol,547.0,1,1
+Razam,399.0,1,1
+Rayya,702.0,1,1
+Beawer,666.0,1,1
+Beas,399.0,1,1
+Bcs New Shimla,1099.0,1,1
+Bavla,1103.0,1,2
+"Batlahalli, Chintamani Taluk, Chikkaballapur Dist",1125.0,1,1
+Batika,736.0,1,1
+Basoda,1376.0,1,2
+"Basavanabagevadi, Vijapura",471.0,1,1
+Robertsganj Sonbhadra,2091.0,1,2
+Kadambathur,442.0,1,1
+Kadamakkudy,582.0,1,1
+Kadaba,612.0,1,1
+Kachhwa,521.0,1,1
+Kachhrahwa Tola,363.0,1,1
+Kabrai,1186.0,1,1
+"K.R.Puram  , Manubolu",1163.0,1,1
+"K R Puram, Bangalore",1396.0,1,2
+K R Puram Bengaluru,635.0,1,1
+Gaur City 1,385.0,1,1
+"Gaulapar, Haldwani",518.0,1,1
+"Garugubilli Mandal, Vizianagaram Dist",551.0,1,1
+Garodoba,625.0,1,1
+Rudranagar,641.0,1,1
+Rr Dist.,1457.0,1,2
+"Rourkela , Dist - Sundargarh",568.0,1,1
+Roshnabad,471.0,1,1
+Roorkee Road Meerut,888.0,1,1
+Ron,837.0,1,1
+Rohtas,771.0,1,1
+Rohtak 124001,665.0,1,1
+Rohini Sector 23 Delhi,469.0,1,1
+Basudevpur,999.0,1,1
+Basudebpur/Bhadrak,399.0,1,1
+Basudebpur Murshidabad District,471.0,1,1
+Basudebpur,1388.0,1,1
+Bastora - Mapusa,1099.0,1,1
+"Bassi, Jaipur",475.0,1,1
+Bassi Pathana,1163.0,1,1
+"Safidon, Ditt. Jind",1186.0,1,1
+Safidon,399.0,1,1
+Sadulshahar,845.0,1,1
+Sadha Khemaji Tola Chapra,534.0,1,1
+"Sabang, Paschim Medinipur",568.0,1,1
+"S. Ramalingapuram,Virudhunagar District",899.0,1,1
+S. A . S Nagar,432.0,1,1
+"S N Puram , Thrissur District",735.0,1,1
+Barsur,540.0,1,1
+"Barrackpore , Kolkata",414.0,1,1
+Barrackpor,699.0,1,1
+Barotiwala Industrial Area,459.0,1,1
+Rupra Road,696.0,1,1
+Rup Nagar,495.0,1,1
+Rukadi,345.0,1,1
+"Rudraram, Hyderabad",386.0,1,1
+Saharsha,1079.0,1,1
+Sahakar Nagar Pune,435.0,1,1
+Sagore Dist.Dhar,1099.0,1,1
+Saganer,376.0,1,1
+Gariyadhar,824.0,1,1
+Garividi,586.0,1,2
+Junnar Pune,1442.0,1,1
+Junglighat,399.0,1,1
+Junga,597.0,1,1
+Julurupadu,301.0,1,1
+"Judicial Layout, Bengaluru",648.0,1,1
+Jspl Town Anugul Township,363.0,1,1
+Jp Nagar 8Th Phase,828.0,1,1
+Joshi Road Karol Bagh New Delhi,788.0,1,1
+Jorapokhar,499.0,1,1
+Jolly Grant,1186.0,1,1
+Bargarh District,329.0,1,1
+Bareja,899.0,1,1
+"Salbari, Siliguri",1186.0,1,1
+Sakhinetipalle,1610.0,1,1
+Sakaldiha,399.0,1,1
+Saiyad Raja,517.0,1,1
+"Sainik School, Thiruvananthapuram District",764.0,1,1
+Saila  Khurd,696.0,1,1
+"Saifai, Etawah",1115.0,1,1
+Saifai,824.0,1,1
+Saidabad Allahabad,759.0,1,1
+Sahibzada Ajit Singh Nagar,1229.0,1,1
+"Sahibabad, Ghaziabad",345.0,1,1
+Sahawar,999.0,1,1
+Sahaswan,292.0,1,1
+Sahaspur,487.0,1,1
+Gautam Nagar,518.0,1,1
+Gautam Budha Nagar,442.0,1,1
+"Gautam Budh Nagar , Noida",625.0,1,1
+"Barang, Dadhapatna",699.0,1,1
+Samayapuram,744.0,1,1
+Samalkha,794.0,1,1
+Salt Lake City,499.0,1,1
+Salipur,383.0,1,1
+Saligram Upupi,346.0,1,1
+Saligram,292.0,1,1
+Barmana,832.0,1,1
+Barkagaw,487.0,1,1
+Bari,1399.0,1,1
+Barhi,474.0,1,1
+Barhaj,1163.0,1,1
+"Barh, Patna",382.0,1,1
+Bareilly Cantt,1163.0,1,1
+Barauli,797.0,1,1
+Barasat - I,850.0,1,1
+Barara,1349.0,1,1
+Barapali,399.0,1,1
+Jogulamba Gadwal District,363.0,1,1
+Joginder Nagar,301.0,1,1
+Jogbani Araria Bihar,962.0,1,1
+"Jodhpur,Osian",657.0,1,1
+"Jipmer Quarters,Gorimedu",2095.0,1,2
+"Jillelguda , Meerpet , Hyderabad",967.0,1,2
+Gharshankar,499.0,1,1
+Ghansoli Gaon,1166.0,1,1
+Ghansoli  Navi Mumbai,529.0,1,1
+Ghansali,1075.0,1,1
+Gaziabad,569.0,1,1
+Barakar,1399.0,1,1
+Barahat,665.0,1,1
+Barabungallow,435.0,1,1
+Bara Jumla,413.0,1,1
+Bara Gaon,385.0,1,1
+"Bapunagar,Ahmedabad",517.0,1,1
+"Bapu Nagar, Sanjeeva Reddy Nagar, Hyderabad",1031.0,1,2
+Banur,1257.0,1,1
+"Sanganapuram, Tirunelveli District",1115.0,1,1
+Sangameshwar,399.0,1,1
+Sangam,459.0,1,1
+"Sandur Taluk, Bellary District",517.0,1,1
+Sandur,435.0,1,1
+Sandila,759.0,1,1
+Sandi,662.0,1,1
+Sancoale,786.0,1,1
+Santa Cruz Mumbai,764.0,1,1
+Sant Kabirnagar.,399.0,1,1
+Sant Kabir Nagarlucknow,471.0,1,1
+"Sanpada,Navi Mumbai",798.0,1,1
+Sanpada,788.0,1,1
+Sanoor,442.0,1,1
+Sankrail,1099.0,1,1
+Sankra,1432.0,1,1
+Sankari(T.K),693.0,1,1
+Sankarankoil,449.0,1,1
+Sanjan,471.0,1,1
+Sangrur  After 4:00 Pm,1149.0,1,1
+Sangrampur,1338.0,1,1
+Sangole,419.0,1,1
+Sangareddy District,744.0,1,1
+Baram,771.0,1,1
+Santuri,471.0,1,1
+Santrampur,599.0,1,1
+Santhamaguluru Mandal,660.0,1,1
+Santaldih,885.0,1,1
+"Santacruz East, Mumbai",788.0,1,1
+"Gautam Buddha Nagar,Noida",949.0,1,1
+Jillelaguda,435.0,1,1
+Jhingurda,563.0,1,1
+Jhansi Cantt,888.0,1,1
+Jhanjharpur Rs,659.0,1,1
+Jhanjharpur,575.0,1,1
+Jhalrapatan,968.0,1,1
+Jhakhri,368.0,1,1
+Jhagadiya Industrial Area,969.0,1,1
+Jhabrera,568.0,1,1
+"Santa Cruz, Ilhas",801.0,1,1
+Saroornagar Rr District,1120.0,1,2
+"Sarona, Raipur",597.0,1,1
+Sarni,533.0,1,1
+Sarmathura,1473.0,1,1
+Sarkaghat,930.0,1,1
+Sariya,435.0,1,1
+Sarisha,1287.0,1,1
+Sareni,563.0,1,1
+"Sardarshahar, Churu",730.0,1,1
+"Sardarshahar ,Churu",899.0,1,1
+Saravanampatticoimbatore.,771.0,1,1
+Sarangpur,735.0,1,1
+Sarairanjan,1349.0,1,1
+"Saraipali,  Distt : Mahasamund",563.0,1,1
+Sara Industrial Estate,888.0,1,1
+Saphale,376.0,1,1
+Bansi,1099.0,1,1
+Bansgaon,783.0,1,1
+Bansdih,721.0,1,1
+"Bannanje, Udupi",435.0,1,1
+Bankura.,653.0,1,1
+Jetpur Gujarat,696.0,1,1
+Jeelugu Milli,459.0,1,1
+Ghoghardiha,399.0,1,1
+Ghodegaon,1338.0,1,1
+Ghaziyabad,416.0,1,1
+Ghaziabadsahibabad,399.0,1,1
+Ghaziabadlpi,582.0,1,1
+Ghaziabadcounty,1112.0,1,1
+"Ghaziabad,Sahibabad",788.0,1,1
+Ghaziabad Up,382.0,1,1
+Ghatsila,1091.0,1,1
+Saunda,399.0,1,1
+Satwas,487.0,1,1
+"Sattenapalli(Md),Guntur(Dt)",744.0,1,1
+Satpuli,747.0,1,1
+Sathyamangalam Erode,544.0,1,1
+Satghara,788.0,1,1
+Satara Midc,771.0,1,1
+Satana,999.0,1,1
+Sasni,654.0,1,1
+Sas Nagar,599.0,1,1
+Sarwar,521.0,1,1
+Sarvabhoumnagar  Chikalsandra  Bengaluru,399.0,1,1
+Sarsawan,633.0,1,1
+Banumukkala,435.0,1,1
+Bantwal T.Q.,855.0,1,1
+Banthra,382.0,1,1
+Bangarupalyam,301.0,1,1
+Bangaluru,435.0,1,1
+Secunderabad-25,735.0,1,1
+Secunderabad 500094,788.0,1,1
+Secunderabad 500003,685.0,1,1
+Secunderab,641.0,1,1
+"Sector-86,Faridabad",545.0,1,1
+"Sector 90, Manesar",517.0,1,1
+"Sector - 15 , Rohini",885.0,1,1
+Secendrabad,764.0,1,1
+Seawood East Navi Mumbai,1186.0,1,1
+"Sea Woods, Navi Mumbai",423.0,1,1
+School Line,1199.0,1,1
+Sbi Fagu,495.0,1,1
+Savli,301.0,1,1
+Savlem Pilerne,376.0,1,1
+Bankhedi,653.0,1,1
+Bankapura,517.0,1,1
+"Banjara Hills ,Hyderabad",777.0,1,1
+Banguwan Kalan,521.0,1,1
+Bangluru,399.0,1,1
+Ghatkesar(Vill)(Mandal),612.0,1,1
+Jayashankar Bhupalpally,880.0,1,2
+Jayankondam,279.0,1,1
+Jawhar,459.0,1,1
+Jawalamukhi,759.0,1,1
+Jattari,399.0,1,1
+"Jatani, Bhubaneswar",399.0,1,1
+Jat,423.0,1,1
+Jarwal,399.0,1,1
+Jarwa Road Tulsipur,771.0,1,1
+"Bangihati, Po-Mallickpara,Serampore",988.0,1,1
+Serampur,487.0,1,1
+Serampore (Hooghly),382.0,1,1
+Seoni Malwa,441.0,1,1
+Seohara,567.0,1,1
+Sendhwa,641.0,1,1
+Selu,599.0,1,1
+Selsella,1138.0,1,1
+Selaqui Dehradun,1399.0,1,1
+"Selaiyur, Chennai",798.0,1,1
+"Selaiyur , Chennai",513.0,1,1
+Sekmai Bazar,771.0,1,1
+Seithur,325.0,1,1
+Seelanaickenpatti,1126.0,1,1
+Secunderabadsecunderabad,518.0,1,1
+Banki Mongra,399.0,1,1
+Banki Barabanki,852.0,1,1
+Bangalore City 560002,376.0,1,1
+Bangalore 560076,435.0,1,1
+Bangalore 560062,416.0,1,1
+Banga,459.0,1,1
+"Bandra West, Mumbai",726.0,1,1
+Shakti Nagar Ntpc Township,735.0,1,1
+Shajapur,1099.0,1,1
+Shajahanpur,435.0,1,1
+Shahzadpur,308.0,1,1
+Shahganj,999.0,1,1
+Shahabad Hardoi District,1432.0,1,1
+Sg Highway Ahmedabad,1176.0,1,1
+Sewarhi,589.0,1,1
+Sevaliya,563.0,1,1
+Sevagram,487.0,1,1
+Seraulim,429.0,1,1
+Sheakhala,627.0,1,1
+Shanti Nagar,292.0,1,1
+"Shankerpally, R.R.Dist",885.0,1,1
+"Shankarpuri ,Gwalior ,Morar",459.0,1,1
+Shankarampet A,901.0,1,2
+Shanivarsante,899.0,1,1
+Shamlaji,725.0,1,1
+Shaktigarh,1122.0,1,1
+Bangalore18,549.0,1,1
+Bangalore-78,471.0,1,1
+Bangalore-560 086,579.0,1,1
+Bangalore-17,1137.0,1,1
+"Bangalore,",331.0,1,1
+Bangalore Urban,3404.0,1,3
+Bangalore South,895.0,1,1
+Bangalore North Vidyaranyapura Post,751.0,1,1
+Gingee,646.0,1,1
+Gidi,771.0,1,1
+Gidc Panoli,471.0,1,1
+Shimla-717009,872.0,1,1
+"Shikrapur, Pune",777.0,1,1
+Shikarpur,459.0,1,1
+Shiggoun,301.0,1,1
+Sherghati,464.0,1,1
+Sheosagar,1075.0,1,1
+Sheohar,581.0,1,1
+Sheoganj,308.0,1,1
+"Shela, Ahmedabad",709.0,1,1
+Sheikhpura,999.0,1,1
+Shehera,460.0,1,1
+Shegaon Bk,561.0,1,1
+Shedbal,301.0,1,1
+Shivai Nagar,473.0,1,1
+"Shirur Kasar, Bid",771.0,1,1
+Shirthady,442.0,1,1
+Shirol,799.0,1,1
+Shiroda,517.0,1,1
+Shirhatti,471.0,1,1
+Jansath,1091.0,1,1
+Janjgir Champa,735.0,1,1
+Janipur,1099.0,1,1
+Jandiala Guru,534.0,1,1
+Janakpuri,495.0,1,1
+Jamuria,399.0,1,1
+Goalghar Port Blair,399.0,1,1
+Gmr Power Plant Kmalanga Township,376.0,1,1
+Girinagar 4Th Phase,743.0,1,1
+Gird Baragaon,759.0,1,1
+Ballikurava,399.0,1,1
+Sicendrabad,331.0,1,1
+Siana,463.0,1,1
+Shrivardhan,885.0,1,1
+Shivpur Varanasi,499.0,1,1
+Shivmogga,1349.0,1,1
+"Bandra Kurla Complex, Mumbai",471.0,1,1
+Bandikui,1163.0,1,1
+Bandhbahal,380.0,1,1
+"Banaswadi, Bengaluru",1099.0,1,1
+Banasthali,459.0,1,1
+Banapur,363.0,1,1
+Banaganapalle,885.0,1,1
+Bamora,399.0,1,1
+Bamor,499.0,1,1
+Shivamoga,791.0,1,1
+Jambai,382.0,1,1
+Jamakhandi,764.0,1,1
+Jamadoba,647.0,1,1
+Jalundh Khambhat,533.0,1,1
+Sihora,517.0,1,1
+Sihor,759.0,1,1
+Sidhpura,495.0,1,1
+Sidhauli,873.0,1,1
+Siddharthnagar,631.0,1,1
+Sidco Industrial Estate Kittur Belagavi,692.0,1,1
+Sidco Industrial Estate Badanguppe Kellambali,339.0,1,1
+Balussery,1299.0,1,1
+Balumath,1112.0,1,1
+Balugaon,888.0,1,1
+Baloh,431.0,1,1
+"Bally, Bally Station",435.0,1,1
+Sikri Kalan,521.0,1,1
+Sikandrabad,1186.0,1,1
+Sikandra Rao Hathras,1816.0,1,2
+Sikandra Rao,788.0,1,1
+Sikandra Allahabad District,1065.0,1,1
+Sikandra,735.0,1,1
+Gida Gorakhpur,1284.0,1,1
+Ghumarwin,1112.0,1,1
+Ghughuli,1163.0,1,1
+Ghorawal,487.0,1,1
+Jamugurihat,1173.0,1,1
+Jamtaraj,534.0,1,1
+Jamshedpurjamshedpur,599.0,1,1
+Jamner,495.0,1,1
+Jamjodhpur,399.0,1,1
+Jamda,635.0,1,1
+Silvassa(Kilvani Naka),499.0,1,1
+Ballabhgarh,432.0,1,1
+"Balkum, Thane",1554.0,1,2
+"Balipatna, Khurda",725.0,1,1
+Balipara,486.0,1,1
+Balimela,429.0,1,1
+Balichak,574.0,1,1
+Baliapur,788.0,1,1
+Balia,741.0,1,1
+Balehonnur,635.0,1,1
+Baldwara,653.0,1,1
+Silvass,388.0,1,1
+Silvasaa,1031.0,1,1
+Silvasa,1299.0,1,1
+Silliguri,368.0,1,1
+Silapathar,385.0,1,1
+Bakani,376.0,1,1
+Bajrang Nagar Gali No 9 Nagpur,475.0,1,1
+Sira,885.0,1,1
+Sipajhar,495.0,1,1
+"Sion , Mumbai",399.0,1,1
+Singur,764.0,1,1
+Singaperumalkoil,435.0,1,1
+Singaperumal Koil,382.0,1,1
+Singanallur Coimbatore,493.0,1,1
+Singampuneri,598.0,1,1
+Sindkheda,442.0,1,1
+Sindhanur,824.0,1,1
+Sindagi,382.0,1,1
+Simlapal,463.0,1,1
+Simga,446.0,1,1
+Silwani,1079.0,1,1
+Gobindpur Dhanbad,969.0,1,1
+Gobindpur,599.0,1,1
+Jalalpore,521.0,1,1
+Jalalabad Shamli District,591.0,1,1
+Sirsaganj,759.0,1,1
+Sironj,575.0,1,1
+Sirmaur,1065.0,1,1
+"Sirkali, Nagapattinum (District)",1186.0,1,1
+Siriyasar Kalan Ka Baas,399.0,1,1
+Balasinor,1176.0,1,1
+Balarampur Puruliya District,599.0,1,1
+Balaramapuram /Mudavoorpara,560.0,1,1
+Bakulia,969.0,1,1
+Bakshi Ka Talab,835.0,1,1
+Bakreshwar Thermal Power Township,480.0,1,1
+Bakhri,318.0,1,1
+Sivsaghr,399.0,1,1
+"Sivagiri, Tirunelveli District",301.0,1,1
+Sivagangai,499.0,1,1
+Siruseri,835.0,1,1
+Sirsiya,425.0,1,1
+Jalaun,788.0,1,1
+Jalandhar City,441.0,1,1
+Jalandhar Cant,1039.0,1,1
+Jalandha,1149.0,1,1
+"Gokarna,Kandi, Murshidabad",399.0,1,1
+Goindwal,460.0,1,1
+Gohpur,999.0,1,1
+Gogunda,416.0,1,1
+Gogipeth,355.0,1,1
+Godavarikhani,725.0,1,1
+"Gobindpur,Dhanbad",459.0,1,1
+Sompeta,1099.0,1,1
+"Somanur,Karumathampatti",307.0,1,1
+Solamadevi Tiruppur District,376.0,1,1
+Sojat City,885.0,1,1
+Sohra,573.0,1,1
+Sohna Road,788.0,1,1
+Bajpe,399.0,1,1
+Bailhongal,517.0,1,1
+Baikunthpur,499.0,1,1
+"Baiguinim, Old Goa",984.0,1,1
+Baif Road Wagholi Pune,518.0,1,1
+"Baidyabati, Hooghly",345.0,1,1
+Bahadurpur,788.0,1,1
+"Sodpur, Kolkata",583.0,1,1
+Sodepur,475.0,1,1
+Siwan Bihar,549.0,1,1
+Jaijaipur,771.0,1,1
+Jagiroad,1075.0,1,1
+Jagatsinghpur,376.0,1,1
+Jagatdal,1099.0,1,1
+Baghpat (250601),729.0,1,1
+"Bagh Amberpet,Hyderabad",471.0,1,1
+Sonpeth,471.0,1,1
+Sonitpur,665.0,1,1
+Songadh Tapi District,788.0,1,1
+Sonepat,486.0,1,1
+Sonebhadra,696.0,1,1
+Sonbarsa,384.0,1,1
+Sonatikiri,1127.0,1,1
+Sonatala,476.0,1,1
+Sonai Town,1299.0,1,1
+Sonada,1481.0,1,1
+Bahadrabad Gas Plant Haridwar,625.0,1,1
+Bahadarabad,399.0,1,1
+Baguihati,692.0,1,1
+Baguiati Kolkata,469.0,1,1
+Bagodar,605.0,1,1
+Jalalabad Muzaffarnagar District,499.0,1,1
+Jalagandapuram,316.0,1,1
+Jakholi,292.0,1,1
+Jakhalmandi,885.0,1,1
+Jajur Road,824.0,1,1
+Jajpur Road,1442.0,1,1
+Jaitu,357.0,1,1
+Jaitpuri Patelpara,916.0,1,1
+Jais,435.0,1,1
+Jaipurj,597.0,1,1
+Jainoor,435.0,1,1
+Bagda,1043.0,1,1
+Baga,629.0,1,1
+Badshahpur Gurgaon,824.0,1,1
+Badsar,1315.0,1,1
+Badnapur,399.0,1,1
+Badnagar,626.0,1,1
+Badmal,399.0,1,1
+"Badlapur, Mumbai",735.0,1,1
+South Kalamassery,457.0,1,1
+South Goa-Margao,301.0,1,1
+South Chittor Eranakulam.,635.0,1,1
+South - Goa,459.0,1,1
+South  Delhi,507.0,1,1
+Soreng  West Sikkim,786.0,1,1
+Sopore,859.0,1,1
+Bahaduargarh,499.0,1,1
+Goraya,646.0,1,1
+"Goppenahalli, Channagiri Taluk, Davangere District",561.0,1,1
+"Sudarsan Nagar, Madambakkam",751.0,1,1
+Subdega,499.0,1,1
+"Station Ghanpur,Warangal District",471.0,1,1
+Srungavarapukota,969.0,1,1
+Srivilliputtur,744.0,1,1
+Srirangapatna,471.0,1,1
+"Srirama Colony, Armur",353.0,1,1
+"Sriperumbudur,Chennai City",468.0,1,1
+Sriperumbudur Ph:9944226768,382.0,1,1
+Srinagar City,1099.0,1,1
+Srinagar /Srinagar,545.0,1,1
+Sridungargarh,475.0,1,1
+Spsr Nellore District,376.0,1,1
+South-West Delhi,735.0,1,1
+Badlapur (W),735.0,1,1
+Badkulla,359.0,1,1
+Baddi Industrial Area,499.0,1,1
+Badarwas,1112.0,1,1
+Jagasinghpur,654.0,1,1
+Gomoh,1075.0,1,1
+Golugonda,735.0,1,1
+Gollaprolu,845.0,1,1
+Goliyangdi,486.0,1,1
+"Golf Course Road,  Sector 53, Gurugram",517.0,1,1
+Golaghati,979.0,1,2
+Gola Bazar,1163.0,1,1
+Gokul Shirgaon Midc,1112.0,1,1
+Goregaon East  Mumbai,459.0,1,1
+"Goregaon (West), Mumbai",792.0,1,1
+Goredi Chancha,499.0,1,1
+Sundernagar,449.0,1,1
+"Sulur Taluk, Coimbatore",280.0,1,1
+Sulthan Bathery,627.0,1,1
+Sultanpur Lodhi,1163.0,1,1
+Sultanganj,517.0,1,1
+Sultan Bathery,721.0,1,1
+Sullurpeta,349.0,1,1
+Suleeswaranpatti,416.0,1,1
+Sulakkarai Medu,696.0,1,1
+Sukma,418.0,1,1
+Sukhsar,603.0,1,1
+Sukhrali Sec 17C Gurgaon,574.0,1,1
+Sukhia Pokhari,799.0,1,1
+Sukdal,685.0,1,1
+Badlapur Road,449.0,1,1
+"Badlapur , Thane",382.0,1,1
+Babrala,475.0,1,1
+Babra,279.0,1,1
+Babhaleshwar,729.0,1,1
+Baberu,895.0,1,1
+Baben,635.0,1,1
+Babarpur Ajitmal,999.0,1,1
+Suriyawan,481.0,1,1
+Suriyampalayam,545.0,1,1
+Surgana,523.0,1,1
+Surandai,597.0,1,1
+Surajgarha,879.0,1,1
+Surada,597.0,1,1
+Supane,759.0,1,1
+Supa Midc,597.0,1,1
+"Sundrel,  Dhar District",295.0,1,1
+Sundernagr,847.0,1,1
+Badarpur,824.0,1,1
+Bada Bazar Sagar,318.0,1,1
+"Bachupally, Hyderabad",399.0,1,1
+Bachupally,431.0,1,1
+Bachra,597.0,1,1
+Bachhraon,1186.0,1,1
+"Gopiganj  ,Bhadohi",782.0,1,1
+Gopalnagar,493.0,1,1
+Gopalapuram,1075.0,1,1
+Jadugora,383.0,1,1
+"Jabalpur, Madhya Pradesh",389.0,1,1
+J Odhpur,325.0,1,1
+"Ithepalli, Chandragiri",1671.0,1,1
+"Ithepalli(V), Chandragiri(M), Chittoor(D),",349.0,1,1
+Islamnagar,654.0,1,1
+Bacheli,533.0,1,1
+Taki,349.0,1,1
+"Takhatpur,Dist - Bilaspur",387.0,1,1
+Taj Nagri Phase 2  Agra,368.0,1,1
+"Tagarapuvalasa ,Visakapatnam",329.0,1,1
+"Tadepalli, Vijayawada",2198.0,1,2
+"Tadepalli, Guntur Dt.",573.0,1,1
+"Tadepalli Mandal,Guntur District",699.0,1,1
+"Ta-Idar,Village- Kadiyadara",376.0,1,1
+"T.Vadipatti,Madurai",369.0,1,1
+T.Narasapuram Mandalam,359.0,1,1
+"T.Dasarahalli, Bangalore",1432.0,1,1
+T Narasipura,499.0,1,1
+Swarupnagar Ps,677.0,1,1
+Swaroopganj,788.0,1,1
+Swamimalai,376.0,1,1
+Badarpur Rly Town,1523.0,1,1
+Talegaon Station,916.0,1,1
+Talegaon Dhamdhere Bazaarmaidaan,696.0,1,1
+Talegaon Dabhade Pune,845.0,1,1
+"Talcher,Angul",399.0,1,1
+Talcher Thermal Power Station Township,399.0,1,1
+Babai,1432.0,1,1
+"Azhikode ,Kannur",568.0,1,1
+Azheekal Telephone Exchange,729.0,1,1
+Azara,999.0,1,1
+Ayyampalayam,725.0,1,1
+Ayothiapattinam,599.0,1,1
+Ayodhya Faizabad,599.0,1,1
+Ayan Kollan Kondan (Po) Rajapalayam (Tk),349.0,1,1
+Talaja,599.0,1,1
+"Tal. Shahapur, Dist. Thane",735.0,1,1
+"Tal-Alibag, Dist - Raigad, Pin 402201",899.0,1,1
+Gossaigaon,721.0,1,1
+Gorumahisani,379.0,1,1
+Ausa,788.0,1,1
+Aurangbad,759.0,1,1
+Tanaloor,376.0,1,1
+Tamia,684.0,1,1
+Tambaram Chennai,495.0,1,1
+Talwandi Sabo,885.0,1,1
+"Taluka-Shahapur , Dist- Thane",825.0,1,1
+Taluka Kalyan District Thane,699.0,1,1
+Tallapudi,442.0,1,1
+Tallada,899.0,1,1
+Talikota,999.0,1,1
+Taliegao,432.0,1,1
+Taleigao  Panaji,463.0,1,1
+Talegàon Dabhade Pune,899.0,1,1
+Awantipora,968.0,1,1
+Avittathur,544.0,1,1
+"Avanyapuram , Madurai",771.0,1,1
+Avalapalli,949.0,1,1
+Avadi,759.0,1,1
+Irikkur,311.0,1,1
+Irala,799.0,1,1
+Irakasandra,399.0,1,1
+Infront Of Power House Bidhuna,376.0,1,1
+Grater Noida West,423.0,1,1
+Gr Noida,423.0,1,1
+Govindpuram,292.0,1,1
+Goura,702.0,1,1
+Gotegaon (Dist-Narsinghpur),453.0,1,1
+Gotan,835.0,1,1
+Gotamara,641.0,1,1
+Tarbha,399.0,1,1
+Gormi,801.0,1,1
+Goregaon West,791.0,1,1
+"Goregaon East, Mumbai -  400097",936.0,1,3
+Industrial Growth Centre Thimmanapalem,989.0,1,1
+Indrapuri,363.0,1,1
+Indoreindore,635.0,1,1
+Indora,329.0,1,1
+Indirapuratm,1146.0,1,1
+"Indirapuram , Ghaziabad",431.0,1,1
+Inderavelly,363.0,1,1
+Tarabganj,568.0,1,1
+Tapovan Laxman Jhula Rishikesh,1315.0,1,1
+Tanda Rampur District,574.0,1,1
+Tanda,540.0,1,1
+Tanalur,518.0,1,1
+Tekanpur,563.0,1,1
+"Aundh, Pune",759.0,1,1
+Atul,1795.0,1,2
+"Attingal,  Kochalumoodu",459.0,1,1
+Attabira Dist- Bargarh,969.0,1,1
+Atru,754.0,1,1
+Atreyapuram,721.0,1,1
+"Atmakur, Mangalagiri",363.0,1,1
+"Atmakur(Man),Nellore(Dist).",835.0,1,1
+Atkot,759.0,1,1
+Tehatta,450.0,1,1
+Teh. Dharamshala,1245.0,1,1
+Tathawade  Pune,359.0,1,1
+Tasawade Midc,999.0,1,1
+Tarntaran,545.0,1,1
+"Tarnaka, Hyderabad",771.0,1,1
+Asind,635.0,1,1
+Thalore Thrissur,518.0,1,1
+Thallur,922.0,1,1
+Thallarevu,758.0,1,1
+Thalayolaparambu,1173.0,1,1
+"Thakurli East,Kalyan",545.0,1,1
+Thakurli East,999.0,1,1
+Thakurganj,2066.0,1,2
+"Thaiyur, Kelambakkam",800.0,1,2
+"Thaikkattukara P O, Aluva",788.0,1,1
+Tezpur Chandmari,699.0,1,1
+"Tenali, Guntur District",4380.0,1,5
+Tekulapalli,625.0,1,1
+"Tekkali, Srikakulam",1149.0,1,1
+Tekkali,377.0,1,1
+Tekanpur Gwalior,475.0,1,1
+"Ichalkaranji, Kolhapur",1122.0,1,1
+I Polavaram,725.0,1,1
+"Thane West ,Majiwade",788.0,1,1
+Thane Mumbai,399.0,1,1
+Thane Central,899.0,1,1
+Thane Bhayanderwest,362.0,1,1
+Thane 400602,1099.0,1,1
+Thane - Mumbai,588.0,1,1
+Thane ( Mira Bhayander),725.0,1,1
+Athvelly,471.0,1,1
+Athur Thoothukkudi District,855.0,1,1
+Athmallik,1173.0,1,1
+Athani,380.0,1,1
+Atarra,1075.0,1,1
+"At Post Unai,Ta Vansda Di Navsari",680.0,1,1
+Assonora,801.0,1,1
+Thane- 401107,1399.0,1,1
+"Thane, Mumbai",353.0,1,1
+"Thane, Miraroad East",599.0,1,1
+"Thane, Diva",376.0,1,1
+"Thane(W), Thane",845.0,1,1
+Thane(Near Kalyan),825.0,1,1
+Imphal-West,605.0,1,1
+Imphal Town,786.0,1,1
+Imphacity,497.0,1,1
+"Ilayangudi, Sivagangai",725.0,1,1
+Iie Industrial Estate Tatasu Mazadi,788.0,1,1
+Iglas,459.0,1,1
+Iffco Census Village,771.0,1,1
+Ichoda,1133.0,1,1
+Ichhapur,484.0,1,1
+Ichapur Maniktala,699.0,1,1
+Thergaon,399.0,1,1
+Theog,664.0,1,1
+Theni District,376.0,1,1
+"Thenhipalam, Malappuram",744.0,1,1
+Thekkumkara,368.0,1,1
+Thekashu Pt Ii,850.0,1,1
+Thazhecode,432.0,1,1
+Thazhakara,442.0,1,1
+Tharangambadi,435.0,1,1
+Tharamangalam,517.0,1,1
+Thank,625.0,1,1
+Thane:421302,1442.0,1,1
+Thane. West,979.0,1,1
+Thane.  Mumbra,291.0,1,1
+Thane-West,560.0,1,1
+Thane-(W),666.0,1,1
+"Thirugokarnam, Pudukkottai",759.0,1,1
+Thiruchentur,499.0,1,1
+Thirthahalli,442.0,1,1
+Hydrabad,967.0,1,1
+Hyderabadyderabad,1186.0,1,1
+Hyderabad-500018,750.0,1,1
+Gubbi,751.0,1,1
+Gua,824.0,1,1
+Greter Noida,916.0,1,1
+"Greater Noida,Gautam Buddha Nagar",487.0,1,1
+"Greater Noida, Sector 1",522.0,1,1
+Greater Noida(West) Sector 1,455.0,1,1
+Greater Noida (W),1186.0,1,1
+Thiroor,529.0,1,1
+Thimmarayagowda Layout Banashankari 3Rd Statge,352.0,1,1
+"Thilaspet,Puducherry",435.0,1,1
+Thiruvallam,442.0,1,1
+"Thiruvalla , Pathanamthitta (District)",376.0,1,1
+Thirupuvanam Sivaganga District,345.0,1,1
+Thirupporur,1238.0,1,1
+Ashrafpur Kichhauchha,771.0,1,1
+Asarganj,969.0,1,1
+Arvi Wardha,654.0,1,1
+Arumanai,633.0,1,1
+Thirupparankundran,449.0,1,1
+Thirupparankundram,486.0,1,1
+Thirupathi,832.0,1,1
+Thiruparankundram,1338.0,1,1
+Thiruninravur,442.0,1,1
+"Thirunagar, Madurai",725.0,1,1
+Thirumalairayan Pattinam,382.0,1,1
+Thirukazukunderam,635.0,1,1
+Arki,1115.0,1,1
+Arkalgud,387.0,1,1
+Ariyalur D.T,529.0,1,1
+"Argul, Khordha",399.0,1,1
+Thoppippala,459.0,1,1
+Thoothukudi 628008,420.0,1,1
+Thookkanaikampalayam,301.0,1,1
+Thongkhong Laxmi Bazar,1268.0,1,1
+Thondi,744.0,1,1
+Thirvallur District,1238.0,1,1
+"Thiruvottiyur,Chennai",735.0,1,1
+Thiruvidaimarudur,363.0,1,1
+Thiruvarambu,791.0,1,1
+Thiruvananthapuram 1,399.0,1,1
+Thiruvanamalai,399.0,1,1
+Thiruvallom,518.0,1,1
+Hyd,1186.0,1,1
+Humnabad,319.0,1,1
+Huliyar,627.0,1,1
+Thrikkakara,1470.0,1,2
+Thrikakkara,725.0,1,1
+Thrikakara,399.0,1,1
+"Thottada,Kannur,670007",599.0,1,1
+Thottada (Po),1186.0,1,1
+Thorrur,946.0,1,2
+Thorapadi,486.0,1,1
+"Thoraipakkam, Chennai",511.0,1,1
+Arpora,486.0,1,1
+Arnod,788.0,1,1
+Arnia,1163.0,1,1
+"Armori, Dist. Gadchiroli",379.0,1,1
+Armori,399.0,1,1
+Aranthangi,725.0,1,1
+Arani,1253.0,1,2
+Arakandanallur,487.0,1,1
+Thrikkaruva,432.0,1,1
+Thrikkakkara,988.0,1,1
+"Thrikkakara, Kakkanad",1168.0,1,1
+"Greater  Mohali  / Kharar  , Punjab",325.0,1,1
+Hyderabad-47,301.0,1,1
+"Hyderabad,Rangareddy",499.0,1,1
+"Hyderabad, Telangana",939.0,1,1
+"Hyderabad, Shamshabad",725.0,1,1
+"Hyderabad, Rangareddy .",376.0,1,1
+"Hyderabad, Ranga Reddy",533.0,1,1
+Hyderabad Telangana,1199.0,1,1
+Hyderabad Secunderabad,292.0,1,1
+Hyderabad .,599.0,1,1
+Tikari,759.0,1,1
+Tikamgarh,537.0,1,1
+Tikabali,721.0,1,1
+Thurangam Kavala,657.0,1,1
+"Thundalam, Chennai",526.0,1,1
+Thuckalay P.O,771.0,1,1
+Thrithala,416.0,1,1
+Thrisur,368.0,1,1
+Thrissur [No Need To Call Me].,666.0,1,1
+Thrissur Dt,597.0,1,1
+Thrissur District,459.0,1,1
+Thriprayar,469.0,1,1
+"Thrippunithura , Kochi",1488.0,1,2
+Arasur,458.0,1,1
+"Arasu Nager Pc Patti,Theni",352.0,1,1
+Arariya,635.0,1,1
+"Gudivada, Krishna District",459.0,1,1
+"Annamanada,Trissur",698.0,1,1
+Tirunelveli District,1001.0,1,2
+Tirumangalam,518.0,1,1
+Tirumakudal Narsipur,426.0,1,1
+"Tirukalukundram, Thiruporur",518.0,1,1
+Tiruchirappalli - 620102,735.0,1,1
+Tiruchanur,1190.0,1,2
+Tirodi,759.0,1,1
+Tirichirapalli,469.0,1,1
+Tindivanam Villupuram District,725.0,1,1
+Timiri,735.0,1,1
+"Tilhar, 9717754694",525.0,1,1
+Tilda,376.0,1,1
+Tikarpada,487.0,1,1
+Tikari Gaya,463.0,1,1
+Tirunelveli-Town,435.0,1,1
+Appakudal,859.0,1,1
+Apiic Tada,435.0,1,1
+"Anushaktinagar, Mumbai",455.0,1,1
+Anupgarh,666.0,1,1
+Anta City,788.0,1,1
+Hukeri,435.0,1,1
+"Hsiidc Sohna, Gurugram",459.0,1,1
+Hsiidc Industrial Estate Panipat,1319.0,1,1
+"Howrah, Liluah",399.0,1,1
+Howrah 711102,759.0,1,1
+"Gulabpura, Distt Bhilwara",544.0,1,1
+Guduvancherry,864.0,1,2
+Guduvancheri,318.0,1,1
+Gudluru,774.0,1,2
+Gudlavalleru,471.0,1,1
+Tiruvalla,363.0,1,1
+Tirutani,399.0,1,1
+"Tirurangadi, Malappuram",560.0,1,1
+"Annamalai Nagar, Chidambaram",1127.0,1,1
+"Annamalai Nagar , Chidhambaram",523.0,1,1
+"Ankleshwar, Dist-Bharuch",631.0,1,1
+Anjuna Bardez Go,413.0,1,1
+Anjani Portland Cement Factory,345.0,1,1
+Angamalay,771.0,1,1
+"Tirur, Malappuram",1099.0,1,1
+Tirur Malappuram,715.0,1,1
+Tirupattur,1075.0,1,1
+Tirupati (Rural),950.0,1,2
+Tirupathur District,582.0,1,1
+"Tirupathur , Tirupattur District",721.0,1,2
+Tirunelvelli Dist,363.0,1,1
+Andaman And Nicobar Islands Port Blair,999.0,1,1
+Town,442.0,1,1
+Tottakkattukara Aluva,735.0,1,1
+Torangallu,568.0,1,1
+Tonto,301.0,1,1
+Todaraisingh,353.0,1,1
+Todabhim,435.0,1,1
+Tnpl Pugalur,353.0,1,1
+Titwala East,690.0,1,1
+Titwala ( East),329.0,1,1
+"Tittakudi,Cuddalore",1473.0,1,1
+Titilagarh,758.0,1,1
+Tisk-Usgao,899.0,1,1
+Tirwaganj Kannauj,469.0,1,1
+Tiruvuru,2042.0,1,2
+Tiruvannamalai Dt,389.0,1,1
+"Triplicane,Chennai",962.0,1,1
+Trimbak,399.0,1,1
+Trikaripur,771.0,1,1
+"Trichy, Thirumvermbur",471.0,1,1
+Tri Nagar,979.0,1,1
+Town.Budhana Village. Husainpur Kalan,499.0,1,1
+Anekal,885.0,1,1
+Andul-Mouri,545.0,1,1
+"Andul, Howrah",259.0,1,1
+Andul Near Maya Stores,788.0,1,1
+Andul,399.0,1,1
+Andipalayam,1299.0,1,1
+Andheri East,864.0,1,1
+Andheri E,517.0,1,1
+Andheri,597.0,1,1
+Andar,1399.0,1,1
+Gundimeda,399.0,1,1
+Guledgudda,399.0,1,1
+Gulaothi Distt. Bulandshahar,999.0,1,1
+Anand Nagar,376.0,1,1
+Anakkayam,599.0,1,1
+Anakapalli Mandal,299.0,1,1
+Tumgaon,491.0,1,1
+Tuchamakeri,566.0,1,1
+Tsundur,496.0,1,1
+Trivarndrum,435.0,1,1
+Trivandurm,599.0,1,1
+Trissure,517.0,1,1
+Trissur,798.0,1,1
+Tripuranthakam,852.0,1,1
+Tripunitra,725.0,1,1
+"Tripunithura, Kochi",735.0,1,1
+Anchal,499.0,1,1
+Anantpur,459.0,1,1
+Ananthpur,1133.0,1,1
+Anantapur District,721.0,1,1
+Anantapalli,771.0,1,1
+Anandapur,1125.0,1,1
+Gudalur,743.0,1,1
+"Howajan,Gohpur",487.0,1,1
+Hotar,295.0,1,1
+Hosurhosur,459.0,1,1
+Hosur / Krishnagiri District,376.0,1,1
+"Hospital Jn,Elampaloor",899.0,1,1
+Hoshiarpur-146111,567.0,1,1
+Hosapetebellary,357.0,1,1
+Gunturguntur,721.0,1,1
+Guntur Dist Ponnur,487.0,1,1
+Udyogamandal,345.0,1,1
+"Udumalpet, Tirupur",787.0,1,2
+Anaimalai,699.0,1,1
+Anadapuram,496.0,1,1
+Amtala,353.0,1,1
+Amtady,725.0,1,1
+Amravati.,399.0,1,1
+Amrath,1698.0,1,1
+Ampati,771.0,1,1
+"Udhampur ,Jammu Kashmir",292.0,1,1
+Udangudi,399.0,1,1
+Udala,399.0,1,1
+Udaipur Mavli,319.0,1,1
+Tuticorin (Dt),545.0,1,1
+Tuticorin,459.0,1,1
+Turuvekere,626.0,1,1
+Ulhasnager,301.0,1,1
+Ulhasnagar 421004,345.0,1,1
+Ulhasnagar 1,999.0,1,1
+Ukhra,1133.0,1,1
+Ujhani,399.0,1,1
+Gulaothi,476.0,1,1
+"Honnali , Davangere",736.0,1,1
+Holehonnuru,1523.0,1,1
+Hms Colony Madurai,376.0,1,1
+Guruvayoor,517.0,1,1
+Gurugram.,597.0,1,1
+Gurugram 122002,477.0,1,1
+Guru Har Sahai,345.0,1,1
+Gursahaiganj,1133.0,1,1
+Gurgoan,1163.0,1,1
+Ugar Khurd,1523.0,1,1
+Hejamadi,771.0,1,1
+Ambernath [E] District Ambernath,688.0,1,1
+Ambernath West,301.0,1,1
+Ambernath East Dist Thane,399.0,1,1
+Ambernath,1163.0,1,1
+University,771.0,1,1
+Undi,399.0,1,1
+Umreth,665.0,1,1
+Umbargam,499.0,1,1
+Umarkhed,735.0,1,1
+Umaria Bandhawagarh,517.0,1,1
+Umargam,595.0,1,1
+Umarga,845.0,1,1
+Ulundurpet Tk,464.0,1,1
+Ulundurpet,641.0,1,1
+"Ullal, Deralakatte",788.0,1,1
+Upper Tadong Bazaar,478.0,1,1
+Amlohri,432.0,1,1
+Amlai,690.0,1,1
+Ameenpur Hyderabad,1100.0,1,2
+Amdanga,517.0,1,1
+Amberpwt Hyderabad,345.0,1,1
+Gurgaun,331.0,1,1
+"Gurgaon,Delhi",399.0,1,1
+"Gurgaon, Hsiidc Sohna",771.0,1,1
+"Hiriyur, Chitradurga District",999.0,1,1
+Hiramandalam,499.0,1,1
+Hirakud,487.0,1,1
+Hindusthan Cables Town,301.0,1,1
+Hindaun City,759.0,1,1
+Heroor,1176.0,1,1
+Hemgir,1075.0,1,1
+"Guwahati,",665.0,1,1
+Ambarnath (East),735.0,1,1
+Ambarnath (E),499.0,1,1
+Amballur,735.0,1,1
+Ambalapuzha,882.0,1,1
+Uttar Madarihat,1033.0,1,1
+Uttar Kamakhyaguri,597.0,1,1
+"Uttan, Thane",771.0,1,1
+Utnur,645.0,1,1
+Uthukuli,399.0,1,1
+Uska Bazar,599.0,1,1
+Usar Midc,517.0,1,1
+"Urappakkam,Chennai",376.0,1,1
+"Urapakkam,Kanchipuram",435.0,1,1
+Urapakkam West,431.0,1,1
+Urapakkam,519.0,1,1
+Ambegaon,666.0,1,1
+Ambedkarnager,441.0,1,1
+"Ambarnath, West",744.0,1,1
+Ambarnath West,751.0,1,1
+Ambarnath (West),869.0,1,1
+Hebri,832.0,1,1
+"Hayathnagar, Hyderabad",2055.0,1,2
+Hauz Khas,1268.0,1,1
+Hatti Gold Mines,626.0,1,1
+Habibpur,549.0,1,1
+Habbuwada Karwar,1112.0,1,1
+Gwc Township Kovaya,487.0,1,1
+Guwahatiguwahati,744.0,1,1
+"Guwahati, Noonmati",399.0,1,1
+"Guwahati, Maligaon",696.0,1,1
+"Guwahati, Kamrup (M)",1146.0,1,2
+Vadodara - 390019,518.0,1,1
+Vadnagar,788.0,1,1
+Vadipatti,487.0,1,1
+Vaddeswaram,524.0,1,1
+"Vadavali, Naigaon, Vasai",680.0,1,1
+"Vadamalpet (M), Chittoor (D.T)",1523.0,1,1
+Vadalur,1137.0,1,1
+Vadali,1442.0,1,1
+Vadakkencherry,715.0,1,1
+Vadakkekad,399.0,1,1
+Vadakkanandal,442.0,1,1
+Vadakarai Keezhpadugai,484.0,1,1
+Vadakara Kozhikode District,1126.0,1,1
+Uttarpara,899.0,1,1
+Uttarnayabad,574.0,1,1
+Ambepur,659.0,1,1
+Vagra,666.0,1,1
+Ambalamedu,771.0,1,1
+Ambagarh Chowki,544.0,1,1
+Ambad,534.0,1,1
+Amb,574.0,1,1
+Amarpatan,495.0,1,1
+Amarkantak,518.0,1,1
+Amangal,1163.0,1,1
+Amalsad,457.0,1,1
+Amadalavalasa,492.0,1,1
+"Alwarpet, Chennai",422.0,1,1
+"Vaduthala,Kochi",1483.0,1,2
+Vaduthala,735.0,1,1
+Vadugapatti Theni District,1125.0,1,1
+"Vadodara, Vadodara",885.0,1,1
+Vadodara 390019,406.0,1,1
+Vandavasi,1450.0,1,1
+Vandanam,329.0,1,1
+Vanagaram,487.0,1,1
+Valvaithankoshtam,696.0,1,1
+"Valsaravakkam,Chennai",852.0,1,1
+Vallapuzha Palakkad,1513.0,1,2
+Vallapuzha,453.0,1,1
+Vallabhnagar Pimpri,525.0,1,1
+Vallabhipur,449.0,1,1
+"Vallabh Vidyanagar, Anand",699.0,1,1
+Valayam,1457.0,1,2
+Valavanur,376.0,1,1
+Valathur,544.0,1,1
+Vakadu(M),435.0,1,1
+Vaishali Nagar Nagpur,501.0,1,1
+Vaikom P.O,569.0,1,1
+Vannappuram,540.0,1,1
+Vaniyanbadi,825.0,1,1
+Vaniyambadi Tirpattur District,487.0,1,1
+Alwarkurichi,518.0,1,1
+Aluva2,771.0,1,1
+Aluva-2,376.0,1,1
+"Aluva, Ernakulam",458.0,1,1
+Aluva Ernakulam,1442.0,1,1
+Aluva 6,771.0,1,1
+Aluva / Ernakulam,486.0,1,1
+Alur,449.0,1,1
+"Alto Porvorim,",696.0,1,1
+Alto Porvorim,614.0,1,1
+Alto Dabolim,749.0,1,1
+Alot,383.0,1,1
+"Vandipettai, Kurukupuram, Rasipuram, Namakkal",399.0,1,1
+Harveypatti,692.0,1,1
+"Harur (Tk), Dharmapuri (Dt).",469.0,1,1
+Alirajpur,292.0,1,1
+"Vasai West, Palghar District",432.0,1,1
+Vasai West (Mumbai),382.0,1,1
+Vasai Virar Virar West,364.0,1,1
+Vasai Road(West),1066.0,1,1
+Vasai Road,859.0,1,1
+Vasai (West),596.0,1,1
+Vasai ( W),301.0,1,1
+Vasad,478.0,1,1
+Varthegundi,1075.0,1,1
+Varanas,399.0,1,1
+Varanai,273.0,1,1
+"Varam, Kannur",763.0,1,1
+Vapi Valsad,791.0,1,1
+Allavaram,561.0,1,1
+Allapuzha,382.0,1,1
+"Allapra, Perumbavoor",885.0,1,1
+Allapalli,1065.0,1,1
+Allahganj,969.0,1,1
+Allagadda,967.0,1,1
+Guwahati In,581.0,1,1
+Guwahati 5,359.0,1,1
+Guwahati 29,345.0,1,1
+"Guruvayur, Thrissur",499.0,1,1
+Hatkanangle,469.0,1,1
+Hastinapur,379.0,1,1
+Hasnabad,526.0,1,1
+Hasimnagar,894.0,1,2
+Haryana,725.0,1,1
+"Harwada, Ankola",495.0,1,1
+Vazhapadi,459.0,1,1
+"Vazhakkala  , Kochi",375.0,1,1
+"Vayasanagar, Jajpur Road",1399.0,1,1
+Vattapoyil,471.0,1,1
+Vatsavai,1702.0,1,2
+"Vashi, New Bombay",471.0,1,1
+"Vashi Koparkhairane Road, Navi Mumbai",825.0,1,1
+Vashi,625.0,1,1
+"Vasant Vihar, Thane",457.0,1,1
+Vasai-Virar,696.0,1,1
+"Vasai, Thane",599.0,1,1
+Vasai(West),399.0,1,1
+Vasai(W),563.0,1,1
+Alnavar,376.0,1,1
+Allipur,449.0,1,1
+Alleppey,435.0,1,1
+Vellangallur,942.0,1,2
+"Aligang, Lucknow",1257.0,1,1
+Alawalpur,562.0,1,1
+Alapuzhya,399.0,1,1
+Alappuzha Harippad,735.0,1,1
+Alangayam,752.0,1,2
+Alangad Via,824.0,1,1
+"Velachery,Chennai-42.",1139.0,1,1
+Veiloor,471.0,1,1
+Veeravanallur,487.0,1,1
+Veerappanchatiram,749.0,1,1
+Vedurupaka,471.0,1,1
+Vedasandur,399.0,1,1
+Vedaranyam,791.0,1,1
+Vedanta Jharsuguda,653.0,1,1
+Vazhayur,435.0,1,1
+Vennanthur,842.0,1,1
+Vennandur,626.0,1,1
+"Vennala, Eranakulam",301.0,1,1
+Venmony,799.0,1,1
+Venkitangu,459.0,1,1
+"Venjaramoodu, Thiruvananthapuram",635.0,1,1
+Venjaramoodu,335.0,1,1
+"Venjarammoodu,Thiruvananthapuram",353.0,1,1
+"Vengola, Perumbavoor",353.0,1,1
+"Venginissery, Thrissur",550.0,1,1
+Vemulawada,476.0,1,1
+"Velsao,Cansaulim",698.0,1,1
+Velsao Falvaddo,899.0,1,1
+"Vellore,",469.0,1,1
+Vellichantai,284.0,1,1
+Vellayani Po.,672.0,1,1
+Vidyanagar,399.0,1,1
+Via Kalliasseri,469.0,1,1
+Verna Goa,1025.0,1,2
+"Veraval, District - Gir Somnath",495.0,1,1
+Harindanga,791.0,1,1
+Hardoihardoi,399.0,1,1
+"Haralur, Bengaluru",599.0,1,1
+Hapoli,544.0,1,1
+"Haldia, Purba Medinipur",725.0,1,1
+Haldaur,771.0,1,1
+Halashi,771.0,1,1
+Hajarmachi,747.0,1,1
+Hadgaon,487.0,1,1
+"Hadapsar, Pune",660.0,1,1
+"Veraval, Dist- Gir Somnath",1163.0,1,1
+Veraval Rajkot District,329.0,1,1
+Vijaypur,397.0,1,1
+Vijayapur.,449.0,1,1
+Vijayapur,835.0,1,1
+"Alandi, Pune",721.0,1,1
+Alandi Pune,716.0,1,1
+Alandi,521.0,1,1
+"Alampur, Kangra",597.0,1,1
+Alamcode Malappuram District,744.0,1,1
+Alamcode,399.0,1,1
+Alaipur,376.0,1,1
+Ala,969.0,1,1
+Akot,458.0,1,1
+Akole Ahmadnagar District,399.0,1,1
+Akkalkuwa,416.0,1,1
+Vijayanagaram,399.0,1,1
+Vijalpor,1125.0,1,1
+Village :Muddapur Tq :Mudhol Dist :Bagalkot,301.0,1,1
+Vile Bhagad Midc,999.0,1,1
+"Vilayat Gidc , Bharuch",1107.0,1,2
+Akathiyoor,476.0,1,1
+"Akash Nagar Annexe, Manimedu",1075.0,1,1
+Ajekar,292.0,1,1
+Ajaygarh,1164.0,1,1
+"Airoli, Navimumbai",799.0,1,1
+"Airoli, Navi Mumbai",499.0,1,1
+Airoli Navi Mumbai,794.0,1,1
+Vilanthai Andimadam(Po),399.0,1,1
+Vikramgad,786.0,1,1
+Vikramasingapuram,435.0,1,1
+Vikarabad Dist,435.0,1,1
+Vijaypura,1238.0,1,1
+Vijaypur Koulpur,599.0,1,1
+Ahmedabad 380013,1875.0,1,2
+Ahmdabad,653.0,1,1
+Ahmadnagara,885.0,1,1
+Visakhapatanm,999.0,1,1
+Visakhapatanam,1698.0,1,1
+Virpur,916.0,1,1
+Virar.  (W),431.0,1,1
+Virar W,458.0,1,1
+Virar East.,376.0,1,1
+Virar (West),735.0,1,1
+Vipin Garden,1115.0,1,1
+"Vinobanagar,Shimoga",597.0,1,1
+"Vindhya Nagar Ntpc Township, Singrauli District",786.0,1,1
+Villupuram.,399.0,1,1
+Villiappally,889.0,1,1
+Village Challah P.O Gutkar,1149.0,1,1
+"Hanamkonda ,Warangal",1168.0,1,1
+"Hanamkond, Warangal",487.0,1,1
+Hanagandi,626.0,1,1
+Vizag,771.0,1,1
+Vittal,852.0,1,1
+Vishrambhag Sangli,969.0,1,1
+Vishrambag Sangli,549.0,1,1
+Vishakhapatnam,759.0,1,1
+Visakhapaynam,349.0,1,1
+"Ainavilli Mandal, East Godhavari",458.0,1,1
+Ahmedpur,648.0,1,1
+Ahmedanagar,850.0,1,1
+Ahmedabadvasna,612.0,1,1
+Ahmedabad.,435.0,1,1
+"Ahmedabad,",744.0,1,1
+Ahmedabad 380014,459.0,1,1
+"Vyara, Tapi",376.0,1,1
+Vrindavan     {Mathura},301.0,1,1
+Vriddhachalam,635.0,1,1
+Vpo Rauni,380.0,1,1
+"Habra, Ashokenagar",299.0,1,1
+"Habibpur,Bhagalpur",764.0,1,1
+"Hanur, Kollegal Tq, Chamarajanagar District",641.0,1,1
+Hanumanthan Patty,469.0,1,1
+Hanumangarh Junction,625.0,1,1
+"Hanuman Nagar,Patna",999.0,1,1
+Hanumakonda,353.0,1,1
+Hansari Jhansi,424.0,1,1
+Hanmakonda,759.0,1,1
+Handwara,318.0,1,1
+"Hanamkonda, Warangal. Mobile- 7661968333",664.0,1,1
+"Hanamkonda, Warangal Urban",612.0,1,1
+"Wakad,Pune",771.0,1,1
+Waidhan,699.0,1,1
+Wai,376.0,1,1
+"Wagholi ,Pune",1115.0,1,1
+Ahemadabad,801.0,1,1
+Agra 282005,721.0,1,1
+Agorpara,487.0,1,1
+Agatti,771.0,1,1
+Agarwada,544.0,1,1
+Waghai,775.0,1,1
+Wadrafnagar,475.0,1,1
+Wadhwan,677.0,1,1
+Wadgaon,425.0,1,1
+Wadakkanchery,771.0,1,1
+"Wadakancheri,Thrissur",413.0,1,1
+"Vypin ,Edavanakad",566.0,1,1
+Acharapakkam,523.0,1,1
+Achalpur,464.0,1,1
+Aburoad,382.0,1,1
+"Wazirganj,Badaun",1126.0,1,1
+Wazirganj,1186.0,1,1
+Warisaliganj,517.0,1,1
+Adyal,1112.0,1,1
+"Adoor, Vaddakkedathu Cavu",771.0,1,1
+Adityapur/ Jamshedpur,1349.0,1,1
+Adityapur,735.0,1,1
+Adityana,292.0,1,1
+"Adipur, Gandhidham",787.0,1,1
+Adipur,735.0,1,1
+Adimaly,597.0,1,1
+Wankaner,788.0,1,1
+Waknaghat,852.0,1,1
+"(Via Cuncolim)Quepem,South Goa",1163.0,1,1
+"Zirakpur,Mohali",771.0,1,1
+"Zirakpur, Punjab",416.0,1,1
+Zirakpur Punjab Mohali,1547.0,1,2
+Zirakhpur,999.0,1,1
+Zionpuram,301.0,1,1
+(Chikmagalur Disterict).     (N.R Pur Thaluku),389.0,1,1
+Yenamadurru,353.0,1,1
+Yemmiganur,1523.0,1,1
+Yellanur Road Tadpatri,735.0,1,1
+Yeldurthy,1112.0,1,1
+"Addision Nagar, Mangadu",352.0,1,1
+Addakal,442.0,1,1
+"116  B. P. M. B Sarani, Uttarpara Kotrung",655.0,1,1
+"Whitefield, Bangalore",435.0,1,1
+Whitefield,342.0,1,1
+Yeshwanthpur Bangalore,1712.0,1,2
+Yernagudem,376.0,1,1
+"Yendada, Visakhapatnam",1099.0,1,1
+"Yelahanka, Karnataka, 560064",471.0,1,1
+"Yelahanka, Bangalore",459.0,1,1
+"Yelahanka 64,Bengaluru",735.0,1,1
+Yawal,376.0,1,1
+"Yapral, Secunderabad",729.0,1,1
+Yamuna Vihar,845.0,1,1
+Adambakkam,575.0,1,1
+1,533.0,1,1
+.Gannavaram,832.0,1,1
+.Azamgarh,949.0,1,1
+..Katra,641.0,1,1
+",Raibarely Road Faizabad (Ayodhya)",1122.0,1,1
+",Hyderabad",563.0,1,1

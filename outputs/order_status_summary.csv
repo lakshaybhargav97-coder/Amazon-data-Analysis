@@ -1,0 +1,14 @@
+status,order_lines,unique_orders
+Shipped,77801,72826
+Shipped - Delivered to Buyer,28769,26566
+Cancelled,18329,17185
+Shipped - Returned to Seller,1953,1851
+Shipped - Picked Up,973,918
+Pending,658,584
+Pending - Waiting for Pick Up,281,262
+Shipped - Returning to Seller,145,130
+Shipped - Out for Delivery,35,32
+Shipped - Rejected by Buyer,11,11
+Shipping,8,8
+Shipped - Lost in Transit,5,4
+Shipped - Damaged,1,1
