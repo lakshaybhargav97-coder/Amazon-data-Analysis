@@ -286,15 +286,15 @@ The original CSV is kept unchanged so that cleaning decisions can be reviewed an
 - [x] Pie chart created.
 - [x] Static dashboard mockup created.
 - [x] Findings and output files saved.
-- [ ] Add the final GitHub repository URL before submitting, if required by the internship.
 
-## 13. Author / Submission Details
 
-**Project:** Amazon Sales Data Analysis — Week 1  
+
+
+**Project:** Amazon Sales Data Analysis
 **Organization:** WeIntern Pvt Ltd  
 **Prepared for:** Data Science Internship Assignment  
 **Author:** Lakshay Bhargav.  
-**Repository URL:** Add your GitHub repository link here after creating the repository.
+**Repository URL: (https://github.com/lakshaybhargav97-coder/Amazon-data-Analysis/)**
 
 ---
 
